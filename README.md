@@ -2,12 +2,16 @@
 
 # Kamil Chmielowski
 
-**Game Developer | Gameplay Systems, Native C++ & Multiplayer Infrastructure**  
+**Game Developer | FiveM Lead Developer at Imperial Roleplay | Gameplay Systems & Native C++**  
 Poland · Programming since 2020 · Available for paid international remote work
 
-I work on C# and Lua gameplay systems, game UI and developer tooling. My portfolio includes two inspectable game-code samples, an original Godot RPG in development and a documentation-only native C++ modernization case study.
+I work on C# and Lua gameplay systems, multiplayer interactions, game UI and developer tooling. The public samples let you review the code and tests; the case studies cover larger projects whose source remains private.
 
 **[Game studio recruitment](recruitment/game-development.md)** · **[Technical evidence](recruitment/technical-skills.md)** · [Engineering samples](#engineering-samples) · [WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)
+
+## Current project role
+
+**[Imperial Roleplay: Lead Developer](experience/imperial-roleplay.md)** · As the project's sole active developer, I handle its technical direction, FiveM resources, gameplay integration, NUI and release preparation. This is my current project role, not a claim of studio employment or authorship of the full server.
 
 ## Game development
 
@@ -28,6 +32,14 @@ A playable rescue carries the same patient through extraction, stretcher transpo
 Melee contacts are sampled from an animated blade and resolved through the combat rules. The project combines abilities, a three-phase boss and travel between regions. Earlier local gameplay and the current development inventory are documented separately.
 
 [Read the case study](case-studies/forsaken.md) · [Explore the engineering notes](projects/forsaken/README.md)
+
+### WARSAW RACING
+
+**Vehicle gameplay and open-world engineering · Roblox / Luau · In development**
+
+The case study follows player input into custom driving logic and Roblox physics, then connects that vehicle work to race rules, navigation and city infrastructure. The CP10 findings come from a static audit, not a new Studio playtest.
+
+[Read the case study](case-studies/warsaw-racing.md) · [Explore the engineering notes](projects/warsaw-racing/README.md)
 
 ## Engineering samples
 

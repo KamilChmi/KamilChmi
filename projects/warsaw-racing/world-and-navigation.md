@@ -1,0 +1,23 @@
+# Open world, navigation, and building access
+
+[WARSAW RACING engineering notes](README.md) · [Case study](../../case-studies/warsaw-racing.md)
+
+**Evidence:** Static inspection of Stage 02.2 CP10. Scene inventory, world-planning data, and reachable runtime code are separate forms of evidence.
+
+## City layout and review tools
+
+CP10 stores the original driveable area alongside a metropolitan expansion. Its city hierarchy separates roads, intersections, public infrastructure, districts, and the river and green belt. The planning data defines 12 districts and records 223 constructed sites. These are development and geometry records, not 223 playable interiors. The place contains 80,498 serialized instances, of which 75,515 are Parts or WedgeParts. Static counts describe the asset inventory, not device performance, streaming cost, or player capacity.
+
+The plan keeps metropolitan road topology separate from presentation geometry. A Studio-only map and on-foot site-review tool let a builder inspect preset locations. Before moving a reviewer to a preset pad, the server checks the supporting surface and standing clearance, then rechecks the character and the pad after requesting streamed geometry. The tool is not public player travel or a live routing service. Metropolitan topology is flagged for preview, not production routing.
+
+## A* over an earlier baked road grid
+
+A separate navigation module in the place implements A*: it prioritizes accumulated route distance plus a straight-line estimate in a binary min-heap. It searches an eight-neighbor road-cell grid, prevents diagonal shortcuts past blocked corners, reconstructs the route from predecessor links, and removes collinear points from the display polyline. It can decline an off-road or unreachable destination instead of drawing a direct line through non-road terrain.
+
+The older grid contains 32,376 passable cells; an independent static graph check found one connected component under the module’s neighbor rules. This verifies graph connectivity, not that a car can traverse every path. The navigation interface is initialized by a disabled legacy client entry, not by the active CP10 driving client. Do not equate this implementation with operational metropolitan GPS or the race AI’s event-specific driving paths.
+
+## Physical residential doors
+
+The place contains 54 configured residential door models with distinct entrance keys. The enabled server controller binds native interaction prompts to a hinge, door leaf, and entrance offset. For each angular step, it checks a padded volume for obstacles and characters. It can try the opposite opening direction, hold an obstructed door, or defer auto-close. A bounded update loop handles moving, open, and paused doors rather than scanning the whole district every frame.
+
+The residential inventory records 18 buildings and 54 lobbies, with detailed stairs in seven. Static scene and controller inspection do not establish that all entrances, staircases, door recovery paths, or streamed districts were played through on CP10.
