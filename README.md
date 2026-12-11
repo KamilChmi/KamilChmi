@@ -2,27 +2,20 @@
 
 # Kamil Chmielowski
 
-**Game Developer & Gameplay Systems Programmer · WIZZARD Interactive**
+**Independent Software & Game Developer · Poland · Programming since 2020**
 
-I build combat, physical interactions and in-game interfaces. I've been programming since 2020, with work spanning Godot .NET/C#, Lua/FiveM and browser-based simulation.
+I build gameplay systems and the software behind interactive products: combat and physical interactions, in-game interfaces, booking workflows and storefronts. My work spans implementation, UI/UX, 3D modelling and animation integration.
 
-**[Discuss a project](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · [Studio portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/work)
+**[WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · Game development and interactive systems  
+**[CHM Web Studio](https://chmwebstudio.pl/)** · Websites, commerce and business applications
 
-## Selected engineering work
-
-### FORSAKEN
-
-**Original action RPG · Godot .NET / C# · In development**
-
-A playable Warden encounter with active abilities, buffered input and distinct attack tells. A separate local build demonstrated hub-to-region travel and a return to normal movement.
-
-[Read the combat and travel case study](case-studies/forsaken.md)
+## Game development
 
 ### Advanced Emergency Response Systems
 
-**Physical rescue prototype · FiveM / CfxLua / NUI · Shown in a solo local run**
+**Flagship gameplay project · FiveM / CfxLua / NUI · Solo local prototype**
 
-An incident that carries the same patient through vehicle extraction, stretcher transport, ambulance loading and hospital handover. The case study covers equipment ownership and recovery when the handover breaks.
+A playable rescue carries the same patient through extraction, stretcher transport, ambulance loading and hospital handover. Physical equipment, validated phase changes and recovery paths make the incident repeatable through normal controls.
 
 [Read the rescue systems case study](case-studies/emergency-response.md)
 
@@ -30,28 +23,50 @@ An incident that carries the same patient through vehicle extraction, stretcher 
 
 **FiveM / Lua / Web UI · Independent interactive exhibit**
 
-Speed, RPM, gear and fuel need to remain legible as the vehicle state changes. The public exhibit is an independent example, not footage from the Imperial integration.
+Speed, RPM, gears and fuel update in a custom instrument interface. The live example is independent; it is not footage from the Imperial integration.
+
+[<img src="https://chm-interactive-showcase-kamil-cde9.vercel.app/interactive/projects/stage066/hud-example-945.webp" alt="Actual independent telemetry exhibit showing speed, RPM, gear and fuel" width="560">](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
 
 [Try the independent HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Read the interface case study](case-studies/vehicle-hud.md)
 
+### FORSAKEN
+
+**Original dark fantasy action RPG · Godot .NET / C# · In active development**
+
+Gameplay showcase coming once the project meets the quality bar. [Read the technical development note](case-studies/forsaken.md).
+
 ### WIZZARD Drive
 
-**Procedural browser simulation · TypeScript / React / SVG**
+A secondary browser simulation showing procedural vehicle geometry and near-field clipping. [See the matched renderer comparison](case-studies/wizzard-drive.md).
 
-A near-field rendering defect made the vehicle break apart during passing. I replaced disconnected surfaces with a coherent mesh and clipped polygons before perspective projection. The public evidence compares the old and new renderer at the same four-metre separation.
+## Web and business software
 
-[See the renderer comparison](case-studies/wizzard-drive.md) · [Explore the playable simulation](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/chm-drive)
+### Tatra Grand Resort
+
+**Original fictional resort demo · Booking workflow and local back office**
+
+Six room categories and a four-stage booking flow. The separate local implementation calculates prices on the server, checks date-range conflicts and uses a PostgreSQL/Prisma-backed admin workflow.
+
+[<img src="https://chmwebstudio.pl/images/portfolio/chm644-live-tatra-grand-resort.png" alt="Tatra Grand Resort public demonstration: resort homepage" width="560">](https://tatra-grand-resort-portfolio-demo.vercel.app/)
+
+[Booking engineering case study](case-studies/tatra-grand-resort.md) · [Open the public demo](https://tatra-grand-resort-portfolio-demo.vercel.app/)
+
+| Project | What it demonstrates |
+| --- | --- |
+| [DOMMUR](case-studies/dommur.md) | Live business site: services, project galleries and routes to a quote. |
+| [Bistro Coffee & Cookies](case-studies/bistro-reservations.md) | Reservation UI: date and time selection, a nine-table floor plan and a separate SQLite implementation. |
+| [MAISON NOIR](case-studies/maison-noir.md) | Original e-commerce demo: collections, product pages, options and cart. |
 
 ## Technical focus
 
-- **Gameplay:** combat feedback, inputs, interaction state, entity lifecycles and recovery paths.
-- **Interfaces:** real-time HUDs, telemetry and input feedback with NUI, JavaScript/TypeScript, HTML and CSS.
-- **Production:** 3D modelling in Blender, animation integration, staged builds, regression checks and rollback.
+- **Games:** C# / Godot .NET, Lua / CfxLua / FiveM, Luau / Roblox Studio and C++ / Unreal Engine 5 prototyping; gameplay architecture, NUI and animation integration.
+- **Web:** TypeScript, JavaScript, React, Next.js, HTML and CSS; responsive interfaces, APIs and commerce flows.
+- **Data and production:** PostgreSQL, Prisma and SQLite; separate Medusa.js / Redis commerce work, Blender, Git, Vercel and automated regression checks.
 
 ## Work with me
 
-Open to paid remote contracts in gameplay programming, custom systems, in-game UI, 3D modelling and animation integration. I prefer written, asynchronous communication.
+Available for paid international remote freelance and contract work: gameplay systems, in-game UI, 3D modelling and animation integration, full-stack apps, business websites, booking and e-commerce. I prefer written, asynchronous communication.
 
-**[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · [Browser-game collection](https://chm-interactive-showcase-kamil-cde9.vercel.app/games)
+**[Game and interactive projects](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · **[Web and business projects](https://chmwebstudio.pl/kontakt)**
 
-This repository contains portfolio documentation. It does not distribute game source, private recordings or client assets.
+This is a documentation portfolio. No private project source, customer data or restricted recordings are distributed here.
