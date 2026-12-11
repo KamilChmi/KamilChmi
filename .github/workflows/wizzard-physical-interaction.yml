@@ -1,0 +1,77 @@
+name: WIZZARD Physical Interaction
+on:
+  push:
+    paths:
+      - '.github/workflows/wizzard-physical-interaction.yml'
+      - 'engineering-samples/wizzard-physical-interaction-framework/**'
+  pull_request:
+    paths:
+      - '.github/workflows/wizzard-physical-interaction.yml'
+      - 'engineering-samples/wizzard-physical-interaction-framework/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lua:
+    name: Lua 5.4.9 / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: engineering-samples/wizzard-physical-interaction-framework
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - name: Fetch and verify official Lua source
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'lua-5.4.9.tar.gz'
+          Invoke-WebRequest -Uri 'https://www.lua.org/ftp/lua-5.4.9.tar.gz' -OutFile $archive
+          $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash
+          if ($actual -ne '2335b6c582a52654f94612bf10d2f4672805d05329aa6568b1d8cd9e5c6fb8e6') { throw 'Unexpected Lua source digest' }
+          tar -xf $archive -C $env:RUNNER_TEMP
+          if ($LASTEXITCODE -ne 0) { throw 'Lua extraction failed' }
+      - name: Compile pinned Lua
+        run: |
+          $src = Join-Path $env:RUNNER_TEMP 'lua-5.4.9/src'
+          $build = Join-Path $env:RUNNER_TEMP 'wizzard-lua-build'
+          cmake -S tools/lua -B $build "-DLUA_SOURCE_DIR=$src" -DCMAKE_BUILD_TYPE=Release
+          if ($LASTEXITCODE -ne 0) { throw 'Lua configure failed' }
+          cmake --build $build --config Release --parallel 2
+          if ($LASTEXITCODE -ne 0) { throw 'Lua build failed' }
+      - name: Check Lua syntax
+        run: |
+          $suffix = if ($IsWindows) { '.exe' } else { '' }
+          $luac = Join-Path $env:RUNNER_TEMP "wizzard-lua-build/bin/luac$suffix"
+          $files = Get-ChildItem resources,tests,examples -Recurse -File -Filter '*.lua'
+          if (!$files) { throw 'No Lua sources found' }
+          foreach ($file in $files) {
+            & $luac -p $file.FullName
+            if ($LASTEXITCODE -ne 0) { throw "Syntax failed: $($file.Name)" }
+          }
+          Write-Host "Syntax OK: $($files.Count) Lua files"
+      - name: Execute isolated Lua tests
+        run: |
+          $suffix = if ($IsWindows) { '.exe' } else { '' }
+          $lua = Join-Path $env:RUNNER_TEMP "wizzard-lua-build/bin/lua$suffix"
+          & $lua -v
+          if ($LASTEXITCODE -ne 0) { throw 'Pinned Lua executable could not run' }
+          $report = Join-Path $env:RUNNER_TEMP 'wizzard-lua-results.xml'
+          & $lua tests/run.lua all --junit $report
+          if ($LASTEXITCODE -ne 0) { throw 'Lua suite failed' }
+      - name: Check isolated installer with synthetic fixtures
+        run: |
+          ./tests/installer-smoke.ps1
+      - name: Upload Lua test report
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: wizzard-lua-${{ matrix.os }}
+          path: ${{ runner.temp }}/wizzard-lua-results.xml
+          if-no-files-found: warn
+          retention-days: 7

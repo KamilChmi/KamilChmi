@@ -1,0 +1,7 @@
+server.local.cfg
+*.key
+*.log
+cache/
+txData/
+artifacts/
+diagnostics/private/

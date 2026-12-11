@@ -1,0 +1,5 @@
+fx_version 'cerulean'
+game 'gta5'
+description 'Optional spawn helper ONLY for an isolated WIZZARD lab'
+dependency 'spawnmanager'
+client_script 'spawn.lua'

@@ -1,30 +1,26 @@
-# FORSAKEN — combat feedback and reliable transitions
+# FORSAKEN
 
-**Original standalone action RPG · Godot .NET / C# · In development**
+**Original third-person dark fantasy action RPG · Windows PC · Godot .NET / C#**  
+**WIZZARD Interactive · v0.5.0B.2 ASTRA documented development baseline · Not released**
 
-## Engineering challenge
+In Blackmere, the player enters a frozen citadel, faces the Frost Warden and can return to Ashenhold after the encounter. Combat is built around committed attack timings, directional defense and contact with the moving blade. Ashenhold serves as an early city hub; it is not yet a populated RPG town.
 
-Make a committed melee attack feel responsive without letting rapid button presses cancel its wind-up. Then preserve player control and scene state across travel rather than treating teleportation as a coordinate change.
+## Engineering highlights
 
-## What I built
-
-**Combat.** The player can queue one action during the relevant commitment window. The pending action runs when the current state permits it; it does not skip the cost, cooldown or active attack. The Warden exposes distinct attack tells, giving the player time to read an opening. A demonstrated build uses health-driven phases and chooses the higher relevant phase when one large hit crosses more than one threshold.
-
-**Travel.** A waygate prompts for a destination and coordinates region selection, arrival and restored movement. The important test is the ordinary in-game interaction, not a direct developer call.
-
-~~~text
-Input → active state and action gates → execute or buffer one action → next valid state
-Waygate prompt → destination menu → arrival in target region → normal controls restored
-~~~
-
-## Evidence and limits
-
-| Evidence | What it establishes |
+| Design problem | What the project documents |
 | --- | --- |
-| Local Windows v0.4.2 combat capture | Warden defeated, ending reached and return flow exercised. |
-| Local v0.5.0A.2 + teleport hotfix route | Player selected destinations via a waygate and travelled Ashenhold → Ashenwild → Blackmere → Ashenhold with movement restored. |
-| Automated regression work | Separate from local footage; a passing isolated test does not certify every preset, platform or subsequent build. |
+| Make a swing consequential without relying on animation events alone | Local combat rules define when an attack can hit. Physics queries sweep between consecutive blade positions from the final skeletal pose. Per-attack tracking prevents an overlapping target from taking unintended duplicate damage. |
+| Keep controls responsive without cancelling every move | Event-based input enters a bounded queue with one pending action. Timing, stamina and cooldowns are checked again when the action becomes eligible, and transient input is cleared on pause, death or travel. |
+| Make the boss encounter feel continuous | The Frost Warden uses three health-driven phases and tactical decisions based on distance, defense, recovery and stamina. Entry and victory cinematics run in the live scene and hand control back to the game. |
+| Keep travel and updates recoverable | Waygates use a location registry, asynchronous loading and validated arrivals. A separate PowerShell patch pipeline checks file manifests and supports rollback on mandatory verification failure. |
+| Build a reusable city without a bespoke asset for every street | The documented city combines 56 reusable architectural modules, 13 building archetypes and shared PBR materials. Door hinges, obstruction checks and interior access are part of the world interaction system. |
 
-Character progression, the broader world and sustained travel testing are still in development. No public release, multiplayer acceptance or completed city is claimed. Private captures and source code are not distributed here.
+## Evidence and contribution
 
-[Back to the engineering portfolio](../README.md)
+The technical description covers the private v0.5.0B.2 development inventory. Earlier owner gameplay demonstrated **Ashenhold → Ashenwild → Blackmere → Ashenhold** on v0.5.0A.2 + HF1. A separate v0.5.0B.2 review reports travel between Ashenhold and Blackmere and a preliminary look at the new materials. Neither certifies every building or the complete latest build. No new runtime run was performed for this case study.
+
+Kamil Chmielowski directs the project, defines gameplay and acceptance criteria, integrates changes and reviews local builds. Engineering and asset production use AI-assisted and procedural workflows alongside owner supervision and testing. This case study does not attribute every line or asset to the owner as independent manual work.
+
+Source, assets and unapproved recordings remain private. For public C# source and reproducible test evidence, see the independently developed [WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md). It is not extracted FORSAKEN code.
+
+**Explore the project:** [Technical overview](../projects/forsaken/README.md) · [Gameplay](../projects/forsaken/gameplay-systems.md) · [Technical art](../projects/forsaken/technical-art.md) · [World architecture](../projects/forsaken/world-architecture.md) · [Development infrastructure](../projects/forsaken/development-infrastructure.md) · [Verification and roadmap](../projects/forsaken/verification-and-roadmap.md)

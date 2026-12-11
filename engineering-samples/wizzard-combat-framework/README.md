@@ -56,7 +56,7 @@ Install [Godot 4.7.2 **.NET**](https://godotengine.org/download/archive/4.7.2-st
 
 ## Verification and scope
 
-[Windows and Linux GitHub Actions](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml) runs locked restore, Release build and the xUnit suite. The Godot demo was verified headlessly on Linux only; no graphical or Windows executable claim is made.
+[Windows and Linux GitHub Actions](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml) runs locked restore, Release build and the xUnit suite. The Godot demo was independently verified headlessly on Linux. The owner separately reported a successful Windows launch. No complete gameplay acceptance, graphics verification or Windows distributable executable is claimed.
 
 [Architecture and timing](docs/ARCHITECTURE.md) · [Diagnostics](docs/DEBUGGING.md) · [Verification of this package](docs/VERIFICATION.md) · [Provenance](docs/PROVENANCE.md)
 

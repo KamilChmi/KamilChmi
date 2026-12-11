@@ -1,67 +1,38 @@
-# Gameplay Programming & Interactive Systems
+# Game development recruitment
 
-**Kamil Chmielowski · Independent Software & Game Developer**  
-Poland · Programming since 2020 · Available for international remote roles and contracts
+**Kamil Chmielowski · Gameplay Systems & Multiplayer Infrastructure**  
+Poland · Programming since 2020 · Available for paid international remote work · Written, asynchronous communication
 
-I build gameplay systems where the player, the interface and the world stay in sync. My strongest examples are a multi-stage FiveM rescue prototype, a live vehicle telemetry interface and a Godot .NET combat project in development. I’m interested in gameplay programming, game UI programming and technical game development.
+**Start here:** [Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md) · [Watch Imperial Fire Department (3:28)](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) · [Technical evidence matrix](technical-skills.md)
 
-**Start here: [Read and run the C# combat framework](../engineering-samples/wizzard-combat-framework/README.md) · [Watch Imperial Fire Department (3:28)](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Try the vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Contact me](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)**
+## Gameplay programming
 
-## Runnable C# gameplay sample
+- **[WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md):** C# combat rules with a fixed tick, bounded input buffering and hit deduplication. [Windows and Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48797156290) passed 33 xUnit cases on each OS. Linux Godot headless verification and an owner-reported Windows launch are separate from graphical acceptance.
+- **[FORSAKEN](../case-studies/forsaken.md):** Original third-person action RPG in Godot .NET. Read how animation-driven blade poses feed physics contact queries, how buffered attacks commit and how the Frost Warden encounter changes across phases. The game is unreleased; earlier gameplay evidence does not certify the current build.
+- **[Imperial Fire Department](../case-studies/emergency-response.md):** The same patient passes through extraction, stretcher transport, ambulance loading and hospital handover. [Local gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg) shows the rescue flow using normal controls; the footage is not an independent multiplayer test.
 
-**WIZZARD Combat Framework v1.0.0 · C# / .NET 10 · Godot .NET**
+## Multiplayer and game systems
 
-Inspect an engine-independent combat state machine, bounded input buffering and hit registration. The core includes xUnit tests for resource commitment, timing boundaries, interrupted actions and duplicate hits. The Godot adapter uses the same core; its scene was verified headlessly on Linux. No graphical or Windows executable verification is claimed. This is an independent, AI-assisted engineering sample, not part of FORSAKEN.
+- **[WIZZARD Physical Interaction Framework](../engineering-samples/wizzard-physical-interaction-framework/README.md):** Standalone Lua/CfxLua sample. Its server-side reservation prevents two simultaneous claims from owning the same object. Revision checks and recovery cover interrupted transfers and disconnects. [CI](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-physical-interaction.yml) covers portable Lua, mocked adapters and installer fixtures; an actual FiveM two-client session is pending.
+- **[Imperial Fire Department](../case-studies/emergency-response.md):** Physical entity identity and recoverable gameplay transitions in a FiveM rescue scenario.
+- **[WIZZARD4S service architecture](../projects/wizzard4s/server-architecture.md):** Sanitized description of local service orchestration and SQL Server compatibility. No proprietary protocol or configuration is available for distribution.
 
-[Source and setup](../engineering-samples/wizzard-combat-framework/README.md) · [Architecture](../engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Godot demo source](../engineering-samples/wizzard-combat-framework/demo/Wizzard.Combat.Godot) · [CI results](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml)
+## Native C++ and engine modernization
 
-## Selected work
+**[WIZZARD4S](../case-studies/wizzard4s.md)** documents a legacy MMORPG client build in MSVC, Win32 and Direct3D 9, plus a [symbolized crash investigation](../projects/wizzard4s/crash-diagnostics.md). The report records a Windows build and launch; current world entry and broader renderer regression testing are not established. The original codebase is third-party.
 
-### Imperial Fire Department | Gameplay systems
+## Game UI and technical art
 
-**FiveM · CfxLua · NUI · Solo local prototype**
+- **[Imperial Vehicle HUD](../case-studies/vehicle-hud.md):** Lua telemetry integration and HTML/CSS/JavaScript presentation. [Try the independent browser HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud), separate from the Imperial integration.
+- **[FORSAKEN technical art](../projects/forsaken/technical-art.md):** Documented procedural rigging, foot placement, PBR materials, shader effects and their integration with gameplay.
+- **[WIZZARD Drive](../case-studies/wizzard-drive.md):** Browser rendering comparison for procedural vehicle geometry and near-field clipping. This is not a native-engine benchmark.
 
-I built a rescue sequence that keeps the same patient and equipment entities across vehicle extraction, stretcher transport, ambulance loading and hospital handover. I implemented phase and interaction checks, integrated carry and load animations, and added recovery paths for handover and short-lived entity loss. A local test exposed a medic stuck in the ambulance and a civilian appearance restore failure; the case study describes the fixes and subsequent solo verification.
+## Game development tools and infrastructure
 
-[Local gameplay showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Systems and recovery case study](../case-studies/emergency-response.md)  
-**Evidence:** The footage shows a local scenario using normal controls. No production deployment or independent multiclient verification is claimed.
+- **[FORSAKEN development infrastructure](../projects/forsaken/development-infrastructure.md):** Conditional preparation, integrity manifests, baseline validation, incremental delivery and rollback.
+- **[WIZZARD4S build infrastructure](../projects/wizzard4s/build-infrastructure.md):** Native compilation and diagnostic tooling, with a documented full-build measurement and incremental effectiveness still unverified.
+- **[Hotel Booking Core](../engineering-samples/hotel-booking-core/README.md):** Supporting TypeScript source sample covering deterministic rules and edge-case tests outside games.
 
-### Vehicle telemetry and NUI | Game UI programming
+The public samples were built with AI assistance and disclose their scope. The larger private projects are presented as technical case studies, not as evidence of independently authored code or paid studio tenure.
 
-**FiveM · Lua · HTML/CSS/JavaScript · Integration work and separate public exhibit**
-
-I worked on the instruments, telemetry presentation and NUI integration. The UI handles changing speed, RPM, gears and fuel, as well as ignition and warning states. Separating the NUI message lifecycle from instrument rendering keeps game state and display logic distinct.
-
-[Try the independent HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Telemetry case study](../case-studies/vehicle-hud.md)  
-**Evidence:** The interactive exhibit is separate from the Imperial integration. It does not show the current client build.
-
-### FORSAKEN | Original action RPG
-
-**Godot .NET · C# · In development**
-
-I built a single-action input buffer for committed melee attacks, health-driven boss phases and a waygate flow that restores control after a region change. Local Windows evidence covers a completed boss encounter and a round trip through two regions.
-
-[Technical development note](../case-studies/forsaken.md)  
-**Evidence:** Local development only. No public gameplay footage, project source or release build is available.
-
-### WIZZARD Drive | Browser simulation
-
-**TypeScript · React · SVG · Independent technical demo**
-
-I replaced a sprite-and-polygon vehicle display with procedural geometry, camera-space transforms, near-field clipping and perspective projection. The matched before/after captures show what changed when the camera approaches a vehicle.
-
-[Rendering comparison and demo](../case-studies/wizzard-drive.md)  
-**Evidence:** Browser simulation and sampled Chromium checks; no native-engine performance claim.
-
-## Technical skills
-
-- **Gameplay:** State transitions, physical interactions, entity lifecycles, input buffering, combat rules, boss behaviours and animation integration.
-- **Languages and tools used in projects above:** C#, Godot .NET, Lua/CfxLua, FiveM, NUI, JavaScript and TypeScript.
-- **Supporting skills:** Git/GitHub, debugging, regression testing, automated checks, game UI/UX and 3D modelling in Blender.
-- **Additional prototyping:** Luau and Roblox Studio. C++ and Unreal Engine 5 are currently a prototyping focus.
-
-## Runnable code and contact
-
-[Hotel Booking Core](../engineering-samples/hotel-booking-core/README.md) is a public TypeScript sample with repeatable installation, unit tests and CI. It demonstrates how I handle explicit rules and boundary cases outside games.
-
-[WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Get in touch](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact) · [Full portfolio, including web work](../README.md)
+[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact) · [Full portfolio](../README.md)

@@ -30,6 +30,6 @@ $env:DOTNET_ROLL_FORWARD = 'Major'
 Remove-Item Env:DOTNET_ROLL_FORWARD
 ```
 
-The smoke scene exercises Godot input events for movement and all three abilities, verifies an actual health change from Core, freezes/resumes the clock, toggles the overlay, and verifies that restart resets the real match. It reports `GODOT_SMOKE_OK` or exits nonzero. A rendered run can add `--capture-dir=ABSOLUTE_DIRECTORY` after `--smoke` to save a sequence of engine framebuffer PNGs. Headless checks do not prove graphics support, manual feel, controller support, or Windows execution.
+The smoke scene exercises Godot input events for movement and all three abilities, verifies an actual health change from Core, freezes/resumes the clock, toggles the overlay, and verifies that restart resets the real match. It reports `GODOT_SMOKE_OK` or exits nonzero. A rendered run can add `--capture-dir=ABSOLUTE_DIRECTORY` after `--smoke` to save a sequence of engine framebuffer PNGs. The independent headless run was on Linux. The owner separately reported a Windows launch; graphics support, manual gameplay and controller behavior have not been independently verified.
 
 For Windows export, install the matching official **4.7.2 .NET export templates**, build the demo and use the provided **Windows Desktop** preset. Disable icon/resource editing in the preset unless Windows resource tooling is installed. A Windows export must be launched on Windows before calling it a verified Windows build.
