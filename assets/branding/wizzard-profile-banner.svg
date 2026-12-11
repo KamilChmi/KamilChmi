@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="208" viewBox="0 0 1040 208" role="img" aria-labelledby="title description">
+  <title id="title">WIZZARD Interactive</title>
+  <desc id="description">A graphite wordmark with a pale green geometric W. Gameplay, game UI and technical art.</desc>
+  <rect x="1" y="1" width="1038" height="206" rx="18" fill="#222528" stroke="#424644" stroke-width="2"/>
+  <rect x="43" y="44" width="120" height="120" rx="15" fill="#2c312d" stroke="#465144" stroke-width="2"/>
+  <path d="M66 78l15 53 22-34 22 34 15-53" fill="none" stroke="#c6d5aa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M199 49v110" stroke="#505952" stroke-width="2"/>
+  <text x="234" y="106" fill="#f3f0e9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="700" letter-spacing="2">WIZZARD</text>
+  <text x="236" y="153" fill="#c6d5aa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="600" letter-spacing="6">INTERACTIVE</text>
+  <path d="M620 62v84" stroke="#505952" stroke-width="2"/>
+  <text x="656" y="97" fill="#e1e3d8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="600">Independent GameDev</text>
+  <text x="657" y="136" fill="#aeb6a6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23">Gameplay · UI · 3D</text>
+</svg>

@@ -83,7 +83,7 @@ I work on modular environments, materials, rig and animation integration, and th
 - **[FORSAKEN technical art](projects/forsaken/technical-art.md):** integrate skeletal rigs, pose correction and PBR environments with gameplay and animation.
 - <a name="wizzard-drive"></a>**[WIZZARD Drive](case-studies/wizzard-drive.md):** compare procedural vehicle geometry and near-field clipping in a browser renderer.
 
-<img src="assets/branding/wizzard-interactive.jpg" alt="WIZZARD Interactive" width="520">
+<img src="assets/branding/wizzard-profile-banner.svg" alt="WIZZARD Interactive — Gameplay, UI and 3D" width="520">
 
 ## Web and business software
 
