@@ -5,10 +5,22 @@
 **Game Developer | Lead Developer at Imperial Roleplay | Gameplay Systems & Native C++**  
 Poland · Programming since 2020 · Available for paid international remote work
 
-I build gameplay systems that connect player input, animation, physics and game state. At Imperial Roleplay, I lead technical development as its sole active developer. My work spans C# combat, Lua multiplayer systems, game UI and native Windows client modernization.
+I help game teams build new mechanics, fix unreliable systems and integrate features into existing games. My strongest work is FiveM/Lua, C# gameplay in Godot and in-game UI. At Imperial Roleplay, I lead technical development as its sole active developer.
 
-**[Watch gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Inspect source](#engineering-samples)** · **[GameDev recruitment](recruitment/game-development.md)** · **[Contact](#contact)**  
-[Selected game projects](#game-development) · [Technical leadership](#current-project-role) · [Technical skills](recruitment/technical-skills.md)
+**[Hire me for your project](services/game-development.md)** · **[Review my engineering experience](recruitment/game-development.md)** · **[Contact](#contact)**  
+[Watch gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Inspect source](#engineering-samples) · [Technical leadership](#current-project-role) · [Technical skills](recruitment/technical-skills.md)
+
+## How I Can Help Your Game
+
+- **Gameplay systems:** Build or fix combat, abilities and timed gameplay states. [C# combat code and tests](engineering-samples/wizzard-combat-framework/README.md).
+- **FiveM development:** Add a custom Lua/CfxLua resource or make an existing interaction reliable. [Imperial rescue systems](case-studies/emergency-response.md).
+- **Game UI and HUD:** Turn game-state updates into a usable HUD or NUI screen. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
+- **Multiplayer interactions:** Keep two players from claiming the same object and recover interrupted actions. [Lua interaction framework](engineering-samples/wizzard-physical-interaction-framework/README.md).
+- **Debugging and integration:** Trace a gameplay failure or native crash before scoping the fix. [Native crash case study](projects/wizzard4s/crash-diagnostics.md).
+- **Vehicle gameplay:** Integrate handling, checkpoints, drift or tuning. [WARSAW RACING](case-studies/warsaw-racing.md).
+- **Technical art and asset integration:** Fit rigs, modular assets and materials to actual gameplay constraints. [FORSAKEN technical art](projects/forsaken/technical-art.md).
+
+**[Explore Game Development Services](services/game-development.md)** · Start with one feature or a focused paid pilot.
 
 ## Current project role
 
@@ -48,8 +60,8 @@ A custom controller turns player input into Ackermann steering, torque and surfa
 
 | Sample | What to inspect | Reproduce it |
 | --- | --- | --- |
-| <a name="wizzard-combat-framework-v100"></a>**WIZZARD Combat Framework** · C# / .NET / Godot | Deterministic 60 Hz combat, explicit commitment, input buffering and hit deduplication | [Source and setup](engineering-samples/wizzard-combat-framework/README.md) · [Architecture](engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [33-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475) · [Windows gameplay](engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) |
-| <a name="wizzard-physical-interaction-framework-v100"></a>**WIZZARD Physical Interaction Framework** · Lua / CfxLua | One winner for each contested object reservation, revisioned state and transfer recovery | [Source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [99-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) |
+| <a name="wizzard-combat-framework-v100"></a>**WIZZARD Combat Framework** · C# / .NET / Godot | Deterministic 60 Hz combat, explicit commitment, input buffering and hit deduplication | [Source and setup](engineering-samples/wizzard-combat-framework/README.md) · [Architecture](engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [33-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) · [Windows gameplay](engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) |
+| <a name="wizzard-physical-interaction-framework-v100"></a>**WIZZARD Physical Interaction Framework** · Lua / CfxLua | One winner for each contested object reservation, revisioned state and transfer recovery | [Source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [99-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) |
 
 ## Native engine and multiplayer infrastructure
 
@@ -73,6 +85,6 @@ Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local s
 
 I’m available for paid international remote roles and contracts in gameplay, game systems, game UI and tools. I work best with written, asynchronous communication.
 
-**[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_` · [Web studio contact](https://chmwebstudio.pl/kontakt)
+**[Tell me what you’re building](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · [Paid pilots and delivery](services/game-development.md#how-we-work-together) · Discord: `unclewizzard_` · [Web studio contact](https://chmwebstudio.pl/kontakt)
 
 [Evidence, ownership and verification](recruitment/technical-skills.md#reading-the-evidence) · [Full recruitment page](recruitment/game-development.md)

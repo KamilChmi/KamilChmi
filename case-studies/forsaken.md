@@ -22,3 +22,5 @@ Earlier owner gameplay showed the three-location Waygate loop on v0.5.0A.2 + HF1
 The game source, assets and unapproved recordings remain private. For public C# code and reproducible test evidence, inspect the independently built [WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md).
 
 [Explore the FORSAKEN engineering notes](../projects/forsaken/README.md)
+
+**Working on something similar?** [C# gameplay or Godot integration help](../services/game-development.md#gameplay-systems-in-c-and-godot) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

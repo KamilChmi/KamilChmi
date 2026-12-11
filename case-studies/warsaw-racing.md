@@ -20,3 +20,5 @@ The CP10 audit reproduced **80,498 serialized instances, 880 models, 153 embedde
 Earlier Stage 02.1.1 recording reviews show part of a race against three AI cars and a separate drift-school finish. CP10 implements one human participant with configured AI and one active event per server. The earlier A* grid router is retained but disconnected from the active CP10 bootstrap. The [verification ledger](../projects/warsaw-racing/verification.md) separates earlier gameplay, static CP10 evidence and still-open runtime, persistence and performance checks. It does not claim real-vehicle correlation or a public gameplay build.
 
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)
+
+**Working on something similar?** [Vehicle gameplay or race systems support](../services/game-development.md#additional-engineering-support) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

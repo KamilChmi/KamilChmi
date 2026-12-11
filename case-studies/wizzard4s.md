@@ -21,3 +21,5 @@ The existing project inventory contains **1,248 C++ source files, 1,349 headers,
 Kamil directed the local work under WIZZARD Interactive, supervised AI-assisted implementation, integrated the components, and oversaw local testing and debugging. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. No original implementation or artifacts are distributed.
 
 [Crash investigation](../projects/wizzard4s/crash-diagnostics.md) · [Engineering notes and verification](../projects/wizzard4s/README.md) · [GameDev portfolio](../recruitment/game-development.md)
+
+**Working on something similar?** [Scoped debugging and native integration support](../services/game-development.md#additional-engineering-support) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)
