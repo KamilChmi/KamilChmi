@@ -1,8 +1,8 @@
 # Game Development Services — WIZZARD Interactive
 
-**I help game teams build a feature, integrate it into an existing project, or investigate why it fails.** My strongest work is in FiveM/Lua, C# gameplay in Godot, and in-game interfaces. I’m Kamil Chmielowski, the current Lead Developer at Imperial Roleplay.
+**Need a gameplay feature, a custom HUD or a broken system fixed?** I’m Kamil Chmielowski, a game developer and technical generalist. I work on scoped assignments and ongoing integration across FiveM/Lua, C#/Godot, game UI and technical art. I currently lead development at Imperial Roleplay.
 
-**[Tell me what you’re building](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_` · [Review engineering experience](../recruitment/game-development.md)
+**[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Review engineering experience](../recruitment/game-development.md)
 
 Based in Poland. Paid international remote collaboration, with written, asynchronous communication. A single feature, a paid pilot or ongoing project support can all work. Price, dates and terms are agreed after scoping.
 
@@ -33,7 +33,11 @@ Build and wire a HUD, a contextual menu or a gameplay interface from an existing
 - **Vehicle gameplay:** Integrate steering and telemetry, ordered checkpoints, drift scoring, scripted rivals, tuning, or damage-dependent handling. See [WARSAW RACING](../case-studies/warsaw-racing.md), [Imperial HUD](../case-studies/vehicle-hud.md) and [WIZZARD Drive](../case-studies/wizzard-drive.md). This is game physics integration, not real-vehicle simulation certification.
 - **Development tools and release automation:** Reduce risky manual steps with versioned packages, integrity checks, diagnostics and a recovery path. See [FORSAKEN patch tooling](../projects/forsaken/development-infrastructure.md), [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md) and [hosted regression tests](../README.md#engineering-samples).
 
-**Specialist work, scoped first:** Native Windows C++ modernization, legacy game infrastructure, performance investigation, and technical art or asset integration are possibilities after I review the baseline. For assets, we can scope modular models, rig or animation integration, UV/PBR materials and in-game placement. See [FORSAKEN technical art](../projects/forsaken/technical-art.md), [WARSAW world systems](../projects/warsaw-racing/world-and-navigation.md) and [Imperial spatial interactions](../projects/imperial-fire-department/physical-interactions.md). For an engine outside my strongest samples, we start by checking the tooling and requirements.
+### 3D Modeling, Technical Art and Animation Integration
+
+Prepare a modular model, integrate a rig or PBR materials, or make a tool, weapon grip or character pose line up during an interaction. We agree on the asset list, engine requirements and acceptance in-game before implementation. [Review the 3D and technical art work](technical-art.md).
+
+**Specialist work, scoped first:** Native Windows C++ modernization, legacy game infrastructure, performance investigation and work in other engines start with a review of the baseline and tooling.
 
 ## What Can You Hire Me For?
 
@@ -63,9 +67,9 @@ For an agreed implementation: editable code and original assets included in scop
 
 **Start with a focused paid assignment.** One ability, one HUD flow or one well-described defect is a good pilot. We can agree what a successful result looks like before deciding whether to expand the work.
 
-## Need help with your game? Tell me what you are building.
+## Have a game project? Let’s work together.
 
-**[Open the contact page](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** or message **`unclewizzard_`** on Discord. You don’t need a finished brief. Start with the problem and engine; add anything you already know:
+**[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact). You don’t need a finished brief. Start with the problem and engine; add anything you already know:
 
 ~~~text
 Game / project:

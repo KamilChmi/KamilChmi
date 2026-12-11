@@ -2,8 +2,8 @@
 
 # Gameplay systems that hold up in play
 
-**Kamil Chmielowski · Game Developer · Lead Developer at Imperial Roleplay**  
-Poland · Programming since 2020 · Available for paid international remote work
+**Kamil Chmielowski · Game Developer & Technical Generalist · Lead Developer at Imperial Roleplay**  
+Poland · Programming since 2020 · Paid international remote work · [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)
 
 I design and integrate gameplay systems, then follow them through to the player interaction, the failure path and release preparation. At [Imperial Roleplay](../experience/imperial-roleplay.md), I own those technical responsibilities as the project’s sole active developer.
 
@@ -34,6 +34,6 @@ Hiring for a specific feature, integration or bug fix? [See game development ser
 
 ## Contact
 
-**[Tell me about your game or technical problem](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_`
+**[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)
 
 I’m available for paid international remote roles and contracts in gameplay, game systems, UI and tools. I prefer written, asynchronous communication. If you have a scoped feature in mind, send the engine, target behavior and constraints so we can talk about the implementation.

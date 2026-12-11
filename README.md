@@ -1,30 +1,30 @@
-<img src="assets/branding/wizzard-interactive.jpg" alt="WIZZARD Interactive — Independent Game Development" width="100%">
-
 # Kamil Chmielowski
 
-**Game Developer | Lead Developer at Imperial Roleplay | Gameplay Systems & Native C++**  
-Poland · Programming since 2020 · Available for paid international remote work
+**Game Developer & Technical Generalist**  
+**WIZZARD Interactive · Lead Developer at Imperial Roleplay**  
+Poland · Programming since 2020 · Paid international remote collaboration
 
-I help game teams build new mechanics, fix unreliable systems and integrate features into existing games. My strongest work is FiveM/Lua, C# gameplay in Godot and in-game UI. At Imperial Roleplay, I lead technical development as its sole active developer.
+I build gameplay systems, write custom mechanics and integrate UI, animation and 3D assets into games. I can take on a single feature, trace a technical problem or support an existing team. My work spans C#, Godot, Lua/CfxLua, FiveM and native C++.
 
-**[Hire me for your project](services/game-development.md)** · **[Review my engineering experience](recruitment/game-development.md)** · **[Contact](#contact)**  
-[Watch gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Inspect source](#engineering-samples) · [Technical leadership](#current-project-role) · [Technical skills](recruitment/technical-skills.md)
+**Have a game project? Let’s work together.** [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_`  
+**[GameDev services](services/game-development.md)** · **[Selected games](#game-development)** · **[Public source](#engineering-samples)** · [Recruitment](recruitment/game-development.md)
 
 ## How I Can Help Your Game
 
-- **Gameplay systems:** Build or fix combat, abilities and timed gameplay states. [C# combat code and tests](engineering-samples/wizzard-combat-framework/README.md).
-- **FiveM development:** Add a custom Lua/CfxLua resource or make an existing interaction reliable. [Imperial rescue systems](case-studies/emergency-response.md).
-- **Game UI and HUD:** Turn game-state updates into a usable HUD or NUI screen. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
-- **Multiplayer interactions:** Keep two players from claiming the same object and recover interrupted actions. [Lua interaction framework](engineering-samples/wizzard-physical-interaction-framework/README.md).
-- **Debugging and integration:** Trace a gameplay failure or native crash before scoping the fix. [Native crash case study](projects/wizzard4s/crash-diagnostics.md).
-- **Vehicle gameplay:** Integrate handling, checkpoints, drift or tuning. [WARSAW RACING](case-studies/warsaw-racing.md).
-- **Technical art and asset integration:** Fit rigs, modular assets and materials to actual gameplay constraints. [FORSAKEN technical art](projects/forsaken/technical-art.md).
+- **Gameplay programming:** Combat, abilities and encounter logic. [C# combat code and demo](engineering-samples/wizzard-combat-framework/README.md).
+- **FiveM development:** Build a custom resource, add an interaction or integrate a feature. [Imperial rescue systems](case-studies/emergency-response.md).
+- **Multiplayer systems:** Resolve competing claims and recover interrupted interactions. [Lua interaction framework](engineering-samples/wizzard-physical-interaction-framework/README.md).
+- **Game UI and HUD:** Turn telemetry and game state into responsive instruments or menus. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
+- **3D modeling and technical art:** Prepare and integrate modular geometry, rigs, UVs and PBR materials. [3D and technical art](services/technical-art.md).
+- **Animation and physical interactions:** Align hands, tools or characters so animations and gameplay transitions match. [Imperial physical interactions](projects/imperial-fire-department/physical-interactions.md).
+- **Debugging and integration:** Trace a failing mechanic or Windows crash and scope the fix. [Native crash case study](projects/wizzard4s/crash-diagnostics.md).
+- **Vehicle systems and development tools:** Integrate handling and race rules, or make builds easier to update and recover. [Vehicle engineering](case-studies/warsaw-racing.md) · [Patch tooling](projects/forsaken/development-infrastructure.md).
 
-**[Explore Game Development Services](services/game-development.md)** · Start with one feature or a focused paid pilot.
+[Explore a scoped paid pilot](services/game-development.md#how-we-work-together) · [Evidence and technical skills](recruitment/technical-skills.md)
 
 ## Current project role
 
-**[Imperial Roleplay: Lead Developer](experience/imperial-roleplay.md)** · I set technical priorities, develop and integrate FiveM resources, connect gameplay to NUI, and prepare fixes and releases. [Imperial Fire Department](case-studies/emergency-response.md) shows those responsibilities through a physical rescue; the [Vehicle HUD](case-studies/vehicle-hud.md) shows the interface side.
+**[Lead Developer — Imperial Roleplay](experience/imperial-roleplay.md)** · As the project’s sole active developer, I set technical priorities, implement Lua/CfxLua resources, integrate gameplay and NUI, troubleshoot failures and prepare releases. [Imperial Fire Department](case-studies/emergency-response.md) shows those responsibilities through a physical rescue; the [Vehicle HUD](case-studies/vehicle-hud.md) shows the interface side.
 
 ## Game development
 
@@ -56,12 +56,14 @@ A custom controller turns player input into Ackermann steering, torque and surfa
 
 ## Engineering samples
 
-**Two inspectable game-code samples · 132 automated cases passed on each of Windows and Linux**
+### Engineering Work You Can Inspect
+
+**Two public game frameworks · 132 distinct automated cases passed on each of Windows and Linux**
 
 | Sample | What to inspect | Reproduce it |
 | --- | --- | --- |
-| <a name="wizzard-combat-framework-v100"></a>**WIZZARD Combat Framework** · C# / .NET / Godot | Deterministic 60 Hz combat, explicit commitment, input buffering and hit deduplication | [Source and setup](engineering-samples/wizzard-combat-framework/README.md) · [Architecture](engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [33-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) · [Windows gameplay](engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) |
-| <a name="wizzard-physical-interaction-framework-v100"></a>**WIZZARD Physical Interaction Framework** · Lua / CfxLua | One winner for each contested object reservation, revisioned state and transfer recovery | [Source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [99-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) |
+| <a name="wizzard-combat-framework-v100"></a>**WIZZARD Combat Framework** · C# / .NET / Godot | Deterministic 60 Hz combat, explicit commitment, input buffering and hit deduplication | [Combatant state and input](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Training runtime](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/TrainingMatch.cs) · [Architecture](engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [33-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) · [Setup and Windows gameplay](engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) |
+| <a name="wizzard-physical-interaction-framework-v100"></a>**WIZZARD Physical Interaction Framework** · Lua / CfxLua | One winner for each contested object reservation, revisioned state and transfer recovery | [Interaction state and requests](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [Client snapshots](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/client/sync.lua) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [99-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) · [Setup](engineering-samples/wizzard-physical-interaction-framework/docs/INSTALL.md) |
 
 ## Native engine and multiplayer infrastructure
 
@@ -73,9 +75,15 @@ Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local s
 
 ## Game UI and technical art
 
+### 3D Modeling & Technical Art
+
+I work on modular environments, materials, rig and animation integration, and the placement that makes an asset usable in game. [Explore the work and how it fits into gameplay](services/technical-art.md).
+
 - <a name="vehicle-telemetry-and-nui"></a>**[Imperial Vehicle HUD](case-studies/vehicle-hud.md):** turn speed, RPM, gears and fuel updates into responsive instruments. [Try the independent browser exhibit](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
 - **[FORSAKEN technical art](projects/forsaken/technical-art.md):** integrate skeletal rigs, pose correction and PBR environments with gameplay and animation.
 - <a name="wizzard-drive"></a>**[WIZZARD Drive](case-studies/wizzard-drive.md):** compare procedural vehicle geometry and near-field clipping in a browser renderer.
+
+<img src="assets/branding/wizzard-interactive.jpg" alt="WIZZARD Interactive" width="520">
 
 ## Web and business software
 
@@ -83,8 +91,9 @@ Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local s
 
 ## Contact
 
-I’m available for paid international remote roles and contracts in gameplay, game systems, game UI and tools. I work best with written, asynchronous communication.
+**Have a game project? Let’s work together.** Send the engine and what you want to get working. I’m available for one feature, a paid prototype, a technical fix or ongoing support by agreement. I work in writing, asynchronously.
 
-**[Tell me what you’re building](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · [Paid pilots and delivery](services/game-development.md#how-we-work-together) · Discord: `unclewizzard_` · [Web studio contact](https://chmwebstudio.pl/kontakt)
+**[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)  
+[Game development services](services/game-development.md) · [Recruitment and public code](recruitment/game-development.md) · [Web studio contact](https://chmwebstudio.pl/kontakt)
 
-[Evidence, ownership and verification](recruitment/technical-skills.md#reading-the-evidence) · [Full recruitment page](recruitment/game-development.md)
+[Evidence, ownership and verification](recruitment/technical-skills.md#reading-the-evidence)
