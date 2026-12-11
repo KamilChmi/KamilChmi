@@ -9,7 +9,7 @@ I build gameplay systems and the software behind interactive products: combat an
 **[WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · Game development and interactive systems  
 **[CHM Web Studio](https://chmwebstudio.pl/)** · Websites, commerce and business applications
 
-**[Game studio recruitment →](recruitment/game-development.md)** · [Game projects](#game-development) · [Web projects](#web-and-business-software) · [Engineering samples](#engineering-samples)
+**[Game studio recruitment →](recruitment/game-development.md)** · [Game projects](#game-development) · [Web projects](#web-and-business-software) · [Engineering samples](#engineering-samples) · **[C# Combat Framework](engineering-samples/wizzard-combat-framework/README.md)**
 
 ## Game development
 
@@ -86,6 +86,16 @@ Watch and jewellery collections, product details and a demonstration cart. No pr
 [Storefront case study](case-studies/maison-noir.md) · [Open the public demo](https://demo-vercel-mainson.vercel.app/)
 
 ## Engineering Samples
+
+### WIZZARD Combat Framework v1.0.0
+
+**C# / .NET 10 · Engine-independent gameplay core · Godot .NET adapter**
+
+A deterministic 60 Hz combat lab with two-stage input buffering, explicit commitment, cooldowns, and target deduplication. Reproduce the same trace in the console or inspect the Godot adapter. The published sample was produced with AI assistance; it is independent of FORSAKEN.
+
+[Read the source and build instructions](engineering-samples/wizzard-combat-framework/README.md) · [Inspect xUnit tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [Windows and Linux CI](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml)
+
+### Hotel Booking Core
 
 **Hotel Booking Core · TypeScript / Node.js 24**
 

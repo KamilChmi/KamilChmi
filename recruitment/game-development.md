@@ -5,7 +5,15 @@ Poland · Programming since 2020 · Available for international remote roles and
 
 I build gameplay systems where the player, the interface and the world stay in sync. My strongest examples are a multi-stage FiveM rescue prototype, a live vehicle telemetry interface and a Godot .NET combat project in development. I’m interested in gameplay programming, game UI programming and technical game development.
 
-**Start here: [Watch Imperial Fire Department (3:28)](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Try the vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Contact me](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)**
+**Start here: [Read and run the C# combat framework](../engineering-samples/wizzard-combat-framework/README.md) · [Watch Imperial Fire Department (3:28)](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Try the vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Contact me](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)**
+
+## Runnable C# gameplay sample
+
+**WIZZARD Combat Framework v1.0.0 · C# / .NET 10 · Godot .NET**
+
+Inspect an engine-independent combat state machine, bounded input buffering and hit registration. The core includes xUnit tests for resource commitment, timing boundaries, interrupted actions and duplicate hits. The Godot adapter uses the same core; its scene was verified headlessly on Linux. No graphical or Windows executable verification is claimed. This is an independent, AI-assisted engineering sample, not part of FORSAKEN.
+
+[Source and setup](../engineering-samples/wizzard-combat-framework/README.md) · [Architecture](../engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Godot demo source](../engineering-samples/wizzard-combat-framework/demo/Wizzard.Combat.Godot) · [CI results](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml)
 
 ## Selected work
 
