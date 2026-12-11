@@ -15,7 +15,19 @@ Dates and party → availability → room choice → server quote
 → transaction and conflict check → booking record → admin calendar
 ~~~
 
-[![Public Tatra Grand Resort demonstration homepage](https://chmwebstudio.pl/images/portfolio/chm644-live-tatra-grand-resort.png)](https://tatra-grand-resort-portfolio-demo.vercel.app/)
+<img src="../assets/evidence/tatra-s0853-hotel-home.webp" width="620" alt="Tatra public demo homepage">
+
+<img src="../assets/evidence/tatra-s0853-booking-calendar.webp" width="540" alt="Tatra public demo stay date picker">
+
+<img src="../assets/evidence/tatra-s0853-booking-summary.webp" width="540" alt="Tatra public demo showing illustrative prices and the selected stay">
+
+### Local administration
+
+<img src="../assets/evidence/tatra-admin-dashboard-s081.webp" width="620" alt="Local administration dashboard with an empty fictional database">
+
+This capture comes from the separate local admin build with an empty fictional database. It is not accessible through the public demo and does not show real guests.
+
+[Run the extracted date, calendar and pricing rules](../engineering-samples/hotel-booking-core/README.md).
 
 ## Evidence and limits
 

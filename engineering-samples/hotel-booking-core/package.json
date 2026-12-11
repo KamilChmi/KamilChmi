@@ -1,0 +1,13 @@
+{
+  "name": "wizzard-hotel-booking-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure date, calendar and pricing rules from a fictional booking project.",
+  "type": "module",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

@@ -1,0 +1,30 @@
+name: Engineering samples
+on:
+  push:
+    paths:
+      - "engineering-samples/hotel-booking-core/**"
+      - ".github/workflows/engineering-samples.yml"
+  pull_request:
+    paths:
+      - "engineering-samples/hotel-booking-core/**"
+      - ".github/workflows/engineering-samples.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hotel-booking-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: engineering-samples/hotel-booking-core
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.24.0"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test

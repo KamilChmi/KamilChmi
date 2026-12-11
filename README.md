@@ -9,6 +9,8 @@ I build gameplay systems and the software behind interactive products: combat an
 **[WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · Game development and interactive systems  
 **[CHM Web Studio](https://chmwebstudio.pl/)** · Websites, commerce and business applications
 
+[Game development](#game-development) · [Web projects](#web-and-business-software) · [Engineering samples](#engineering-samples)
+
 ## Game development
 
 ### IMPERIAL FIRE DEPARTMENT
@@ -45,19 +47,53 @@ A secondary browser simulation showing procedural vehicle geometry and near-fiel
 
 ### Tatra Grand Resort
 
-**Original fictional resort demo · Booking workflow and local back office**
+**Original fictional resort demo · React / Next.js · Local PostgreSQL / Prisma**
 
-Six room categories and a four-stage booking flow. The separate local implementation calculates prices on the server, checks date-range conflicts and uses a PostgreSQL/Prisma-backed admin workflow.
+Six room categories and a four-stage booking flow. A separate local back office adds server quotes, conflict checks and administration.
 
-[<img src="https://chmwebstudio.pl/images/portfolio/chm644-live-tatra-grand-resort.png" alt="Tatra Grand Resort public demonstration: resort homepage" width="560">](https://tatra-grand-resort-portfolio-demo.vercel.app/)
+<img src="assets/evidence/tatra-s0853-hotel-home.webp" width="640" alt="Original Tatra Grand Resort public project homepage">
 
-[Booking engineering case study](case-studies/tatra-grand-resort.md) · [Open the public demo](https://tatra-grand-resort-portfolio-demo.vercel.app/)
+[Booking and admin case study](case-studies/tatra-grand-resort.md) · [Open the public demo](https://tatra-grand-resort-portfolio-demo.vercel.app/)
 
-| Project | What it demonstrates |
-| --- | --- |
-| [DOMMUR](case-studies/dommur.md) | Live business site: services, project galleries and routes to a quote. |
-| [Bistro Coffee & Cookies](case-studies/bistro-reservations.md) | Reservation UI: date and time selection, a nine-table floor plan and a separate SQLite implementation. |
-| [MAISON NOIR](case-studies/maison-noir.md) | Original e-commerce demo: collections, product pages, options and cart. |
+### DOMMUR
+
+**Live client website · Responsive HTML and CSS**
+
+Services, real project galleries and a direct path to request a quote.
+
+<img src="assets/evidence/dommur-s0851-hero.webp" width="510" alt="DOMMUR desktop website with services and quote navigation">
+
+[Website case study](case-studies/dommur.md) · [Open the live client site](https://dom-mur.pl/)
+
+### Bistro Coffee & Cookies
+
+**Reservation interface demo · Next.js · Separate local SQLite backend**
+
+Date and time selection feed an interactive nine-table plan. The demo does not send reservations.
+
+<img src="assets/evidence/bistro-s0852-desktop-map-full.webp" width="510" alt="Bistro demo floor plan used to choose a table">
+
+[Reservation case study](case-studies/bistro-reservations.md) · [Try the simulated reservation flow](https://bistro-2-0-demo.vercel.app/rezerwacja)
+
+### MAISON NOIR
+
+**Original storefront demo · React · Separate local Medusa.js architecture**
+
+Watch and jewellery collections, product details and a demonstration cart. No production checkout.
+
+<img src="assets/evidence/maison-s0855-hero-full-safe.webp" width="510" alt="MAISON NOIR storefront homepage with editorial campaign imagery">
+
+[Storefront case study](case-studies/maison-noir.md) · [Open the public demo](https://demo-vercel-mainson.vercel.app/)
+
+## Engineering Samples
+
+**Hotel Booking Core · TypeScript / Node.js 24**
+
+A runnable extract for civil dates, seasonal pricing, half-open stays and blocked nights. It comes from the fictional Tatra project and uses only synthetic example data. The automated checks cover leap days, Warsaw DST changes, adjacency and integer overflow.
+
+[Source, setup and example](engineering-samples/hotel-booking-core/README.md) · [Automated tests](engineering-samples/hotel-booking-core/test/booking.test.mjs)
+
+`npm ci` · `npm run typecheck` · `npm test`
 
 ## Technical focus
 
