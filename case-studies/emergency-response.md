@@ -1,6 +1,8 @@
-# Advanced Emergency Response Systems
+# IMPERIAL FIRE DEPARTMENT — Emergency Response Systems
 
 **FiveM / CfxLua / NUI · Local evaluation prototype**
+
+[Watch the 3:28 local gameplay showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
 
 ## Engineering challenge
 
@@ -23,6 +25,6 @@ An early run exposed a handover failure: the receiving medic remained in the amb
 - **Offline checks:** package integrity and regression checks were separate from play.
 - **Unverified:** production deployment, paid acceptance and synchronization across independent clients.
 
-No third-party map, footage, branding or source files are distributed in this case study.
+This case study links to evaluation footage only. No game source or third-party map files are distributed here. The station asset used in development is credited to [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO).
 
 [Back to the engineering portfolio](../README.md)

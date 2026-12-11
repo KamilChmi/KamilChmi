@@ -11,13 +11,15 @@ I build gameplay systems and the software behind interactive products: combat an
 
 ## Game development
 
-### Advanced Emergency Response Systems
+### IMPERIAL FIRE DEPARTMENT
 
 **Flagship gameplay project · FiveM / CfxLua / NUI · Solo local prototype**
 
 A playable rescue carries the same patient through extraction, stretcher transport, ambulance loading and hospital handover. Physical equipment, validated phase changes and recovery paths make the incident repeatable through normal controls.
 
-[Read the rescue systems case study](case-studies/emergency-response.md)
+[<img src="https://i.ytimg.com/vi/sCjpi1mm2Hg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgXChcMA8=&amp;rs=AOn4CLAhX7Xg8bKSSt1qznB6bZFHComp3A" alt="IMPERIAL FIRE DEPARTMENT gameplay: a firefighter secures an extracted patient on a stretcher." width="640">](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
+
+**[Watch Gameplay Showcase · 3:28](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · [Read the rescue systems case study](case-studies/emergency-response.md)
 
 ### Vehicle telemetry and NUI
 
