@@ -1,5 +1,9 @@
 cmake_minimum_required(VERSION 3.20)
 project(WizzardLuaToolchain LANGUAGES C)
+if(NOT DEFINED LUA_SOURCE_DIR OR LUA_SOURCE_DIR STREQUAL "")
+  message(FATAL_ERROR "Pass -DLUA_SOURCE_DIR=<verified Lua 5.4.9>/src")
+endif()
+file(TO_CMAKE_PATH "${LUA_SOURCE_DIR}" LUA_SOURCE_DIR)
 if(NOT EXISTS "${LUA_SOURCE_DIR}/lua.h" OR NOT EXISTS "${LUA_SOURCE_DIR}/lua.c")
   message(FATAL_ERROR "Pass -DLUA_SOURCE_DIR=<verified Lua 5.4.9>/src")
 endif()
@@ -9,8 +13,15 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
 foreach(cfg DEBUG RELEASE RELWITHDEBINFO MINSIZEREL)
   set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_${cfg} "${CMAKE_BINARY_DIR}/bin")
 endforeach()
-file(GLOB sources CONFIGURE_DEPENDS "${LUA_SOURCE_DIR}/*.c")
-list(REMOVE_ITEM sources "${LUA_SOURCE_DIR}/lua.c" "${LUA_SOURCE_DIR}/luac.c" "${LUA_SOURCE_DIR}/onelua.c" "${LUA_SOURCE_DIR}/ltests.c")
+# Pin the sources of the verified upstream release. Avoid a generated
+# VerifyGlobs script that could reinterpret Windows backslashes as escapes.
+set(sources
+  lapi.c lauxlib.c lbaselib.c lcode.c lcorolib.c lctype.c ldblib.c ldebug.c
+  ldo.c ldump.c lfunc.c lgc.c linit.c liolib.c llex.c lmathlib.c lmem.c
+  loadlib.c lobject.c lopcodes.c loslib.c lparser.c lstate.c lstring.c
+  lstrlib.c ltable.c ltablib.c ltm.c lundump.c lutf8lib.c lvm.c lzio.c
+)
+list(TRANSFORM sources PREPEND "${LUA_SOURCE_DIR}/")
 add_library(lua54 STATIC ${sources})
 target_include_directories(lua54 PUBLIC "${LUA_SOURCE_DIR}")
 if(MSVC)
