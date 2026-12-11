@@ -2,6 +2,12 @@
 
 Make the sword meet the target the player can see, then make the world around the fight reusable. FORSAKEN’s character and environment pipelines answer those two problems with rigs tied to gameplay and a modular city kit.
 
+## Character Modeling, Rigging & GLB Animation
+
+[From character rig to contact pose](#from-character-rig-to-contact-pose) is the gameplay part of the asset pipeline. For the Knight and Warden, the project record describes geometry, UVs, skinning, material authoring, skeletal clips and their GLB import into Godot. The 26-bone and 40-clip counts apply to each character asset, not the full game animation inventory.
+
+A GLB can carry the mesh, skin and clips together. In a browser integration, the next check would be its loading, material appearance and clip playback in the actual renderer, against the agreed geometry and texture budgets. These FORSAKEN assets are not published or verified in Three.js.
+
 ## From character rig to contact pose
 
 The Forsaken Knight and Frost Warden each have a documented 26-bone rig and 40 embedded clips per character GLB. Geometry, UVs, skinning, materials, animation and validation form one production workflow that also brings original weapon models and environment geometry into Godot. AI-assisted and procedural production contribute to that inventory; it is not a record of what one person made by hand.
@@ -19,7 +25,7 @@ Foot placement anchors to the ground in world space: inverse kinematics, leg con
 | Dedicated interior floor finishes | 7 |
 | Reusable architectural modules | 56 |
 
-Reusable material sets let multiple modules share textures while preserving visual continuity. The kit includes 22 base-color, 15 normal and 15 packed occlusion/roughness/metallic maps. UV changes align grain, tile direction and scale across timber, roofs and floors. Those counts describe the development inventory; frame-rate evidence is tracked separately.
+Reusable material sets let multiple modules share textures while preserving visual continuity. The kit includes 22 base-color, 15 normal and 15 packed occlusion/roughness/metallic maps. UV changes align grain, tile direction and scale across timber, roofs and floors. The kit combines reusable façades, roof sections, doors, arches, windows and interior surfaces. In the [physical building integration](world-architecture.md#physical-building-access), hinge leaves move separately from the shell and check obstructions before closing. The counts are documented inventory, not manual-authorship counts or performance benchmarks.
 
 ## Real-time atmosphere and effect budgets
 

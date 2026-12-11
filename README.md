@@ -4,23 +4,19 @@
 **WIZZARD Interactive · Lead Developer at Imperial Roleplay**  
 Poland · Programming since 2020 · Paid international remote collaboration
 
-I build gameplay systems, write custom mechanics and integrate UI, animation and 3D assets into games. I can take on a single feature, trace a technical problem or support an existing team. My work spans C#, Godot, Lua/CfxLua, FiveM and native C++.
+I build gameplay mechanics, browser games and interfaces that respond to live game state. I also integrate 3D assets, rigs and animation, debug existing systems and build development tools. Available for one paid feature, a scoped pilot or ongoing remote collaboration in writing.
 
-**Have a game project? Let’s work together.** [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_`  
-**[GameDev services](services/game-development.md)** · **[Selected games](#game-development)** · **[Public source](#engineering-samples)** · [Recruitment](recruitment/game-development.md)
+**Contact:** [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_`
+[Recruitment](recruitment/game-development.md) · [Selected games](#game-development) · [Public source and CI](#engineering-samples)
 
 ## How I Can Help Your Game
 
-- **Gameplay programming:** Combat, abilities and encounter logic. [C# combat code and demo](engineering-samples/wizzard-combat-framework/README.md).
-- **FiveM development:** Build a custom resource, add an interaction or integrate a feature. [Imperial rescue systems](case-studies/emergency-response.md).
-- **Multiplayer systems:** Resolve competing claims and recover interrupted interactions. [Lua interaction framework](engineering-samples/wizzard-physical-interaction-framework/README.md).
-- **Game UI and HUD:** Turn telemetry and game state into responsive instruments or menus. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
-- **3D modeling and technical art:** Prepare and integrate modular geometry, rigs, UVs and PBR materials. [3D and technical art](services/technical-art.md).
-- **Animation and physical interactions:** Align hands, tools or characters so animations and gameplay transitions match. [Imperial physical interactions](projects/imperial-fire-department/physical-interactions.md).
-- **Debugging and integration:** Trace a failing mechanic or Windows crash and scope the fix. [Native crash case study](projects/wizzard4s/crash-diagnostics.md).
-- **Vehicle systems and development tools:** Integrate handling and race rules, or make builds easier to update and recover. [Vehicle engineering](case-studies/warsaw-racing.md) · [Patch tooling](projects/forsaken/development-infrastructure.md).
+- **[Game Programming](services/game-development.md):** Mechanics, combat, AI, gameplay state and technical integration. [C# source and demo](engineering-samples/wizzard-combat-framework/README.md).
+- **[Web Game Development](services/web-game-development.md):** Browser gameplay, simulation, rendering and game state in TypeScript. [WIZZARD Drive](case-studies/wizzard-drive.md).
+- **[Game UI/UX](services/game-ui-ux.md):** HUDs, menus, telemetry and feedback tied to game state. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
+- **[3D Modeling & Technical Art](services/technical-art.md):** Modular environments, UVs and PBR materials, character rigs and GLB animation. [FORSAKEN technical art](projects/forsaken/technical-art.md).
 
-[Explore a scoped paid pilot](services/game-development.md#how-we-work-together) · [Evidence and technical skills](recruitment/technical-skills.md)
+[Debugging and development tools](services/game-development.md#additional-engineering-support) · [Start with a paid pilot](services/game-development.md#how-we-work-together)
 
 ## Current project role
 

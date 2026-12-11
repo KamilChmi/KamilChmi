@@ -33,6 +33,6 @@ An earlier run exposed two separate blockers: the medic stayed seated in the amb
 
 **Contribution and assets.** Kamil Chmielowski directed, integrated and locally playtested the project with AI-assisted implementation. The case study shares approved gameplay and original documentation, not private source, calibration or map files. [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO) created the separate Sandy Shores station MLO used in development.
 
-[Back to the engineering portfolio](../README.md)
+[Game UI/UX services](../services/game-ui-ux.md) · [Back to the engineering portfolio](../README.md)
 
 **Working on something similar?** [FiveM gameplay or integration help](../services/game-development.md#primary-services) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

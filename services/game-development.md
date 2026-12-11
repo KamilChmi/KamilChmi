@@ -1,18 +1,14 @@
 # Game Development Services — WIZZARD Interactive
 
-**Need a gameplay feature, a custom HUD or a broken system fixed?** I’m Kamil Chmielowski, a game developer and technical generalist. I work on scoped assignments and ongoing integration across FiveM/Lua, C#/Godot, game UI and technical art. I currently lead development at Imperial Roleplay.
+**Need a gameplay feature, a custom HUD or a broken system fixed?** I’m Kamil Chmielowski, a game developer and technical generalist. I take on scoped gameplay features, browser game development, UI integration and technical fixes. I currently lead development at Imperial Roleplay.
 
 **[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Review engineering experience](../recruitment/game-development.md)
 
 Based in Poland. Paid international remote collaboration, with written, asynchronous communication. A single feature, a paid pilot or ongoing project support can all work. Price, dates and terms are agreed after scoping.
 
+**[Web Game Development](web-game-development.md)** · **[Game UI/UX](game-ui-ux.md)** · **[3D Modeling & Technical Art](technical-art.md)**
+
 ## Primary services
-
-### FiveM gameplay and custom resources
-
-Add a job or interaction mechanic, build a custom resource, or fix unreliable behavior in an existing one. I can work on equipment and object lifecycles, character and vehicle interactions, server-side gameplay checks and NUI integration. You can hire me for one feature without commissioning an entire server.
-
-**Relevant work:** [Imperial Roleplay technical leadership](../experience/imperial-roleplay.md) · [Physical rescue gameplay](../case-studies/emergency-response.md) · [Public CfxLua interaction code](../engineering-samples/wizzard-physical-interaction-framework/README.md). I assess compatibility with your specific framework, resource versions and dependencies before quoting.
 
 ### Gameplay systems in C# and Godot
 
@@ -20,11 +16,17 @@ Implement an ability, encounter or interactive world object; improve an attack t
 
 **Relevant work:** [Playable combat lab and tests](../engineering-samples/wizzard-combat-framework/README.md) · [FORSAKEN combat and encounters](../projects/forsaken/gameplay-systems.md). My strongest directly inspectable C# engine evidence is Godot, not production Unity or Unreal work.
 
+### FiveM gameplay and custom resources
+
+Add a job or interaction mechanic, build a custom resource, or fix unreliable behavior in an existing one. I can work on equipment and object lifecycles, character and vehicle interactions, server-side gameplay checks and NUI integration. You can hire me for one feature without commissioning an entire server.
+
+**Relevant work:** [Imperial Roleplay technical leadership](../experience/imperial-roleplay.md) · [Physical rescue gameplay](../case-studies/emergency-response.md) · [Public CfxLua interaction code](../engineering-samples/wizzard-physical-interaction-framework/README.md). I assess compatibility with your specific framework, resource versions and dependencies before quoting.
+
 ### Game UI, HUD and NUI
 
 Build and wire a HUD, a contextual menu or a gameplay interface from an existing design. When the display lags the game, I trace which data is sent, when it updates and how the UI handles missing or stale state.
 
-**Relevant work:** [Imperial Vehicle HUD](../case-studies/vehicle-hud.md) · [Try the independent telemetry demo](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Imperial rescue NUI](../case-studies/emergency-response.md).
+**Relevant work:** [Imperial Vehicle HUD](../case-studies/vehicle-hud.md) · [Try the independent telemetry demo](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Imperial rescue NUI](../case-studies/emergency-response.md) · [Game UI/UX services](game-ui-ux.md).
 
 ## Additional engineering support
 

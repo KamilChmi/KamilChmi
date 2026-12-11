@@ -4,6 +4,8 @@
 
 Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. An **earlier** client completed the local login-to-world path; world entry with the modernized client is still open.
 
+[Debugging and technical integration services](../services/game-development.md#additional-engineering-support)
+
 ## From access violation to root cause
 
 The Windows client was exiting with a native access violation. The investigation matched the failing executable to its PDB, resolved the failure to the message-dialog lifecycle, and traced it to a close path that tried to remove an entry from an empty stack. A guard was added to both affected client variants. The diagnosis and change are documented; an independent regression rerun is still missing.

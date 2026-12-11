@@ -3,6 +3,8 @@
 **Vehicle simulation and open-world engineering · Roblox / Luau**  
 **Stage 02.2 CP10 HIGH · In development · Private implementation inspected**
 
+[Game programming services](../services/game-development.md) · [3D and technical art](../services/technical-art.md)
+
 In WARSAW RACING, how the car approaches a corner affects more than its feel. Driver input becomes wheel forces; the motion those forces produce determines whether the car clears the next race gate or earns drift points. Workshop setup and component damage change the same handling model that the race AI drives.
 
 ## Selected engineering work

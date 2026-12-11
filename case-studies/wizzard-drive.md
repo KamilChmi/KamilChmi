@@ -2,6 +2,10 @@
 
 **Independent browser driving simulation · TypeScript / React / SVG**
 
+Traffic and the player simulation move independently, while a custom SVG renderer keeps nearby vehicles readable and the HUD follows speed and other live instrument signals.
+
+[Play on the WIZZARD home page](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Rendering comparison](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/chm-drive) · [Web game development services](../services/web-game-development.md)
+
 ## Engineering challenge
 
 The old renderer combined a scaled rear sprite with incomplete side surfaces. At close range the rear could vanish while large flat polygons stayed on screen. Tweaking sprite size did not fix the discontinuous mesh.

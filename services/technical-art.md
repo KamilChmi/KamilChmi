@@ -8,6 +8,14 @@ I’m Kamil Chmielowski. I help game teams build and integrate modular environme
 - **Materials and asset integration.** Improve UVs, prepare PBR materials and maps, and bring the asset into your project with agreed import settings. Budget geometry, textures and effects for your target platform before promising a performance result.
 - **Rigs and gameplay animation.** Integrate existing rigs and clips, tune grips and foot placement, or align an interaction to a moving object. Keep player control, collision and gameplay state in sync with what the animation shows.
 
+## Environment modeling and modular architecture
+
+Ashenhold’s [modular building kit and material pipeline](../projects/forsaken/technical-art.md#environment-materials-and-reusable-geometry) documents 56 reusable architectural modules, 27 PBR materials, 52 unique texture maps, 136 UV-improved meshes and seven interior floor finishes. The pieces cover façades, roofs, openings and interior surfaces; [the world architecture](../projects/forsaken/world-architecture.md#physical-building-access) shows how modules, collision and hinged doors fit together. Counts describe the v0.5.0B.2 project inventory. Geometry and texture budgets are scoped per assignment, not inferred from that inventory.
+
+## Character modeling, rigging and animation
+
+See the [Forsaken Knight and Frost Warden GLB pipeline](../projects/forsaken/technical-art.md#character-modeling-rigging--glb-animation): geometry, UVs, skinning, material setup, skeletal clips and in-engine pose corrections. For a browser game, a first paid asset can establish triangles, materials, rig constraints and clips on the actual target renderer. The existing character example was integrated in Godot; it does not certify Three.js compatibility or a client triangle budget.
+
 ## Project evidence
 
 | Project | What to inspect |
