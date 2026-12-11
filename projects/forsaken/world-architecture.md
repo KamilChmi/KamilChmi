@@ -1,5 +1,7 @@
 # FORSAKEN: world architecture
 
+A Waygate should bring the player into a new place and leave the old encounter behind. A house should open as a physical space, not as a teleport marker. FORSAKEN uses separate scene ownership and reusable world parts so new destinations and interiors can be added without rewriting combat or travel.
+
 | Location | Role in the documented build |
 | --- | --- |
 | Ashenhold | Capital sanctuary, physical building access and future RPG hub |
@@ -22,11 +24,11 @@ flowchart TD
     E --> G["Recover previous location if travel cannot complete"]
 ```
 
-Earlier owner gameplay showed the route **Ashenhold → Ashenwild → Blackmere → Ashenhold** on v0.5.0A.2 + HF1. A later owner review documents travel between Ashenhold and Blackmere on the v0.5.0B.2 material-stage build. Neither establishes every route, failure path or current build’s graphical stability.
+The earlier v0.5.0A.2 + HF1 owner session exercised **Ashenhold → Ashenwild → Blackmere → Ashenhold**. The v0.5.0B.2 material-stage review documents the Ashenhold–Blackmere leg separately. [The evidence ledger](verification-and-roadmap.md#evidence-ledger) tracks travel, failure-path and graphical-stability coverage by build.
 
 ## Physical building access
 
-The v0.5.0B.2 municipal inventory documents 30 integrated buildings, 13 archetypes and 56 reusable modules. Access uses 27 door entrances and 31 moving door leaves; three buildings are permanently open. Hinges move the physical leaves, and an obstruction-aware closing path checks before blocking a player. Interiors use ground-floor geometry, not an invisible passage transition.
+The modular city kit gives buildings different layouts without a bespoke asset for every street. The v0.5.0B.2 inventory documents 30 integrated buildings, 13 archetypes and 56 reusable modules, with 27 door entrances, 31 moving leaves and three permanently open buildings. Hinges move the physical leaves, and closing checks for obstructions. Once the doorway opens, the player steps into ground-floor geometry.
 
 Full runtime traversal of all 30 buildings remains open. The 210 semantic preparation markers designate future roles and points of interest; they are not populated NPCs or implemented merchant, dialogue, schedule or quest systems.
 

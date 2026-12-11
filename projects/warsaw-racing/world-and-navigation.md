@@ -1,8 +1,8 @@
 # Open world, navigation, and building access
 
-[WARSAW RACING engineering notes](README.md) · [Case study](../../case-studies/warsaw-racing.md)
+City geometry, a navigable road graph and a working door are separate deliverables. CP10 keeps district and road data apart from the geometry the player sees; individual spaces still have their own collision and interaction rules.
 
-**Evidence:** Static inspection of Stage 02.2 CP10. Scene inventory, world-planning data, and reachable runtime code are separate forms of evidence.
+[WARSAW RACING engineering notes](README.md) · [Case study](../../case-studies/warsaw-racing.md)
 
 ## City layout and review tools
 
@@ -20,4 +20,4 @@ The older grid contains 32,376 passable cells; an independent static graph check
 
 The place contains 54 configured residential door models with distinct entrance keys. The enabled server controller binds native interaction prompts to a hinge, door leaf, and entrance offset. For each angular step, it checks a padded volume for obstacles and characters. It can try the opposite opening direction, hold an obstructed door, or defer auto-close. A bounded update loop handles moving, open, and paused doors rather than scanning the whole district every frame.
 
-The residential inventory records 18 buildings and 54 lobbies, with detailed stairs in seven. Static scene and controller inspection do not establish that all entrances, staircases, door recovery paths, or streamed districts were played through on CP10.
+The residential inventory records 18 buildings and 54 lobbies, with detailed stairs in seven. The audit inspected the CP10 scene and controller; full traversal of entrances, stairs, recovery paths and streamed districts remains open. See [CP10 evidence and runtime gaps](verification.md).

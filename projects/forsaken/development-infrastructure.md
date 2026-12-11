@@ -1,12 +1,14 @@
 # FORSAKEN: development infrastructure
 
+Avoid paying the build/import cost when the inputs have not changed. When they do change, prove the update matches the intended build and keep a way back. FORSAKEN uses separate startup and patch paths to solve those two problems.
+
 ## FAST START: prepare only when needed
 
-The startup tooling records a successful preparation and reuses it when C# sources, assets, engine identity, managed assemblies and the import cache still match. Changes invalidate the relevant preparation, so compilation and import run conditionally. Startup timing reports help distinguish preparation from launching the game. The design reduces avoidable work; it does not establish a measured startup improvement on every machine.
+The startup tooling records a successful preparation and checks C# sources, assets, engine identity, managed assemblies and the import cache before reusing it. When one of those facts changes, the affected preparation is invalidated and compilation or import runs if needed. Timing reports separate preparation from launching the game, so a slow import is not mistaken for slow gameplay startup. No measured improvement across machines is claimed.
 
 ## Incremental Patch Pipeline 2.0
 
-A private PowerShell workflow handles versioned updates against a manifest of roughly 1,300 development files in the documented baseline. That count includes source, assets and development files, not personal lines of code.
+A PowerShell workflow applies a versioned update against a manifest of roughly 1,300 development files in the documented baseline. It treats an update as a candidate to validate and recover from, rather than a folder of files to copy over a working game. The inventory includes source, assets and development files.
 
 1. Check the installed baseline version and hashes before changing anything.
 2. Stage additions, replacements and removals against the target inventory.

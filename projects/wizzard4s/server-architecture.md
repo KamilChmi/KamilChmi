@@ -1,8 +1,8 @@
-# Local server architecture and SQL recovery
+# Restoring the local MMORPG services
 
 [Engineering notes](README.md) · [Case study](../../case-studies/wizzard4s.md)
 
-The project report describes a seven-service Windows test environment backed by Microsoft SQL Server. The services had separate readiness conditions: a running process did not prove that downstream dependencies were reachable or that a session could enter a world.
+The local restoration covered seven Windows service roles backed by Microsoft SQL Server. A process could be running while a downstream dependency was unavailable, so the investigation followed readiness and session progression rather than relying on process counts.
 
 ```mermaid
 flowchart LR
@@ -22,16 +22,12 @@ flowchart LR
     Services -. "Database dependencies" .-> DB["SQL Server"]
 ```
 
-This is a conceptual view of responsibilities and the user journey, not an actual topology, a transport map, or a connection specification.
+This is a conceptual view of responsibilities and player progression, not an operational topology.
 
-## Service readiness and session progression
+## Database recovery without broad grants
 
-The work covered initialization order, process dependencies, local TCP/IP and UDP communication, and Windows-to-container connectivity. The earlier client was reported to connect and authenticate, select a server and channel, list and select a character, and complete the map-service handoff. Troubleshooting involved correlating the stage of failure with Winsock diagnostics, session state, and client/server compatibility.
+A service could not write events because its daily logging destination was missing. The project verified the expected structure, restored the missing destination, and let the existing writer insert records without broad database privileges. Related work covered backup verification and restoration, legacy 32-bit ODBC, stored procedures, collation, and connectivity between Windows and a SQL Server container under Docker/WSL2. Settings for memory and parallelism were reviewed without a measured performance claim.
 
-The modernized client’s launch is a separate milestone. Compatibility with the server’s existing authorization requirements remains in development. This documentation does not describe any method for weakening or bypassing the controls.
+## From login to the map service
 
-## SQL Server recovery and logging
-
-The local database work covered SQL Server in Docker with WSL2, backup verification and restoration, legacy 32-bit ODBC compatibility, collation, stored procedures, and targeted service permissions. The report also records environment-level memory and parallelism configuration; no performance gain is attributed to those settings.
-
-A useful example was the missing daily logging destination: the project report describes validating the expected structure, restoring the missing object, and allowing the logging identity to insert records without broad database privileges. This illustrates both dependency diagnosis and least privilege. The example is conceptual; no actual schemas, database backups, accounts, or commands are published.
+The earlier client was reported to connect and authenticate, select a server and channel, list and select a character, and complete the map-service handoff. Troubleshooting correlated session stages, Winsock diagnostics, process dependencies, and local TCP/IP or UDP behavior. The modernized client’s Windows launch is a separate milestone. Compatibility with the server’s existing authorization and the current client’s world entry are still in development.

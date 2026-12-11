@@ -2,26 +2,22 @@
 
 [Return to case study](../../case-studies/wizzard4s.md)
 
-WIZZARD4S is a local research project using an existing legacy MMORPG codebase. The baseline described here is **Stage 00.8.5**. This section separates inherited project scale from the work of restoring, debugging, and building it.
+WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring its native Windows client onto a newer build toolchain. The useful distinction is between rebuilding the program, launching it, and getting a fully authenticated session into the game world.
 
-| Measure | Documented figure | What it describes |
-| --- | ---: | --- |
-| C++ source files | 1,248 | Existing codebase |
-| Header files | 1,349 | Existing codebase |
-| Visual Studio solutions | 38 | Existing development environment |
-| Server services | 7 | Local service environment described by the report |
-| Files in the integrated development package | 4,629 | Stage 00.8.5 inventory, not authored output |
-| Native objects | 290 | Documented build inventory, not an incremental benchmark |
+| Engineering thread | What it shows |
+| --- | --- |
+| [Crash investigation](crash-diagnostics.md) | Used the matching PDB to turn an access violation into a concrete lifecycle fix. |
+| [Native client and renderer](native-modernization.md) | Rebuilt and launched the native client with MSVC v143; worked on the existing Direct3D 9 renderer. |
+| [Server and database recovery](server-architecture.md) | Restored the seven-service local environment and isolated a SQL logging failure. |
+| [Build and launch engineering](build-infrastructure.md) | Separated dependency restoration, builds, isolated deployment, and normal startup. |
 
-## Read by discipline
+## Verification
 
-- [Server, sessions, and database](server-architecture.md): local service orchestration, prior world-entry evidence, and a least-privilege logging repair.
-- [Native client and renderer](native-modernization.md): MSVC toolchain migration, Windows launch evidence, and Direct3D 9 work.
-- [Crash diagnostics](crash-diagnostics.md): narrowing a generic access violation to a UI lifecycle rule.
-- [Build and launch engineering](build-infrastructure.md): differentiating a full build, incremental rebuild, isolated deployment, and ordinary launch.
+| Milestone | What is documented |
+| --- | --- |
+| Native build and launch | Stage 00.8.5 report: rebuilt executable launched on Windows 11; matching PDB generated. |
+| Login to world | Earlier client only. No current-client world entry or multi-client acceptance. |
+| Crash correction | Root cause, reported guard, and affected variants. Independent regression replay is outstanding. |
+| Graphics and build performance | Changes to the existing renderer and the build pipeline. One full-build timing, with no measured improvement, renderer migration, or stability certification. |
 
-## Evidence boundary
-
-The project report records native build and launch of the modernized client on Windows 11. It separately records a full local world entry with an earlier client. No new runtime or performance test was run for this portfolio update. The latest client-to-world path, repeatable rendering stability, performance baselines, and production security remain unverified.
-
-These notes are a newly written, sanitized account of AI-assisted project work and integration. They do not distribute any original game source, build packages, binaries, assets, symbols, player data, runtime logs, or configuration.
+No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of Kamil’s project direction, integration, and local R&D, with AI-assisted implementation.

@@ -2,149 +2,77 @@
 
 # Kamil Chmielowski
 
-**Game Developer | FiveM Lead Developer at Imperial Roleplay | Gameplay Systems & Native C++**  
+**Game Developer | Lead Developer at Imperial Roleplay | Gameplay Systems & Native C++**  
 Poland · Programming since 2020 · Available for paid international remote work
 
-I work on C# and Lua gameplay systems, multiplayer interactions, game UI and developer tooling. The public samples let you review the code and tests; the case studies cover larger projects whose source remains private.
+I build gameplay systems that connect player input, animation, physics and game state. At Imperial Roleplay, I lead technical development as its sole active developer. My work spans C# combat, Lua multiplayer systems, game UI and native Windows client modernization.
 
-**[Game studio recruitment](recruitment/game-development.md)** · **[Technical evidence](recruitment/technical-skills.md)** · [Engineering samples](#engineering-samples) · [WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)
+**[Watch gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Inspect source](#engineering-samples)** · **[GameDev recruitment](recruitment/game-development.md)** · **[Contact](#contact)**  
+[Selected game projects](#game-development) · [Technical leadership](#current-project-role) · [Technical skills](recruitment/technical-skills.md)
 
 ## Current project role
 
-**[Imperial Roleplay: Lead Developer](experience/imperial-roleplay.md)** · As the project's sole active developer, I handle its technical direction, FiveM resources, gameplay integration, NUI and release preparation. This is my current project role, not a claim of studio employment or authorship of the full server.
+**[Imperial Roleplay: Lead Developer](experience/imperial-roleplay.md)** · I set technical priorities, develop and integrate FiveM resources, connect gameplay to NUI, and prepare fixes and releases. [Imperial Fire Department](case-studies/emergency-response.md) shows those responsibilities through a physical rescue; the [Vehicle HUD](case-studies/vehicle-hud.md) shows the interface side.
 
 ## Game development
 
 ### IMPERIAL FIRE DEPARTMENT
 
-**Flagship gameplay project · FiveM / CfxLua / NUI · Solo local prototype**
+**FiveM / CfxLua / NUI · Recorded solo gameplay and private source audit**
 
-A playable rescue carries the same patient through extraction, stretcher transport, ambulance loading and hospital handover. Physical equipment, validated phase changes and recovery paths make the incident repeatable through normal controls.
+Equip the engine, stabilize a wreck, extract the patient, load the ambulance and hand the same patient to a medic. Server-controlled progression waits for observed transfers, while animation and vehicle-local anchors keep physical interactions aligned.
 
-[<img src="https://i.ytimg.com/vi/sCjpi1mm2Hg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgXChcMA8=&amp;rs=AOn4CLAhX7Xg8bKSSt1qznB6bZFHComp3A" alt="IMPERIAL FIRE DEPARTMENT gameplay: a firefighter secures an extracted patient on a stretcher." width="640">](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
+[<img src="https://i.ytimg.com/vi/sCjpi1mm2Hg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgXChcMA8=&amp;rs=AOn4CLAhX7Xg8bKSSt1qznB6bZFHComp3A" alt="Imperial Fire Department: moving the rescued patient onto a stretcher." width="640">](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
 
-**[Watch Gameplay Showcase · 3:28](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · [Read the rescue systems case study](case-studies/emergency-response.md)
+**[Watch the 3:28 showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · [Rescue systems and recovery](case-studies/emergency-response.md)
 
 ### FORSAKEN
 
 **Original third-person dark fantasy action RPG · Godot .NET / C# · In development**
 
-Melee contacts are sampled from an animated blade and resolved through the combat rules. The project combines abilities, a three-phase boss and travel between regions. Earlier local gameplay and the current development inventory are documented separately.
+Explore Ashenhold, Ashenwild and Blackmere and fight the Frost Warden. The combat system buffers input without cutting short committed attacks, samples the moving blade from the animated pose, and hands control to and from in-engine cinematics.
 
-[Read the case study](case-studies/forsaken.md) · [Explore the engineering notes](projects/forsaken/README.md)
+[Game and engineering case study](case-studies/forsaken.md) · [World, combat and technical art](projects/forsaken/README.md)
 
 ### WARSAW RACING
 
-**Vehicle gameplay and open-world engineering · Roblox / Luau · In development**
+**Roblox / Luau · Vehicle gameplay and open-world engineering · Private source audit**
 
-The case study follows player input into custom driving logic and Roblox physics, then connects that vehicle work to race rules, navigation and city infrastructure. The CP10 findings come from a static audit, not a new Studio playtest.
+A custom controller turns player input into Ackermann steering, torque and surface-aware tire forces. Race rules use the resulting motion for directional checkpoints and drift scoring. Scripted rivals drive through the same simulation path.
 
-[Read the case study](case-studies/warsaw-racing.md) · [Explore the engineering notes](projects/warsaw-racing/README.md)
+[Vehicle and racing case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md)
 
 ## Engineering samples
 
-### WIZZARD Combat Framework v1.0.0
+**Two inspectable game-code samples · 132 automated cases passed on each of Windows and Linux**
 
-**C# / .NET 10 · Engine-independent gameplay core · Godot .NET adapter**
-
-A deterministic 60 Hz combat lab with two-stage input buffering, explicit commitment, cooldowns, and target deduplication. Reproduce the same trace in the console or inspect the Godot adapter. The published sample was produced with AI assistance; it is independent of FORSAKEN.
-
-[Read the source and build instructions](engineering-samples/wizzard-combat-framework/README.md) · [Inspect xUnit tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [Windows and Linux CI](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml)
-
-### WIZZARD Physical Interaction Framework v1.0.0
-
-**Lua / CfxLua · FiveM source sample**
-
-A shared object can be carried, offered or loaded without granting two players the same reservation. The core separates object identity from the network entity and rejects stale operations. Core and mocked adapter tests cover conflicts and recovery; live FiveM and two-client verification are pending.
-
-[Read the source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Windows and Linux CI](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-physical-interaction.yml)
-
-### Hotel Booking Core
-
-**Hotel Booking Core · TypeScript / Node.js 24**
-
-A runnable extract for civil dates, seasonal pricing, half-open stays and blocked nights. It comes from the fictional Tatra project and uses only synthetic example data. The automated checks cover leap days, Warsaw DST changes, adjacency and integer overflow.
-
-[Source, setup and example](engineering-samples/hotel-booking-core/README.md) · [Automated tests](engineering-samples/hotel-booking-core/test/booking.test.mjs)
-
-`npm ci` · `npm run typecheck` · `npm test`
+| Sample | What to inspect | Reproduce it |
+| --- | --- | --- |
+| <a name="wizzard-combat-framework-v100"></a>**WIZZARD Combat Framework** · C# / .NET / Godot | Deterministic 60 Hz combat, explicit commitment, input buffering and hit deduplication | [Source and setup](engineering-samples/wizzard-combat-framework/README.md) · [Architecture](engineering-samples/wizzard-combat-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-combat-framework/tests/Wizzard.Combat.Tests) · [33-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475) · [Windows gameplay](engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) |
+| <a name="wizzard-physical-interaction-framework-v100"></a>**WIZZARD Physical Interaction Framework** · Lua / CfxLua | One winner for each contested object reservation, revisioned state and transfer recovery | [Source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [99-case CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) |
 
 ## Native engine and multiplayer infrastructure
 
 ### WIZZARD4S
 
-**Legacy MMORPG restoration · C++ / Win32 / Direct3D 9 / SQL Server · Local research**
+**C++ / Win32 / Direct3D 9 / SQL Server · Legacy MMORPG modernization**
 
-The case study covers a documented native Windows build, a symbolized crash investigation and integration work across seven local service roles. An earlier client reached the world; the modernized build has not demonstrated the same result. No original game code or binaries are distributed.
-
-[Read the technical case study](case-studies/wizzard4s.md) · [Explore the engineering notes](projects/wizzard4s/README.md)
+Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local stack and use matching PDBs to trace a crash to a faulty lifecycle assumption. [Read the native engineering case study](case-studies/wizzard4s.md) · [Follow the crash investigation](projects/wizzard4s/crash-diagnostics.md)
 
 ## Game UI and technical art
 
-### Vehicle telemetry and NUI
-
-**FiveM / Lua / Web UI · Independent interactive exhibit**
-
-Speed, RPM, gears and fuel update in a custom instrument interface. The live example is independent; it is not footage from the Imperial integration.
-
-[<img src="https://chm-interactive-showcase-kamil-cde9.vercel.app/interactive/projects/stage066/hud-example-945.webp" alt="Actual independent telemetry exhibit showing speed, RPM, gear and fuel" width="560">](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
-
-[Try the independent HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Read the interface case study](case-studies/vehicle-hud.md)
-
-### WIZZARD Drive
-
-A secondary browser simulation showing procedural vehicle geometry and near-field clipping. [See the matched renderer comparison](case-studies/wizzard-drive.md).
-
-See [FORSAKEN technical art](projects/forsaken/technical-art.md) for documented rigs, procedural pose correction, PBR assets and effects. The project uses AI-assisted and procedural workflows.
+- <a name="vehicle-telemetry-and-nui"></a>**[Imperial Vehicle HUD](case-studies/vehicle-hud.md):** turn speed, RPM, gears and fuel updates into responsive instruments. [Try the independent browser exhibit](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
+- **[FORSAKEN technical art](projects/forsaken/technical-art.md):** integrate skeletal rigs, pose correction and PBR environments with gameplay and animation.
+- <a name="wizzard-drive"></a>**[WIZZARD Drive](case-studies/wizzard-drive.md):** compare procedural vehicle geometry and near-field clipping in a browser renderer.
 
 ## Web and business software
 
-### Tatra Grand Resort
-
-**Original fictional resort demo · React / Next.js · Local PostgreSQL / Prisma**
-
-Six room categories and a four-stage booking flow. A separate local back office adds server quotes, conflict checks and administration.
-
-<img src="assets/evidence/tatra-s0853-hotel-home.webp" width="640" alt="Original Tatra Grand Resort public project homepage">
-
-[Booking and admin case study](case-studies/tatra-grand-resort.md) · [Open the public demo](https://tatra-grand-resort-portfolio-demo.vercel.app/)
-
-### DOMMUR
-
-**Live client website · Responsive HTML and CSS**
-
-Services, real project galleries and a direct path to request a quote.
-
-<img src="assets/evidence/dommur-s0851-hero.webp" width="510" alt="DOMMUR desktop website with services and quote navigation">
-
-[Website case study](case-studies/dommur.md) · [Open the live client site](https://dom-mur.pl/)
-
-### Bistro Coffee & Cookies
-
-**Reservation interface demo · Next.js · Separate local SQLite backend**
-
-Date and time selection feed an interactive nine-table plan. The demo does not send reservations.
-
-<img src="assets/evidence/bistro-s0852-desktop-map-full.webp" width="510" alt="Bistro demo floor plan used to choose a table">
-
-[Reservation case study](case-studies/bistro-reservations.md) · [Try the simulated reservation flow](https://bistro-2-0-demo.vercel.app/rezerwacja)
-
-### MAISON NOIR
-
-**Original storefront demo · React · Separate local Medusa.js architecture**
-
-Watch and jewellery collections, product details and a demonstration cart. No production checkout.
-
-<img src="assets/evidence/maison-s0855-hero-full-safe.webp" width="510" alt="MAISON NOIR storefront homepage with editorial campaign imagery">
-
-[Storefront case study](case-studies/maison-noir.md) · [Open the public demo](https://demo-vercel-mainson.vercel.app/)
-
-[CHM Web Studio](https://chmwebstudio.pl/) · [Web studio contact](https://chmwebstudio.pl/kontakt)
+<a name="hotel-booking-core"></a>[Hotel Booking Core](engineering-samples/hotel-booking-core/README.md) · <a name="tatra-grand-resort"></a>[Tatra Grand Resort](case-studies/tatra-grand-resort.md) · <a name="dommur"></a>[DOMMUR](case-studies/dommur.md) · <a name="bistro-coffee--cookies"></a>[Bistro](case-studies/bistro-reservations.md) · <a name="maison-noir"></a>[MAISON NOIR](case-studies/maison-noir.md) · [CHM Web Studio](https://chmwebstudio.pl/)
 
 ## Contact
 
-I’m interested in paid international remote work in gameplay, game systems, game UI and tools. I prefer written, asynchronous communication.
+I’m available for paid international remote roles and contracts in gameplay, game systems, game UI and tools. I work best with written, asynchronous communication.
 
-**[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_`
+**[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_` · [Web studio contact](https://chmwebstudio.pl/kontakt)
 
-Private project source, training materials and restricted media are not distributed here. The public samples disclose AI assistance and the limits of their verification.
+[Evidence, ownership and verification](recruitment/technical-skills.md#reading-the-evidence) · [Full recruitment page](recruitment/game-development.md)

@@ -1,6 +1,10 @@
 # WIZZARD Combat Framework 1.0.0
 
-A standalone C# lab for deterministic action combat: bounded input buffering, explicit commitment, and reliable hit registration. Created specifically for this lab, independently of FORSAKEN.
+Queue an attack during a committed move, then resolve it against timing, range and target state. The same 60 Hz combat model drives a repeatable console replay and an interactive Godot arena.
+
+**[Inspect the core](src/Wizzard.Combat.Core)** · **[Read the timing contract](docs/ARCHITECTURE.md)** · **[Open the xUnit suite](tests/Wizzard.Combat.Tests)** · **[33 cases passed on each hosted OS](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475)**
+
+The sample was developed independently of FORSAKEN. Godot handles input, movement, geometry and presentation; the engine-independent C# core owns combat decisions.
 
 ~~~text
 Player input or opponent rule
@@ -20,6 +24,14 @@ Player input or opponent rule
 - **Console Demo** drives the same model from replay files.
 - **Tests** exercise the real .NET model.
 - **Godot Demo** handles input, movement, geometry, views and the overlay. It calls Core; it does not calculate substitute damage.
+
+## Windows gameplay
+
+[<img src="../../assets/evidence/combat-framework/WIZZARD-Combat-Framework-Gameplay.png" alt="Godot Combat Laboratory on Windows: two fighters, health, stamina and live combat telemetry." width="680">](../../assets/evidence/combat-framework/WIZZARD-Combat-Framework-Gameplay.png)
+
+**[Open the gameplay video (20 s)](../../assets/evidence/combat-framework/WIZZARD-Combat-Framework-Windows-LIVE-Gameplay-Only.mp4)** · [Victory frame](../../assets/evidence/combat-framework/WIZZARD-Combat-Framework-Victory.png)
+
+An owner-recorded run shows movement, combat and state telemetry, followed by defeat, restart and victory. The clip starts inside the game and has no audio.
 
 ## Reproduce the core
 
@@ -56,7 +68,7 @@ Install [Godot 4.7.2 **.NET**](https://godotengine.org/download/archive/4.7.2-st
 
 ## Verification and scope
 
-[Windows and Linux GitHub Actions](https://github.com/KamilChmi/KamilChmi/actions/workflows/wizzard-combat-framework.yml) runs locked restore, Release build and the xUnit suite. The Godot demo was independently verified headlessly on Linux. The owner separately reported a successful Windows launch. No complete gameplay acceptance, graphics verification or Windows distributable executable is claimed.
+[Windows and Linux GitHub Actions](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475) ran locked restore, Release build and 33 xUnit cases on each operating system. The Godot demo also passed a separate Linux engine smoke test in headless mode. The reviewed owner recording shows Windows graphical gameplay: movement, combat and telemetry, followed by defeat, restart and victory. These observations cover that session, not a fully tested Windows build or distributable executable.
 
 [Architecture and timing](docs/ARCHITECTURE.md) · [Diagnostics](docs/DEBUGGING.md) · [Verification of this package](docs/VERIFICATION.md) · [Provenance](docs/PROVENANCE.md)
 

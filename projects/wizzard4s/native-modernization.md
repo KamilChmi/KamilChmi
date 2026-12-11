@@ -1,15 +1,15 @@
-# Native Windows client and Direct3D 9
+# Rebuilding the native Windows client
 
 [Engineering notes](README.md) · [Case study](../../case-studies/wizzard4s.md)
 
-## Bringing the client onto a current toolchain
+## Migration to MSVC v143
 
-The migration addressed old Visual Studio project definitions and moved native compilation to Visual Studio 2022 Build Tools and MSVC v143. The work spanned Win32, MFC, ATL, STL, Windows SDK integration, DirectX and D3DX dependencies, and zlib. Reported issues included type and declaration mismatches, missing dependencies, unresolved linker symbols, static library integration, and compatibility with older binary interfaces and calling conventions.
+The client moved to Visual Studio 2022 Build Tools and MSVC v143. That meant updating old project definitions, resolving C++ type and declaration mismatches, and getting Win32, MFC, ATL, STL, Windows SDK, D3DX, and zlib dependencies to build and link together. Binary interface and calling-convention compatibility mattered because parts of the client still depended on older static libraries.
 
-A practical outcome was a documented build producing an executable and PDB debugging symbols on the same baseline. The report records native Windows 11 launch. Legacy library and Windows safety compatibility constraints keep the client suitable for isolated local testing only. An executable launch is not a successful authenticated world join or a production-readiness judgment.
+Stage 00.8.5 reports a matching executable and PDB from the build and a successful launch on Windows 11. That pair also makes it possible to connect a native failure to the correct build’s source. Legacy library and Windows safety compatibility still limit this client to isolated local testing; end-to-end entry with this build remains open.
 
-## Working within the existing renderer
+## Direct3D 9 device lifecycle
 
-The renderer remains **Direct3D 9**. The project report records changes around renderer and device handling, frame limits, the network queue, and audio thread priorities. The broader engineering work includes device creation, lost-device handling and resets, window and Alt+Tab recovery, texture and renderer resource lifetimes, background processing, busy waiting, and thread synchronization.
+The renderer work focuses on maintaining a valid device and resources through window transitions and device resets. The report records changes around renderer and device handling, frame limits, the network queue, and audio thread priorities. The wider work concerns lost-device handling, Alt+Tab recovery, texture and resource lifetimes, and reducing unnecessary background work.
 
-A priority is keeping resources valid across window and device changes while avoiding unnecessary work in the background. Broader graphics stability, resource streaming, and memory optimization are ongoing. No Direct3D 11/12 migration, repeatable GPU profile, or measured frame-time improvement is claimed.
+The renderer remains **Direct3D 9**. Broader graphics stability, resource streaming, and memory work are ongoing. There was no Direct3D 11/12 migration, repeatable GPU profile, or measured frame-time improvement in the supplied evidence.

@@ -1,46 +1,37 @@
-# Game development recruitment
+<a name="game-development-recruitment"></a>
 
-**Kamil Chmielowski · Gameplay Systems & Multiplayer Infrastructure**  
-Poland · Programming since 2020 · Available for paid international remote work · Written, asynchronous communication
+# Gameplay systems that hold up in play
 
-**Current project role:** [Imperial Roleplay Lead Developer and sole active developer](../experience/imperial-roleplay.md). I set technical priorities, integrate FiveM gameplay and NUI, troubleshoot regressions and prepare releases. This is a project role, not a statement of paid employment.
+**Kamil Chmielowski · Game Developer · Lead Developer at Imperial Roleplay**  
+Poland · Programming since 2020 · Available for paid international remote work
 
-**Start here:** [Watch Imperial Fire Department (3:28)](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md) · [Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) · [Technical evidence matrix](technical-skills.md)
+I design and integrate gameplay systems, then follow them through to the player interaction, the failure path and release preparation. At [Imperial Roleplay](../experience/imperial-roleplay.md), I own those technical responsibilities as the project’s sole active developer.
 
-## FiveM and multiplayer gameplay
+**[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
 
-- **[Imperial Roleplay](../experience/imperial-roleplay.md):** Current technical responsibilities across resource development, gameplay integration, NUI and releases.
-- **[Imperial Fire Department](../case-studies/emergency-response.md):** A physical rescue keeps the patient and equipment identifiable across actions. Read the source audit alongside the local solo showcase; the standalone release does not establish a multi-crew production system.
-- **[WIZZARD Physical Interaction Framework](../engineering-samples/wizzard-physical-interaction-framework/README.md):** Independent Lua/CfxLua sample with exclusive reservations, revisioned state and recovery. [Hosted CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) passed 99 Lua cases on each OS. No actual two-client FiveM run is claimed.
-- **[Imperial Vehicle HUD](../case-studies/vehicle-hud.md):** Telemetry-to-UI integration. The [public browser HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) is a separate exhibit.
+## Find the work that fits your team
 
-## C# and gameplay programming
+| If your team needs… | Start here | The engineering decision |
+| --- | --- | --- |
+| <a name="c-and-gameplay-programming"></a>**Gameplay programming · C# and Godot** | [FORSAKEN](../case-studies/forsaken.md) · [Combat Framework and tests](../engineering-samples/wizzard-combat-framework/README.md) | Buffer a follow-up attack without cancelling commitment; resolve damage from controlled timing and contact rather than a visual cue alone. |
+| <a name="fivem-and-multiplayer-gameplay"></a>**FiveM systems and integration** | [Imperial leadership](../experience/imperial-roleplay.md) · [Fire Department gameplay](https://www.youtube.com/watch?v=sCjpi1mm2Hg) | Carry the same patient through extraction, stretcher, ambulance and hospital handover; only advance after the required state is observed. |
+| **Multiplayer gameplay systems** | [Physical Interaction Framework](../engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Hosted tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) | Let competing users request a shared object without creating two holders; recover an interrupted transfer without replacing its logical identity. |
+| <a name="vehicle-and-racing-gameplay"></a>**Vehicle gameplay** | [WARSAW RACING](../case-studies/warsaw-racing.md) · [Vehicle physics](../projects/warsaw-racing/vehicle-physics.md) | Convert input into steering, torque and surface behavior, then make race rules respond to physical movement across ordered checkpoints. |
+| <a name="native-c-and-game-engine-systems"></a>**Native C++ and engine systems** | [WIZZARD4S](../case-studies/wizzard4s.md) · [Crash investigation](../projects/wizzard4s/crash-diagnostics.md) | Modernize a legacy Windows build and use matching symbols to isolate a crash before altering the affected lifecycle. |
+| **Game UI** | [Vehicle HUD](../case-studies/vehicle-hud.md) · [Interactive browser exhibit](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) | Separate the telemetry message lifecycle from instrument rendering so updates change the display without owning gameplay logic. |
+| <a name="game-tools-and-development-infrastructure"></a>**Game tools and build infrastructure** | [FORSAKEN patch tooling](../projects/forsaken/development-infrastructure.md) · [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md) | Check package identity, protect the installed baseline and retain a tested recovery route instead of overwriting blindly. |
+| <a name="technical-art-and-animation"></a>**Technical art and animation** | [FORSAKEN technical art](../projects/forsaken/technical-art.md) · [Imperial physical interactions](../projects/imperial-fire-department/physical-interactions.md) | Align feet and weapon grips with the gameplay pose; place equipment and patient attachments in moving local frames. |
 
-- **[WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md):** Fixed-tick combat, bounded input buffering and hit deduplication. [Hosted CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475) passed 33 xUnit cases on each OS. Linux Godot headless verification and an owner-reported Windows launch are separate from graphical acceptance.
-- **[FORSAKEN](../case-studies/forsaken.md):** In-development original Godot .NET action RPG. See how physics samples the animated blade, buffered inputs commit and the Frost Warden changes phases. Earlier local gameplay does not certify the current build.
+## Evidence you can inspect
 
-## Vehicle and racing gameplay
+- **Public source and hosted tests:** [C# · 33 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475) and [Lua · 99 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) passed on each of Windows and Linux. The Lua run uses portable code and mocked FiveM adapters.
+- **Recorded gameplay:** [Imperial Fire Department](https://www.youtube.com/watch?v=sCjpi1mm2Hg) is a local solo scenario. Its [source audit](../projects/imperial-fire-department/verification.md) is supported by a separate private package. The [Combat Framework Windows clip](../engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) shows a different project: combat, defeat, restart and victory.
+- **Project milestones:** [FORSAKEN](../projects/forsaken/verification-and-roadmap.md), [WARSAW RACING](../projects/warsaw-racing/verification.md) and [WIZZARD4S](../projects/wizzard4s/README.md) each identify the version and verification behind their claims.
 
-- **[WARSAW RACING](../case-studies/warsaw-racing.md):** Static CP10 audit of a private Luau project covering vehicle controls and physics integration, racing, and open-world systems. The transferable evidence is how the systems are structured; it is not Unreal Engine experience or verified simulation accuracy.
-- **[WIZZARD Drive](../case-studies/wizzard-drive.md):** Browser rendering comparison for procedural vehicle geometry and near-field clipping. This is not a native-engine performance benchmark.
-- **[Imperial Vehicle HUD](../case-studies/vehicle-hud.md):** Telemetry ingestion and instrument presentation.
+[Technical evidence matrix and contribution scope](technical-skills.md) · [Full portfolio](../README.md)
 
-## Native C++ and game engine systems
+## Contact
 
-**[WIZZARD4S](../case-studies/wizzard4s.md)** documents a legacy MMORPG client build in MSVC, Win32 and Direct3D 9, plus a [symbolized crash investigation](../projects/wizzard4s/crash-diagnostics.md). The report records a Windows build and launch; current world entry and broader renderer regression testing are not established. The original codebase is third-party.
+**[Tell me about your game or technical problem](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)** · Discord: `unclewizzard_`
 
-## Technical art and animation
-
-- **[FORSAKEN technical art](../projects/forsaken/technical-art.md):** Procedural rigs and pose correction, PBR materials, shaders and effects.
-- **[Imperial physical interactions](../projects/imperial-fire-department/physical-interactions.md):** Tool and patient attachments, local and world transforms, and coordination of animation with gameplay state.
-- **[WARSAW RACING world systems](../projects/warsaw-racing/world-and-navigation.md):** Modular city and routing infrastructure. No blanket asset-authorship or performance claim.
-
-## Game tools and development infrastructure
-
-- **[WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md):** Native compilation and diagnostics. Incremental effectiveness remains unmeasured.
-- **[FORSAKEN patch tooling](../projects/forsaken/development-infrastructure.md):** Conditional preparation, integrity manifests, baseline validation, incremental delivery and rollback.
-- **Public test suites:** [C# workflow](https://github.com/KamilChmi/KamilChmi/actions/runs/48812363475), [Lua workflow](https://github.com/KamilChmi/KamilChmi/actions/runs/48812869540) and the supporting [Hotel Booking Core](../engineering-samples/hotel-booking-core/README.md) TypeScript sample.
-
-Public samples disclose AI assistance. Private case studies distinguish inspected code, historical tests, owner-reported experience and observed gameplay.
-
-[Contact WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact) · [Full portfolio](../README.md)
+I’m available for paid international remote roles and contracts in gameplay, game systems, UI and tools. I prefer written, asynchronous communication. If you have a scoped feature in mind, send the engine, target behavior and constraints so we can talk about the implementation.

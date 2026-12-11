@@ -1,34 +1,36 @@
 # IMPERIAL FIRE DEPARTMENT — Emergency Response Systems
 
-**FiveM / CfxLua / OneSync / NUI · Standalone local evaluation prototype · v1.0.3**
+**FiveM / CfxLua / OneSync / NUI · Standalone v1.0.3 · Recorded local play · Private source audited**
 
-[Watch the 3:28 local gameplay showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
+Prepare the fire engine, take a dispatch, stabilize the crashed vehicle and remove its door. Move the original patient onto a stretcher, load the ambulance, hand the patient over at the hospital and return the equipment to the station. The player performs each step through normal controls.
+
+[Watch the 3:28 local gameplay showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Explore the engineering](../projects/imperial-fire-department/README.md)
 
 ## Engineering challenge
 
-An emergency response spans several systems. If the patient or a critical tool loses its identity during a transfer, the incident may not be finishable. This prototype makes the player do the work through normal controls: prepare the assigned engine, retrieve its equipment, perform the rescue and return to the station.
+The responder, tools, stretcher, vehicles and patient all change relationships mid-incident. The design keeps the same registered patient and equipment through those transfers so the end of the animation can never stand in for the end of the rescue.
 
 ## What I built
 
-The response begins at the station with duty, protective clothing, equipment loading and dispatch. On scene, the firefighter inspects and stabilizes the vehicle, removes its door, and moves the original patient to the stretcher and then into the ambulance. At the hospital, the incident does not close until the server observes the original patient attached to the receiving medic, outside the ambulance. The firefighter returns the equipment and can prepare for another call.
-
-~~~text
-Duty and truck prep → dispatch → stabilize and extract → stretcher → ambulance → hospital handover
-                                          ↘ recover tools and stretcher → station closeout
-~~~
-
-- **Gameplay architecture:** the server owns incident progress, action reservations, equipment state and completion. The client handles local geometry, animation and physical operations requiring engine control. A client acknowledgment is not sufficient proof that a transfer occurred.
-- **Physical interactions:** vehicle-local anchors, hand targets and attachment offsets keep the same objects moving through the scene. The ambulance path interpolates the original patient through the rear opening without depending on optional cosmetic clips or IK.
-- **Player interface:** a Polish HTML/CSS/JavaScript NUI presents station menus, dispatch, equipment, objectives and intervention summaries. Menu actions still pass through Lua context checks and server validation.
+| System | What it does |
+| --- | --- |
+| **Incident orchestration** | The server coordinates dispatch, ordered rescue phases, exclusive action reservations, equipment state and incident closeout. A client's completion receipt does not commit a phase without the corresponding server observation. |
+| **Physical interactions** | The client aligns tool contact to vehicle-local geometry, blends attachment offsets and coordinates hand targets and animation. The loading path moves the original patient through the ambulance opening and separates the actual transfer from cosmetic clips and IK. |
+| **Patient and equipment lifecycle** | The registered patient moves from vehicle to responder, stretcher, ambulance, responder and finally medic. The engine's original tools and stretcher are either recovered or surfaced for replenishment rather than silently replaced mid-incident. |
+| **Game interface and delivery** | Polish NUI covers dispatch, equipment, objectives and intervention summaries. Versioned packages use an integrity manifest, and the installer supports a staged update with backup and rollback. |
 
 ## Recovery and verification
 
-An earlier run exposed two distinct problems: the medic did not leave the ambulance, and the responder's civilian appearance did not restore after a model mismatch. The source in v1.0.3 adds bounded exit and walking retries for the original medic, a grace period for brief player-entity unavailability, and controlled appearance recovery. Later owner-reported solo runs completed handover and returned to civilian duty; that is not an independent replay of the exact archived package.
+An earlier run exposed two separate blockers: the medic stayed seated in the ambulance, and a model mismatch prevented the firefighter's civilian appearance from restoring. In v1.0.3, the original medic gets bounded exit and walking retries. The server requires the medic outside the vehicle and the original patient's observed receiving attachment. Appearance recovery uses a separate, bounded path for the current live player entity.
 
-The private standalone archive was inspected directly. **57/57 manifest hashes and 33/33 Lua syntax checks were independently reproduced.** Its historical report records **37/37 Lua test scripts** and **37/37 Chromium NUI checks**; the harness is not distributed in the standalone archive. The showcase is evidence of local gameplay, not synchronized play across independent clients. The implementation uses one active shift and one incident globally. No production deployment or multi-crew acceptance is claimed.
+| Evidence | Result |
+| --- | --- |
+| **Implementation inventory** | 33 Lua files and 12,217 physical Lua text lines, including comments, blanks, localization and configuration. This is package scope, not an authorship count. |
+| **Static checks reproduced** | 57/57 SHA-256 manifest entries and 33/33 Lua syntax checks. The release report separately records 37/37 historical Lua scripts and 37/37 Chromium checks; their harness was not rerun in the portfolio audit. |
+| **Runtime boundary** | The showcase demonstrates the local rescue loop. Later solo completion and return to civilian duty were owner-reported, not an independent replay of the exact archive. One shift and one incident are global; independent multi-client, multi-crew and production acceptance are unverified. |
 
-[Engineering deep dive](../projects/imperial-fire-department/README.md) · [Verification details](../projects/imperial-fire-department/verification.md) · [Independent public Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)
+[Gameplay architecture](../projects/imperial-fire-department/gameplay-architecture.md) · [Verification details](../projects/imperial-fire-department/verification.md) · [Independent public Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)
 
-Development included AI-assisted implementation, with owner direction, integration and local playtesting. This page shares approved gameplay and independently written technical documentation only. No private code, station calibration or map files are distributed. The separate Sandy Shores station MLO used in development is credited to [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO).
+**Contribution and assets.** Kamil Chmielowski directed, integrated and locally playtested the project with AI-assisted implementation. The case study shares approved gameplay and original documentation, not private source, calibration or map files. [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO) created the separate Sandy Shores station MLO used in development.
 
 [Back to the engineering portfolio](../README.md)

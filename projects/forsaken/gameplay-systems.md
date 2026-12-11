@@ -1,8 +1,10 @@
 # FORSAKEN: gameplay systems
 
+A delayed input should still feel responsive, a swing should hit what its animation reaches, and a cinematic should never leave the player fighting the camera. FORSAKEN solves those three problems with one rule: different systems can inform gameplay, but only the current encounter and combat states determine when they act.
+
 ## Final-pose weapon contact
 
-C# gameplay states govern attack windup, active windows and recovery. Animation presents those phases, but a swing event alone does not grant damage. During an active window, physics queries sample the moving blade between consecutive poses. The endpoints come from the evaluated skeleton after procedural rig adjustments, so the visual blade and collision sampling refer to the same pose. Each attack tracks registered targets to prevent unintended repeat damage when collision queries overlap. Directional defense rules then determine outcomes such as blocking, parrying or staggering.
+Decide **when a hit is allowed** in C# and **where that hit can land** in physics. Gameplay states govern windup, active hit windows and recovery. During an active window, a sweep samples consecutive blade positions from the final skeletal pose, after grip and rig corrections. A sweep can touch the same target more than once, so each attack records which targets have already registered. Directional defense then resolves whether that contact lands, is blocked, is parried or staggers the defender.
 
 ```mermaid
 flowchart TD
@@ -21,7 +23,7 @@ The documented rules include a three-hit light chain, committed heavy attacks, w
 
 ## Input and ability data
 
-Ability input arrives as events rather than as an unrestricted stream of actions. A bounded queue and one pending action allow a legitimate follow-up during a committed move. Duplicate protection and controlled replacement keep input bursts from multiplying actions. Stamina, cooldown and timing are revalidated when execution becomes possible. Pause, death and scene transition clear pending actions. Tracing makes it possible to distinguish received input from an action waiting, replaced or rejected.
+Press the next ability during a committed move and it can wait without cutting the move short. Events enter a bounded queue with one pending action. Duplicate protection and controlled replacement prevent a burst of input from multiplying actions. When the current move releases control, the pending action must still pass stamina, cooldown and timing checks. Pause, death and scene transition clear pending actions. The trace distinguishes input received, waiting, replaced and rejected, giving a concrete way to debug a missed follow-up.
 
 Editable configurations describe damage, stamina, cooldown, timing, movement, targeting and collision behavior. Execution connects those rules to the ability animation, visual effects, audio and HUD.
 
@@ -34,9 +36,9 @@ Editable configurations describe damage, stamina, cooldown, timing, movement, ta
 
 ## Frost Warden
 
-The boss uses configurable tactical heuristics: reaction timing, distance-based choices, guard, parry, evasion, attack recovery and stamina. Guardian is the opening phase, Frozen Wrath increases pressure, and Eternal Winter is the final escalation. The report documents Training, Standard and Veteran profiles and five special abilities: Executioner's Advance, Blacksteel Rupture, Warden's Judgment, Glacial Pursuit and Eternal Winter. These are authored decisions, not machine learning.
+The Frost Warden changes how it fights as health falls: **Guardian** opens the duel, **Frozen Wrath** increases pressure, and **Eternal Winter** escalates the finale. The controller reads distance, stamina, defense and recovery before making authored choices such as attacking, guarding, parrying or evading. The documented encounter has Training, Standard and Veteran profiles and five specials: Executioner's Advance, Blacksteel Rupture, Warden's Judgment, Glacial Pursuit and Eternal Winter.
 
-Arena entry triggers an approximately 23.5-second real-time introduction; victory triggers an approximately 24-second conclusion. These timings come from the implementation report, not a new benchmark. Both sequences use in-engine cameras and character poses. Victory follows gameplay resolution and captures encounter statistics, with a choice to restart or return to Ashenhold.
+Arena entry triggers an approximately 23.5-second introduction that coordinates in-engine cameras, character poses and sound. At the end, control returns to the player for the fight. A resolved victory triggers an approximately 24-second conclusion, captures encounter statistics, and presents restart or return to Ashenhold. The sequences run in the same scene that hosts the fight; the timings are from the development report, not a new benchmark.
 
 ## Presentation
 

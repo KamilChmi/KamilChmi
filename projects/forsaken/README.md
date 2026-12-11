@@ -1,15 +1,15 @@
 # FORSAKEN technical documentation
 
-FORSAKEN is a private Windows PC project by WIZZARD Interactive. The documented v0.5.0B.2 ASTRA baseline uses Godot .NET, C# and the GL Compatibility renderer. C# owns gameplay rules and scene coordination; editable JSON configures abilities; Python supports asset generation and validation; PowerShell supports the development and patch workflow. Character and animation assets use glTF/GLB, while modular environment geometry includes OBJ. Custom Godot shaders integrate with the project’s PBR and VFX presentation.
+FORSAKEN ties animation, physics and gameplay together inside a single encounter, then carries the player and their state into the developing game world. The same project has to keep iteration safe as the city, assets and combat grow. These notes follow those three jobs: resolve a hit, move between scenes, and ship a recoverable change.
 
-| Topic | What to look for |
+| Engineering challenge | Inside the implementation |
 | --- | --- |
-| [Gameplay systems](gameplay-systems.md) | State-driven combat, final-pose collision, bounded input, boss encounters, UI and feedback |
-| [Technical art](technical-art.md) | Rigs, foot placement, two-handed grip, modular assets, PBR and quality budgets |
-| [World architecture](world-architecture.md) | Registry-driven Waygates, scene ownership, arrival validation, recoverable travel and doors |
-| [Development infrastructure](development-infrastructure.md) | Conditional startup preparation, manifest-based updates, rollback, diagnostics and profiling |
-| [Verification and roadmap](verification-and-roadmap.md) | What is documented, what was exercised, and which systems remain planned |
+| [Keep combat responsive without cancelling commitment](gameplay-systems.md) | State-driven combat windows, final-pose blade sweeps, bounded input, the Frost Warden and encounter hand-off |
+| [Build characters whose animation serves the rules](technical-art.md) | Rigs, foot placement, two-handed grip, modular assets, PBR and quality budgets |
+| [Travel between areas without leaving the previous encounter active](world-architecture.md) | Registry-driven Waygates, scene ownership, arrival validation, recoverable travel and doors |
+| [Protect an expanding world from a bad update](development-infrastructure.md) | Conditional startup preparation, manifest-based updates, rollback, diagnostics and profiling |
+| [Separate demonstrated play from the next milestone](verification-and-roadmap.md) | Version-scoped gameplay, implemented systems and the outstanding RPG roadmap |
 
-The scope here is local single-player gameplay. Steam is a release objective, not current availability, and networked gameplay is not claimed. No private source, assets, raw reports or owner recordings are distributed with these pages.
+The documented Windows PC baseline is v0.5.0B.2 ASTRA: Godot .NET / GL Compatibility, C# gameplay and scene coordination, editable JSON ability configurations, Python asset generation and validation, and PowerShell development tooling. Character and animation assets use glTF/GLB; modular geometry includes OBJ. Godot shaders support PBR materials and effects.
 
-[Back to the FORSAKEN case study](../../case-studies/forsaken.md)
+[Back to the FORSAKEN case study](../../case-studies/forsaken.md). The project is local single-player, unreleased and documented here without private source, assets, raw reports or owner recordings.

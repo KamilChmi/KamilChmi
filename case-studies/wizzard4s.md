@@ -1,25 +1,23 @@
-# WIZZARD4S: Legacy MMORPG restoration & native C++ modernization
+# WIZZARD4S: Rebuilding a legacy MMORPG client
 
-**Windows PC · C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · Stage 00.8.5**
+**Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · Stage 00.8.5**
 
-WIZZARD4S documents the work of bringing an existing MMORPG development stack back up locally and compiling its legacy client with a modern Windows toolchain. The difficult part was separating failures that look identical to a player: a stale client, a service that is running but not ready, a database dependency, or a crash in the client itself.
+Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. An **earlier** client completed the local login-to-world path; world entry with the modernized client is still open.
 
-## Three engineering examples
+## From access violation to root cause
 
-- **Native client migration.** The project moved the build to Visual Studio 2022 Build Tools and MSVC v143. It addressed compiler and linker errors, restored dependencies, and produced a matching executable and symbol file. The Stage 00.8.5 report records a successful native build and launch on Windows 11. It does not show that this build entered the game world.
-- **Service and database restoration.** The project report describes seven local service roles, from authentication and world coordination to patching and event logging. One repair restored a missing daily logging destination and gave the writer only the insert permission it needed. An earlier client reached the world after authentication and character selection; that result does not carry over to the modernized client.
-- **Native crash diagnosis.** A reported access violation was traced with matching build symbols to a message-dialog lifecycle operation on an empty stack. A guard was added in the reported client variants. The incident documents the diagnosis and corrective change, not a separately repeated regression pass.
+The Windows client was exiting with a native access violation. The investigation matched the failing executable to its PDB, resolved the failure to the message-dialog lifecycle, and traced it to a close path that tried to remove an entry from an empty stack. A guard was added to both affected client variants. The diagnosis and change are documented; an independent regression rerun is still missing.
 
-## What the evidence supports
+## What changed
 
-| Milestone | Evidence and limit |
-| --- | --- |
-| Earlier local client entered the world | Reported complete login-to-world path. No evidence that this holds for Stage 00.8.5 or a multi-client session. |
-| Stage 00.8.5 built and launched on Windows 11 | Recorded in the project report. No public binary, independent reproduction, end-to-end authorization, or graphical acceptance. |
-| Direct3D 9 lifecycle and pacing work | The report describes code changes around device handling and frame limits. No renderer migration, stability certification, or measured performance gain. |
+- **Native build:** Moved the client to Visual Studio 2022 Build Tools and MSVC v143, resolving compiler, linker, and legacy dependency issues. The build produced a matching executable and symbol file.
+- **Service and database recovery:** Restored the local services, verified database backup and restore, and resolved legacy ODBC and collation issues. The logging repair restored a missing daily destination and granted the writer only the insert permission it needed.
+- **Graphics and development tooling:** Worked on Direct3D 9 device handling and frame limits. Split full build, incremental rebuild, isolated deployment, and launch so each can be measured and diagnosed separately.
 
-## Scope and contribution
+The existing project inventory contains **1,248 C++ source files, 1,349 headers, 38 Visual Studio solutions, seven services, and 4,629 files** in the integrated development package. These figures describe the environment, not individual authorship.
 
-This is documentation of AI-assisted engineering, technical supervision, integration, and local testing under WIZZARD Interactive. The underlying game, engine, codebase, and assets are third-party material. This case study is not an official release or a claim of authorship. No source, executables, media, symbols, or environment configuration from the original project are distributed here.
+## Role and evidence
 
-**Read more:** [Engineering notes](../projects/wizzard4s/README.md) · [Native crash diagnosis](../projects/wizzard4s/crash-diagnostics.md) · [GameDev portfolio](../recruitment/game-development.md)
+Kamil directed the local work under WIZZARD Interactive, supervised AI-assisted implementation, integrated the components, and oversaw local testing and debugging. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. No original implementation or artifacts are distributed.
+
+[Crash investigation](../projects/wizzard4s/crash-diagnostics.md) · [Engineering notes and verification](../projects/wizzard4s/README.md) · [GameDev portfolio](../recruitment/game-development.md)

@@ -1,10 +1,12 @@
 # FORSAKEN: technical art and animation
 
+Make the sword meet the target the player can see, then make the world around the fight reusable. FORSAKEN’s character and environment pipelines answer those two problems with rigs tied to gameplay and a modular city kit.
+
 ## From character rig to contact pose
 
-The Forsaken Knight and Frost Warden are original project characters, each documented with a 26-bone rig and 40 embedded clips per character GLB. The production workflow covers geometry, UVs, skinning, material authoring, animation and validation. It also integrates original weapon models and environmental geometry. These are project assets produced with AI-assisted and procedural workflows; the inventory is not a claim that every model, texture or clip was manually made by one person.
+The Forsaken Knight and Frost Warden each have a documented 26-bone rig and 40 embedded clips per character GLB. Geometry, UVs, skinning, materials, animation and validation form one production workflow that also brings original weapon models and environment geometry into Godot. AI-assisted and procedural production contribute to that inventory; it is not a record of what one person made by hand.
 
-Ground-based foot placement uses world-space anchoring, inverse kinematics, leg constraints and pelvis adjustment. Two-handed actions use grip correction with arm and wrist constraints. Physics-clock evaluation lets final skeletal pose corrections feed the blade samples used by gameplay. Gameplay physics still controls movement; visual blending and a shader-driven cloak are separate presentation concerns. See [final-pose contact](gameplay-systems.md#final-pose-weapon-contact).
+Foot placement anchors to the ground in world space: inverse kinematics, leg constraints and pelvis adjustment keep feet from floating through changes in height. A separate arm and wrist pass corrects the grip for two-handed actions. The physics clock evaluates the final pose before gameplay samples the blade. Physics still owns character movement; blending and the shader-driven cloak make that movement read clearly without changing the combat rules. See [final-pose contact](gameplay-systems.md#final-pose-weapon-contact).
 
 ## Environment materials and reusable geometry
 
@@ -17,7 +19,7 @@ Ground-based foot placement uses world-space anchoring, inverse kinematics, leg 
 | Dedicated interior floor finishes | 7 |
 | Reusable architectural modules | 56 |
 
-The map inventory covers 22 base-color, 15 normal and 15 packed occlusion/roughness/metallic maps. The modular kit shares geometry, materials and textures where possible. UV changes are intended to align grain, tile direction and material scale on timber, roofs and floors. These are development inventory figures, not a measured rendering-performance result.
+Reusable material sets let multiple modules share textures while preserving visual continuity. The kit includes 22 base-color, 15 normal and 15 packed occlusion/roughness/metallic maps. UV changes align grain, tile direction and scale across timber, roofs and floors. Those counts describe the development inventory; frame-rate evidence is tracked separately.
 
 ## Real-time atmosphere and effect budgets
 

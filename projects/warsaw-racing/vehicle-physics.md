@@ -1,8 +1,10 @@
 # WARSAW RACING: vehicle physics
 
+At speed, the same steering input should not command the same road-wheel angle it does in a car park. On a low-grip surface, demanding more power or brake cannot make additional grip appear. The contact model turns those two constraints into Luau calculations that Roblox can simulate.
+
 ## From input to wheel forces
 
-The CP10 bootstrap connects a client input controller to a server runtime. The server associates input with the active driver session and vehicle. The runtime steps the contact model before Roblox simulates, while vehicle presentation reads derived state such as gear, RPM and steering. The active race AI feeds pedal and steering requests into the same force model through a separate server path.
+The server ties a player’s input to the active driver session and vehicle. AI controllers supply equivalent steering and pedal requests through a separate server path. Before each Roblox simulation step, the contact model calculates the handling forces; the HUD and other presentation read derived gear, RPM and steering state rather than treating raw key presses as vehicle telemetry.
 
 ```mermaid
 flowchart TD
@@ -18,7 +20,7 @@ flowchart TD
     E --> T["Telemetry, visual state and race rules"]
 ```
 
-The following parts are implemented in custom Luau:
+Three decisions shape the custom Luau model:
 
 - **Drivetrain:** an interpolated engine torque curve, RPM derived from speed and gearing with low-speed clutch approximation, automatic shifts, ratio and final-drive effects, coasting and braking. Changing direction calls for braking toward a stop; near-zero forward speed in a sideways slide is not enough to engage reverse. Available drive force depends on the axle bias, drive layout and tuning. The limited-slip option shares torque according to estimated contact capacity, not a fully coupled differential simulation.
 - **Steering:** a speed curve scales the central steering angle. A rate limiter smooths control and return. Ackermann geometry uses the wheelbase and track width to produce separate front-wheel angles. Countersteering assistance is bounded and input-dependent.
@@ -30,12 +32,12 @@ Roblox supplies assembly mass and motion, raycasts, constraints/forces, collisio
 
 The damage service combines physical contact evidence with estimated speed change, projects hits into vehicle-local regions and updates component condition. An affected tire, wheel, steering or suspension component can change grip, support or response. Engine, cooling and drivetrain state can reduce available power or enter limp/failure states. Cosmetic dents and breakaway visual components respond to the same condition model. This is condition-driven gameplay and visual deformation, not a soft-body simulation.
 
-The repair path clears transient damage, resets condition and attempts to restore recorded geometry, joint and material properties. It checks the restored reference and reports mismatches. Studio-only damage injection is a fixture, not evidence that real collision detection or repair passed on every car.
+Repair clears transient damage and resets condition, then checks the restored geometry, joints and materials against a recorded reference. A mismatch is reported rather than silently marked repaired. Studio-only injection lets developers isolate the damage path; it is not evidence that a real collision and repair passed on every car.
 
 ## Workshop and tuning
 
 Parts and presets produce an effective handling profile. The inspected paths cover engine/torque curves and gearing, differential behavior, brakes, suspension/ride height, tires and cosmetic options. Compatibility and ownership are checked server-side. The driver, owned vehicle, stationary workshop state and revision must match the request. The server looks for a stable parked installation before committing a spend/configuration change; a failed check or commit attempts to restore the previous setup.
 
-The audit establishes these code paths, not a payment, live DataStore write or a successful installation in every configuration. See [fleet and profile boundaries](multiplayer-and-persistence.md).
+The [fleet and profile notes](multiplayer-and-persistence.md) describe the persistent record and transaction boundaries. The [verification ledger](verification.md) separates the inspected installation path from live purchases, DataStore writes and hardware-dependent behavior.
 
 [Project overview](README.md) · [Racing and drift](racing-systems.md) · [Verification](verification.md)

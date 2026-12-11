@@ -1,8 +1,10 @@
 # WARSAW RACING: racing, AI and drift
 
+A car near the finish line has not necessarily finished the race. It may have arrived from the wrong direction or skipped a gate. The event layer scores what happens on the route, whether the vehicle is driven by the player or by the AI.
+
 ## Server-sampled race progression
 
-The CP10 event data defines six circuit, sprint or time-trial events and four drift entries. A server coordinator checks the active owned vehicle, current driver, availability and eligible performance class. A class is derived from the vehicle’s power-to-mass relationship and a bounded grip factor. Event configuration determines the route, laps, allowable classes and whether an event runs with AI.
+The CP10 event data defines six regular events across circuits, sprints and a time trial, plus four drift entries. Route, lap count, allowed classes and AI participation are event parameters. Before reserving a grid slot the server checks the active owned car, current driver, availability and class, which comes from power-to-mass and a bounded grip factor.
 
 The lifecycle reserves the grid, checks transfer and wheel support, counts down, samples the race, reports results and handles the return. The finish is based on server time and ordered progress:
 
@@ -14,7 +16,7 @@ Event completion, rewards and personal bests follow server-generated results. Pr
 
 ## Heuristic opponents using the same vehicle model
 
-The AI follows a sampled route using a speed-dependent look-ahead point. It estimates upcoming curvature and braking distance, adjusts speed for turns and uses nearby participants and raycasts to decide whether to hold, brake or make a bounded lane adjustment. The controller returns driver requests instead of setting the car’s motion. The shared solver generates motion and the same checkpoint rules track AI and human entries.
+An opponent looks farther ahead as its speed climbs. It estimates upcoming curvature and braking distance, then reads nearby participants and raycasts to hold position, brake or make a bounded lane adjustment. It requests steering and pedals instead of setting the car’s transform. The shared solver generates motion, so an AI car must pass the same gates as the player to make progress.
 
 Recovery can target the former side of a missed gate, brake, reverse and realign after a stall. Unrecoverable conditions produce a retirement rather than guaranteed completion. The logic is authored game AI, not machine learning or real autonomous driving. The presence of route data and recovery logic does not establish finish rates.
 
@@ -22,8 +24,8 @@ Recovery can target the former side of a missed gate, brake, reverse and realign
 
 The handling layer permits a controlled slide; the event scorer uses planar slip angle, forward motion, yaw, ground contact and position on the marked course. A brief candidate period must become a sustained valid slide. New route distance has a high-water mark to prevent repeatedly earning points on the same segment.
 
-Points depend on angle, speed, line and control. Controlled transitions and one-time inside/outside clipping bonuses can build a multiplier. A clean straightening can bank a combo, while respins, collisions, lost contact or serious route violations trigger grace, partial banking, penalties or a lost chain as appropriate. Competitive drift entries apply class, performance-index and drivetrain restrictions.
+Points depend on angle, speed, line and control. Controlled transitions and one-time inside/outside clipping bonuses can build a multiplier. A clean straightening can bank a combo, while spinouts, collisions, lost contact or serious route violations trigger grace, partial banking, penalties or a lost chain as appropriate. Competitive drift entries apply class, performance-index and drivetrain restrictions.
 
-Earlier footage reviews describe a partial conventional race with three AI cars and one drift practice finish in Stage 02.1.1. The audit did not execute CP10 or verify every mode, AI recovery, live payouts or persistence.
+Earlier Stage 02.1.1 recording reviews describe a partial race with three AI cars and one drift practice finish. [Verification](verification.md) separates those observations from the CP10 code paths and the untested modes, recovery paths, live payouts and persistence.
 
 [Project overview](README.md) · [Vehicle physics](vehicle-physics.md) · [Verification](verification.md)

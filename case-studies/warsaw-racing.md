@@ -1,25 +1,22 @@
 # WARSAW RACING
 
-**Vehicle simulation and open-world gameplay · Roblox / Luau**  
-**Stage 02.2 CP10 HIGH · Development project · Documentation only**
+**Vehicle simulation and open-world engineering · Roblox / Luau**  
+**Stage 02.2 CP10 HIGH · In development · Private implementation inspected**
 
-WARSAW RACING combines a city driving environment with a tunable vehicle model, race events and judged drift routes. Its clearest engineering example is the connection between the driver’s input and the result of a race: vehicle code applies forces to the car, while a separate rules layer reads the resulting motion and determines which checkpoints count.
+In WARSAW RACING, how the car approaches a corner affects more than its feel. Driver input becomes wheel forces; the motion those forces produce determines whether the car clears the next race gate or earns drift points. Workshop setup and component damage change the same handling model that the race AI drives.
 
 ## Selected engineering work
 
-| Area | Concrete example |
-| --- | --- |
-| Vehicle handling | A speed-sensitive steering request becomes distinct inner and outer front-wheel angles through Ackermann geometry. Ground probes feed suspension load, surface grip and combined longitudinal/lateral tire-force limits. Roblox integrates the resulting forces and contacts. |
-| Racing and opponent behavior | Server-sampled movement crosses directional checkpoint gates in order. Opponents choose steering, throttle and braking with look-ahead, curvature and nearby-car checks, then use the same vehicle solver rather than moving along a scripted transform. |
-| Drift, damage and upgrades | Drift scoring uses physical slip, controlled forward travel and course position rather than handbrake input alone. Component damage changes handling. The workshop validates a configuration, checks that the parked assembly settles, then attempts to commit the purchase or rolls back. |
-| City systems | The metropolitan checkpoint includes modelled districts, residential door interactions and a separate preview road topology. Its earlier grid-routing component demonstrates A* and a binary min-heap; that component is not connected to the active CP10 bootstrap. |
+**Give speed, steering and grip distinct jobs.** A speed-sensitive steering request becomes distinct inner and outer front-wheel angles through Ackermann geometry. An interpolated torque curve, gearing and axle bias govern power delivery; limited-slip behavior apportions drive force based on estimated contact capacity. Ground rays feed spring load, surface grip and combined longitudinal/lateral tire-force limits. Custom Luau calculates the handling forces; Roblox integrates the contacts and rigid-body motion. [Follow the vehicle control loop](../projects/warsaw-racing/vehicle-physics.md#from-input-to-wheel-forces).
+
+**Turn physical motion into valid race progress.** The server sweeps consecutive vehicle positions across directional gates in order, then uses accepted checkpoints and route projection to rank active entrants and validate a finish. Opponents choose steering, throttle and braking from look-ahead, curvature and nearby-car checks and drive through the same contact model. Drift events judge slip, controlled forward travel and course position rather than handbrake input alone. [Explore racing, AI and drift](../projects/warsaw-racing/racing-systems.md).
+
+**Connect tuning and city infrastructure to gameplay.** Component damage changes handling. The workshop validates the requested setup, checks that the parked assembly settles, then attempts to commit the purchase or rolls back. The metropolitan checkpoint includes modelled districts, obstruction-aware residential doors and a distinct preview road topology. [Workshop and tuning](../projects/warsaw-racing/vehicle-physics.md#workshop-and-tuning) · [Fleet and profiles](../projects/warsaw-racing/multiplayer-and-persistence.md) · [Open world and navigation](../projects/warsaw-racing/world-and-navigation.md).
 
 ## What has been verified
 
-The CP10 place was parsed and all 153 embedded script sources were compared with the supplied private export. Static review traced the active vehicle, fleet and race bootstrap. Earlier Stage 02.1.1 recording reviews document part of a race with three AI opponents and a separate drift-school run that reached results. They are evidence for those earlier sessions, not full validation of CP10.
+The CP10 audit reproduced **80,498 serialized instances, 880 models, 153 embedded script sources and 37,868 physical source lines**. All 153 script payloads matched the private export. These are project inventory figures, including inherited and generated material. Kamil Chmielowski directs gameplay requirements, integrates changes and reviews playtests; production incorporates AI-assisted work as well as that material. The place, source and recordings remain private.
 
-The current race service starts one human participant with configured AI opponents and allows one active event per server. It is not human matchmaking. No new Roblox Studio run, production save/rejoin test, frame-rate benchmark, real-vehicle correlation or public gameplay build is claimed.
+Earlier Stage 02.1.1 recording reviews show part of a race against three AI cars and a separate drift-school finish. CP10 implements one human participant with configured AI and one active event per server. The earlier A* grid router is retained but disconnected from the active CP10 bootstrap. The [verification ledger](../projects/warsaw-racing/verification.md) separates earlier gameplay, static CP10 evidence and still-open runtime, persistence and performance checks. It does not claim real-vehicle correlation or a public gameplay build.
 
-Kamil Chmielowski directs the project and its gameplay requirements, integrates builds and reviews owner playtests. The inventory includes AI-assisted, generated and inherited development material; its counts are not a measure of independently authored code or assets. The place, source and recordings remain private.
-
-**Engineering notes:** [Overview](../projects/warsaw-racing/README.md) · [Vehicle physics](../projects/warsaw-racing/vehicle-physics.md) · [Racing systems](../projects/warsaw-racing/racing-systems.md) · [Multiplayer and persistence](../projects/warsaw-racing/multiplayer-and-persistence.md) · [World and navigation](../projects/warsaw-racing/world-and-navigation.md) · [Verification](../projects/warsaw-racing/verification.md)
+[Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)

@@ -1,15 +1,13 @@
 # WARSAW RACING engineering notes
 
-WARSAW RACING is a Roblox/Luau development project. These pages describe a static audit of the supplied Stage 02.2 CP10 HIGH place. They explain the design and which code is connected to the runtime; they do not distribute the place, its scripts or its assets.
+A driver’s steering, braking and throttle become wheel forces. The simulated motion then feeds checkpoints, opponent behavior, scoring and the UI. These notes follow that chain through the Stage 02.2 CP10 HIGH Roblox/Luau project, including what happens when the car is damaged, tuned, stored or entered in a race.
 
-| Topic | What to look for |
+| Engineering challenge | Inside the implementation |
 | --- | --- |
-| [Vehicle physics](vehicle-physics.md) | Input ownership, torque curves, Ackermann steering, ground contacts, damage and workshop setup |
-| [Racing systems](racing-systems.md) | Ordered checkpoint sweeps, route projection, physical AI opponents, drift scoring and results |
-| [Multiplayer and persistence](multiplayer-and-persistence.md) | Driver and vehicle identity, fleet lifecycle and server-side profile boundaries |
-| [World and navigation](world-and-navigation.md) | District geometry, physical residential doors, embedded A* and preview topology |
-| [Verification](verification.md) | Reproduced inventory, active-versus-legacy distinction, prior footage and unresolved checks |
+| [Shape the car’s response at the contact patch](vehicle-physics.md) | Input ownership, torque curves, Ackermann steering, surface grip, damage and workshop setup |
+| [Make the race result follow the actual drive](racing-systems.md) | Ordered checkpoint sweeps, route projection, physical AI opponents, drift scoring and results |
+| [Turn a garage record into a simulated vehicle](multiplayer-and-persistence.md) | Driver and vehicle identity, staged fleet lifecycle and server-side profile boundaries |
+| [Connect roads, districts and physical spaces](world-and-navigation.md) | World geometry, residential doors, embedded A* and a separate preview topology |
+| [Separate CP10 inspection from earlier gameplay](verification.md) | Reproduced inventory, active-versus-legacy distinction, prior footage and unresolved checks |
 
-The engineering themes are transferable beyond Roblox. This audit does not establish experience implementing an independent rigid-body engine or reproducing these systems in another engine.
-
-[Project case study](../../case-studies/warsaw-racing.md)
+[Project case study](../../case-studies/warsaw-racing.md). The place, scripts and assets remain private. The work demonstrates a custom handling layer on Roblox physics, not a standalone rigid-body engine or implementation in another engine.

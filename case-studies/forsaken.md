@@ -1,26 +1,24 @@
 # FORSAKEN
 
-**Original third-person dark fantasy action RPG · Windows PC · Godot .NET / C#**  
-**WIZZARD Interactive · v0.5.0B.2 ASTRA documented development baseline · Not released**
+**Original third-person dark fantasy action RPG · Godot .NET / C# · Windows PC**  
+**WIZZARD Interactive · In development · Documented baseline: v0.5.0B.2 ASTRA**
 
-In Blackmere, the player enters a frozen citadel, faces the Frost Warden and can return to Ashenhold after the encounter. Combat is built around committed attack timings, directional defense and contact with the moving blade. Ashenhold serves as an early city hub; it is not yet a populated RPG town.
+Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Frost Warden in Blackmere’s frozen citadel. In FORSAKEN, a committed attack carries through its swing, a well-timed defense can change the exchange, and the animated blade determines what the swing can actually touch. The encounter’s camera, sound and effects respond to events in the scene, from entering the arena to defeating the boss and returning to the hub.
 
 ## Engineering highlights
 
-| Design problem | What the project documents |
-| --- | --- |
-| Make a swing consequential without relying on animation events alone | Local combat rules define when an attack can hit. Physics queries sweep between consecutive blade positions from the final skeletal pose. Per-attack tracking prevents an overlapping target from taking unintended duplicate damage. |
-| Keep controls responsive without cancelling every move | Event-based input enters a bounded queue with one pending action. Timing, stamina and cooldowns are checked again when the action becomes eligible, and transient input is cleared on pause, death or travel. |
-| Make the boss encounter feel continuous | The Frost Warden uses three health-driven phases and tactical decisions based on distance, defense, recovery and stamina. Entry and victory cinematics run in the live scene and hand control back to the game. |
-| Keep travel and updates recoverable | Waygates use a location registry, asynchronous loading and validated arrivals. A separate PowerShell patch pipeline checks file manifests and supports rollback on mandatory verification failure. |
-| Build a reusable city without a bespoke asset for every street | The documented city combines 56 reusable architectural modules, 13 building archetypes and shared PBR materials. Door hinges, obstruction checks and interior access are part of the world interaction system. |
+**Make the next input count without cutting an attack short.** The combat state machine controls windup, active hit windows and recovery. A bounded input queue and one pending action keep the next move available; stamina, cooldowns and timing are checked again before it fires. Within the hit window, physics queries sweep between consecutive positions of the blade after skeletal and grip corrections. Per-attack tracking prevents duplicate damage from overlapping samples. [See the combat pipeline](../projects/forsaken/gameplay-systems.md#final-pose-weapon-contact).
+
+**Build an encounter that earns its cinematic payoff.** Four player abilities let the player close distance, sweep nearby targets, break a frontal guard or send a projectile. The Frost Warden escalates through three health-driven phases and five special abilities; its tactical controller considers distance, defense, recovery and stamina. Arena entry hands off to an in-engine introduction, then returns control. Victory records the result and offers an encounter restart or a return to Ashenhold. [Meet the Frost Warden](../projects/forsaken/gameplay-systems.md#frost-warden).
+
+**Make the hub expandable and the build recoverable.** Ashenhold is the future capital hub, Ashenwild is an exploration region, and Blackmere houses the encounter. The location registry supports asynchronous Waygate travel and validated arrivals. The city kit combines 56 reusable modules and 13 building archetypes with PBR materials, hinged doors and accessible ground-floor geometry. The original knight and Warden use documented 26-bone rigs with 40 embedded clips per character GLB. A separate PowerShell pipeline validates patch manifests and rolls back a failed update. [World architecture](../projects/forsaken/world-architecture.md) · [Technical art](../projects/forsaken/technical-art.md) · [Patch pipeline](../projects/forsaken/development-infrastructure.md).
 
 ## Evidence and contribution
 
-The technical description covers the private v0.5.0B.2 development inventory. Earlier owner gameplay demonstrated **Ashenhold → Ashenwild → Blackmere → Ashenhold** on v0.5.0A.2 + HF1. A separate v0.5.0B.2 review reports travel between Ashenhold and Blackmere and a preliminary look at the new materials. Neither certifies every building or the complete latest build. No new runtime run was performed for this case study.
+Kamil Chmielowski directs the game, sets gameplay and acceptance criteria, integrates changes and reviews local builds. The project uses AI-assisted engineering and procedural asset production. The development inventory describes the work integrated into the game, not sole manual authorship of every asset or line.
 
-Kamil Chmielowski directs the project, defines gameplay and acceptance criteria, integrates changes and reviews local builds. Engineering and asset production use AI-assisted and procedural workflows alongside owner supervision and testing. This case study does not attribute every line or asset to the owner as independent manual work.
+Earlier owner gameplay showed the three-location Waygate loop on v0.5.0A.2 + HF1. A v0.5.0B.2 owner review documents travel between Ashenhold and Blackmere and a preliminary look at the new materials. The [verification ledger and RPG roadmap](../projects/forsaken/verification-and-roadmap.md) separate those runs from the documented inventory, incomplete progression systems and open acceptance checks. No new runtime run was performed for this portfolio update. FORSAKEN is unreleased.
 
-Source, assets and unapproved recordings remain private. For public C# source and reproducible test evidence, see the independently developed [WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md). It is not extracted FORSAKEN code.
+The game source, assets and unapproved recordings remain private. For public C# code and reproducible test evidence, inspect the independently built [WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md).
 
-**Explore the project:** [Technical overview](../projects/forsaken/README.md) · [Gameplay](../projects/forsaken/gameplay-systems.md) · [Technical art](../projects/forsaken/technical-art.md) · [World architecture](../projects/forsaken/world-architecture.md) · [Development infrastructure](../projects/forsaken/development-infrastructure.md) · [Verification and roadmap](../projects/forsaken/verification-and-roadmap.md)
+[Explore the FORSAKEN engineering notes](../projects/forsaken/README.md)
