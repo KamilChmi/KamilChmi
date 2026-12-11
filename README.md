@@ -9,7 +9,7 @@ I build gameplay systems and the software behind interactive products: combat an
 **[WIZZARD Interactive](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · Game development and interactive systems  
 **[CHM Web Studio](https://chmwebstudio.pl/)** · Websites, commerce and business applications
 
-[Game development](#game-development) · [Web projects](#web-and-business-software) · [Engineering samples](#engineering-samples)
+**[Game studio recruitment →](recruitment/game-development.md)** · [Game projects](#game-development) · [Web projects](#web-and-business-software) · [Engineering samples](#engineering-samples)
 
 ## Game development
 
