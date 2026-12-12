@@ -31,6 +31,29 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 
 **Latest evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
 
+<a name="native-engine-and-multiplayer-infrastructure"></a>
+
+### WIZZARD4S
+
+**C++ / Win32 / Direct3D 9 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
+
+- Resolve legacy dependencies, produce matching EXE/PDB artifacts and trace native crashes. Instrument frame phases separately from evaluating performance.
+- Integrate a seven-service local stack through SQL Server and ODBC, with incremental builds and recoverable deployment.
+
+[Case study and recorded local world entry](case-studies/wizzard4s.md) · [Crash investigation](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md). Recorded entry is a scoped milestone, not proof of a later deployment or measured performance improvement.
+
+**00.8.8 evidence:** Local world entry is owner-observed. The measured billboard phase fell from 89.301 to 18.764 ms, while overall CPU-side Present remained at **4.70 FPS**. [Recalculated benchmark](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Recorded incremental builds](projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds).
+
+**Engine Modernization — Historical Gameplay Evidence**
+
+This early local recording shows the legacy client rendering its world and HUD, with visible stutter and uneven motion. Some optimization work had already taken place; the exact client revision is unconfirmed. The recording is separate from the benchmark above.
+
+[<img src="assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="540">](https://youtu.be/N_75ZfVTP1o)
+
+*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
+
+[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](projects/wizzard4s/modernization-journey.md)
+
 ### IMPERIAL FIRE DEPARTMENT
 
 **FiveM / CfxLua / NUI · Recorded local solo gameplay; separate private source audit**
@@ -78,29 +101,6 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 - DevStudio separates editable scenes, revisions and asset dependencies from publication snapshots; the CEF UI provides in-game entry points. Some UI entry points remained unresolved in the documented runtime checks.
 
 [Case study](case-studies/sosnowiec-rpg.md) · [DevStudio world editor](projects/sosnowiec-rpg/devstudio-world-editor.md) · [Database and recovery](projects/sosnowiec-rpg/database-architecture.md) · [Verification](projects/sosnowiec-rpg/verification.md)
-
-<a name="native-engine-and-multiplayer-infrastructure"></a>
-
-### WIZZARD4S
-
-**C++ / Win32 / Direct3D 9 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
-
-- Resolve legacy dependencies, produce matching EXE/PDB artifacts and trace native crashes. Instrument frame phases separately from evaluating performance.
-- Integrate a seven-service local stack through SQL Server and ODBC, with incremental builds and recoverable deployment.
-
-[Case study and recorded local world entry](case-studies/wizzard4s.md) · [Crash investigation](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md). Recorded entry is a scoped milestone, not proof of a later deployment or measured performance improvement.
-
-**00.8.8 evidence:** Local world entry is owner-observed. The measured billboard phase fell from 89.301 to 18.764 ms, while overall CPU-side Present remained at **4.70 FPS**. [Recalculated benchmark](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Recorded incremental builds](projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds).
-
-**Engine Modernization — Historical Gameplay Evidence**
-
-This early local recording shows the legacy client rendering its world and HUD, with visible stutter and uneven motion. Some optimization work had already taken place; the exact client revision is unconfirmed. The recording is separate from the benchmark above.
-
-[<img src="assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="540">](https://youtu.be/N_75ZfVTP1o)
-
-*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
-
-[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](projects/wizzard4s/modernization-journey.md)
 
 ### WIZZARD DRIVE
 
