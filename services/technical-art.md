@@ -26,6 +26,10 @@ See the [Forsaken Knight and Frost Warden GLB pipeline](../projects/forsaken/tec
 
 **Evidence and attribution.** The linked project records explain Kamil’s integration and review work, procedural and AI-assisted production, third-party dependencies and verification scope. The FORSAKEN and WARSAW examples are documentation only. This page does not distribute their game assets or add unapproved visuals.
 
+## SOSNOWIEC RPG: model, texture and collision integration
+
+The private audit cross-checked scene definitions and packaged model, texture and collision dependencies. [Content integration and attribution](../projects/sosnowiec-rpg/technical-art.md) separates integration from ownership of the base game and third-party assets.
+
 ## Start with one asset or interaction
 
 Tell me your engine, what you need in-game and what references or project assets are available. For a paid pilot we can agree one reviewable deliverable, its source/export formats and what needs to work in-engine before expanding the scope.

@@ -1,8 +1,8 @@
 # WIZZARD4S: Rebuilding a legacy MMORPG client
 
-**Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · Stage 00.8.5**
+**Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**
 
-Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. An **earlier** client completed the local login-to-world path; world entry with the modernized client is still open.
+Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, Kamil also recorded the rebuilt client entering Iberia. The recording showed severe stutter. A later 00.8.6 build succeeded, but its final deployment and performance gains are not established.
 
 [Debugging and technical integration services](../services/game-development.md#additional-engineering-support)
 
@@ -14,7 +14,7 @@ The Windows client was exiting with a native access violation. The investigation
 
 - **Native build:** Moved the client to Visual Studio 2022 Build Tools and MSVC v143, resolving compiler, linker, and legacy dependency issues. The build produced a matching executable and symbol file.
 - **Service and database recovery:** Restored the local services, verified database backup and restore, and resolved legacy ODBC and collation issues. The logging repair restored a missing daily destination and granted the writer only the insert permission it needed.
-- **Graphics and development tooling:** Worked on Direct3D 9 device handling and frame limits. Split full build, incremental rebuild, isolated deployment, and launch so each can be measured and diagnosed separately.
+- **Graphics and development tooling:** Added CPU-side frame-phase instrumentation, adjusted frame scheduling and hardened Direct3D 9 error paths in the 00.8.6 source. [Performance investigation](../projects/wizzard4s/performance-engineering.md). Split full build, incremental rebuild, isolated deployment, and launch so each can be measured and diagnosed separately.
 
 The existing project inventory contains **1,248 C++ source files, 1,349 headers, 38 Visual Studio solutions, seven services, and 4,629 files** in the integrated development package. These figures describe the environment, not individual authorship.
 

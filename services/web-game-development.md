@@ -17,6 +17,10 @@ The historical comparison captures a specific near-field fix. It does not establ
 - **TypeScript design:** [Hotel Booking Core source](../engineering-samples/hotel-booking-core/src/booking-core.ts) · [10-test CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956). This business-rules sample shows deterministic calculations, input validation and isolated Node.js testing. It is not a game.
 - **Gameplay logic in C#:** [Combatant state and input](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [33-test CI on Windows and Linux](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485). Input buffering, state transitions and fixed-step rules are transferable design examples; the playable demo runs in Godot, not a browser.
 
+## Embedded game UI is a separate integration skill
+
+[Sosnowiec RPG’s CEF integration](../projects/sosnowiec-rpg/ui-and-cef-integration.md) shows HTML, CSS and JavaScript operating inside a game through Lua. It is not a standalone browser game; WIZZARD Drive is the browser-native example.
+
 ## Start with one paid browser milestone
 
 A good pilot is one mechanic, one rendering issue, one HUD flow or one reproducible bug. Share the project stack, target browsers or devices and what should work on delivery. We can agree a small milestone with editable changes and verification before expanding the scope.

@@ -16,8 +16,8 @@ WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring it
 | Milestone | What is documented |
 | --- | --- |
 | Native build and launch | Stage 00.8.5 report: rebuilt executable launched on Windows 11; matching PDB generated. |
-| Login to world | Earlier client only. No current-client world entry or multi-client acceptance. |
+| Login to world | Earlier client first; then owner-recorded local Iberia entry on the rebuilt client after 00.8.5.1. No final 00.8.6 world-entry or multi-client acceptance. |
 | Crash correction | Root cause, reported guard, and affected variants. Independent regression replay is outstanding. |
-| Graphics and build performance | Changes to the existing renderer and the build pipeline. One full-build timing, with no measured improvement, renderer migration, or stability certification. |
+| [Performance investigation](performance-engineering.md) | Source-inspected timing instruments and error handling; owner build log verified. No native FPS improvement or stability certification. |
 
 No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of Kamil’s project direction, integration, and local R&D, with AI-assisted implementation.

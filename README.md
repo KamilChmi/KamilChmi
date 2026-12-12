@@ -16,7 +16,7 @@ I build gameplay mechanics, browser games and interfaces that respond to live ga
 - **[Game UI/UX](services/game-ui-ux.md):** HUDs, menus, telemetry and feedback tied to game state. [Interactive vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud).
 - **[3D Modeling & Technical Art](services/technical-art.md):** Modular environments, UVs and PBR materials, character rigs and GLB animation. [FORSAKEN technical art](projects/forsaken/technical-art.md).
 
-[Debugging and development tools](services/game-development.md#additional-engineering-support) · [Start with a paid pilot](services/game-development.md#how-we-work-together)
+[Game Tools](services/game-tools-development.md) · [Game Backend](services/game-backend-development.md) · [Debugging and development tools](services/game-development.md#additional-engineering-support) · [Start with a paid pilot](services/game-development.md#how-we-work-together)
 
 ## Current project role
 
@@ -41,6 +41,12 @@ Equip the engine, stabilize a wreck, extract the patient, load the ambulance and
 Explore Ashenhold, Ashenwild and Blackmere and fight the Frost Warden. The combat system buffers input without cutting short committed attacks, samples the moving blade from the animated pose, and hands control to and from in-engine cinematics.
 
 [Game and engineering case study](case-studies/forsaken.md) · [World, combat and technical art](projects/forsaken/README.md)
+
+### SOSNOWIEC RPG
+
+**MTA:SA / Lua / MariaDB / CEF · World tools and persistent gameplay**
+
+DevStudio separates editable scenes from published snapshots; server-side systems connect player progression and vehicle ownership to persistent records. [Engineering case study](case-studies/sosnowiec-rpg.md) · [How DevStudio works](projects/sosnowiec-rpg/devstudio-world-editor.md)
 
 ### WARSAW RACING
 
@@ -67,7 +73,7 @@ A custom controller turns player input into Ackermann steering, torque and surfa
 
 **C++ / Win32 / Direct3D 9 / SQL Server · Legacy MMORPG modernization**
 
-Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local stack and use matching PDBs to trace a crash to a faulty lifecycle assumption. [Read the native engineering case study](case-studies/wizzard4s.md) · [Follow the crash investigation](projects/wizzard4s/crash-diagnostics.md)
+Rebuild a legacy Windows client with MSVC v143, bring up a seven-service local stack and use matching PDBs to trace a crash to a faulty lifecycle assumption. Local Iberia entry on the rebuilt client is owner-recorded; the later build does not establish a performance fix. [Read the native engineering case study](case-studies/wizzard4s.md) · [Follow the crash investigation](projects/wizzard4s/crash-diagnostics.md)
 
 ## Game UI and technical art
 

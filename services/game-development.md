@@ -30,6 +30,8 @@ Build and wire a HUD, a contextual menu or a gameplay interface from an existing
 
 ## Additional engineering support
 
+[Game Tools Development](game-tools-development.md) · [Game Backend Development](game-backend-development.md)
+
 - **Multiplayer interactions:** Resolve competing claims on shared objects, define which side owns a state change, and recover cancelled interactions or disconnects. [Public Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) shows exclusive reservations and revisioned state; its adapter tests are mocked, not a live multiplayer acceptance run.
 - **Debugging and existing-project integration:** Investigate a broken mechanic, animation handoff, client/server boundary or intermittent build issue. An investigation can deliver a reproducible diagnosis and repair proposal even when a fix has not yet been agreed. See [Imperial recovery](../projects/imperial-fire-department/networking-and-recovery.md) and [a native crash investigation](../projects/wizzard4s/crash-diagnostics.md).
 - **Vehicle gameplay:** Integrate steering and telemetry, ordered checkpoints, drift scoring, scripted rivals, tuning, or damage-dependent handling. See [WARSAW RACING](../case-studies/warsaw-racing.md), [Imperial HUD](../case-studies/vehicle-hud.md) and [WIZZARD Drive](../case-studies/wizzard-drive.md). This is game physics integration, not real-vehicle simulation certification.
