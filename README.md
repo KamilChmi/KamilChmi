@@ -29,6 +29,8 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 
 [Visual showcase](projects/forsaken/visual-showcase.md) · [Case study](case-studies/forsaken.md) · [Gameplay](projects/forsaken/gameplay-systems.md) · [World architecture](projects/forsaken/world-architecture.md) · [Technical art](projects/forsaken/technical-art.md) · [Patch delivery](projects/forsaken/development-infrastructure.md) · [Project documentation](projects/forsaken/README.md)
 
+**Watch:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
+
 **Latest evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>

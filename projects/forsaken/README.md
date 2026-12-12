@@ -10,6 +10,8 @@ FORSAKEN ties animation, physics and gameplay together inside a single encounter
 
 [Gameplay and development screenshot gallery](visual-showcase.md)
 
+[Public gameplay videos: Ashenhold and NPC dialogue / weapon shop](visual-showcase.md#gameplay-videos)
+
 | Engineering challenge | Inside the implementation |
 | --- | --- |
 | [Keep combat responsive without cancelling commitment](gameplay-systems.md) | State-driven combat windows, final-pose blade sweeps, bounded input, the Frost Warden and encounter hand-off |

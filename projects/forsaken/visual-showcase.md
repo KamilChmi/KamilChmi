@@ -6,6 +6,18 @@ Eight in-engine screenshots supplied by Kamil Chmielowski, dated December 12, 20
 
 [Technical case study](../../case-studies/forsaken.md) · [Engineering notes](README.md) · [Recruitment portfolio](../../recruitment/game-development.md)
 
+## Gameplay videos
+
+These short recordings show local development gameplay from an unreleased project. They are separate from the eight stills below and do not establish an exact build or C.1.1 runtime acceptance. YouTube’s custom thumbnails are AI-assisted promotional artwork, not frames from the recordings.
+
+### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
+
+[Watch Exploring Ashenhold on YouTube](https://youtu.be/E1isOMbNfB4). A third-person walkthrough shows the modular city environment at player scale: streets, structures, and the Waygate area. See the [world architecture notes](world-architecture.md) for what has separately been documented and tested.
+
+### FORSAKEN — NPC Dialogue & Weapon Shop | Godot RPG
+
+[Watch NPC Dialogue & Weapon Shop on YouTube](https://youtu.be/6Cz6QfX5p_A). A weapons merchant opens the shop interface; the player browses swords and their displayed stats, then opens a separate NPC dialogue near the Waygate. See the [NPC systems](npc-systems.md) and [item engineering notes](rpg-item-systems.md). The recording does not show a completed purchase or validate equipment persistence, progression, or multiplayer.
+
 ## A. World building & environment design
 
 ### Ashenhold commercial district

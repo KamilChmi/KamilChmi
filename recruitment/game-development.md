@@ -25,6 +25,8 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [FORSAKEN combat and abilities](../projects/forsaken/gameplay-systems.md) · [C# combat state](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [33-case Windows/Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485). Inspect what happens to buffered input while an attack is committed.
 
+**FORSAKEN gameplay footage:** [Ashenhold exploration and NPC dialogue / weapon shop](../projects/forsaken/visual-showcase.md#gameplay-videos). These short Godot/C# captures show the built environment and shop interface, not a completed purchase, save or multiplayer test.
+
 <a name="vehicle-and-racing-gameplay"></a>
 
 [WARSAW RACING](../case-studies/warsaw-racing.md) demonstrates how steering and grip feed checkpoint and drift logic. The [3:05 Roblox/Luau showcase](https://youtu.be/z03YUEdWXWU) puts vehicle selection, live telemetry, urban driving and [workshop customization](../projects/warsaw-racing/gameplay-showcase.md) alongside the separate source audit.

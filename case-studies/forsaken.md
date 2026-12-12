@@ -19,6 +19,8 @@ Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Fr
 
 ## Selected visual evidence
 
+**Watch the development footage:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [Video scope and supporting notes](../projects/forsaken/visual-showcase.md#gameplay-videos).
+
 ![Timber and stone storefronts, street stalls and lanterns in Ashenhold’s commercial district](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
 
 **World construction.** The commercial street shows how paving, stalls and repeated architectural pieces meet at player scale. [World and environment design](../projects/forsaken/world-architecture.md) · [Environment and character technical art](../projects/forsaken/technical-art.md).
