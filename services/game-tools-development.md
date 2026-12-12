@@ -9,3 +9,5 @@ Build a tool that removes a repetitive step for designers or makes a broken inte
 For a pilot, agree on the engine, one workflow and the acceptance example before starting. Delivery can include an editable change and a short validation checklist. Paid international remote collaboration is available in writing. Useme invoicing may be an option for an agreed milestone, subject to agreed terms.
 
 [Email Kamil](mailto:chmielowskikamil7@gmail.com) · [GameDev portfolio](../recruitment/game-development.md)
+
+Compare [FORSAKEN patch integrity and rollback evidence](../projects/forsaken/development-infrastructure.md#fast-start-measurement-and-rollout-boundary) with [recorded WIZZARD4S MSBuild results](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). The FORSAKEN install incident remains documented; the native figures compare elapsed times from differing workloads, not compiler throughput.

@@ -31,3 +31,7 @@ A service could not write events because its daily logging destination was missi
 ## From login to the map service
 
 The earlier client was reported to connect and authenticate, select a server and channel, list and select a character, and complete the map-service handoff. Troubleshooting correlated session stages, Winsock diagnostics, process dependencies, and local TCP/IP or UDP behavior. The modernized client’s Windows launch is a separate milestone. The 00.8.5.1 deployment log records seven of seven services, five Login SQL connections, two Login workers and an established Map-to-World link. Those checks do not prove player login; a separate owner recording establishes local entry to Iberia on the rebuilt client. In 00.8.6 the two updated server candidates compiled, but the reviewed deployment stopped at a logging-service health check. No later successful promotion was established for this audit.
+
+## 00.8.8 readiness and world entry
+
+The supplied owner records show a successful controlled authorization deployment, **7/7 local service health checks**, **5/5 login SQL connections**, and established world linkage. Health and version-specific authorization are service/deployment evidence; the owner's Iberia session is separate runtime evidence, not an automated result of the deployment check. The release workflow checks build identity and compatibility, uses scoped backup and recovery, and verifies readiness. No production service readiness or external exposure is claimed.

@@ -12,3 +12,17 @@ A rebuilt legacy client is easier to diagnose if someone can identify the binary
 | **Ordinary launch** | Start a previously built and checked executable without forcing compilation or a scan of the full source tree on every launch. |
 
 **Documented measurement:** The Stage 00.8.5 full native build took **37 min 12 s** and reported **290 objects**. This is the time for one full build, not a benchmark improvement. A subsequent 00.8.6 local build log recorded 47 min 17 s, 250 objects written and 40 not rewritten. Those counts establish partial reuse in that run, not the reason each object rebuilt or a speedup. It was not a controlled comparison with the earlier build. Incremental dependency coverage and time to interactive still need separate measurements. Build outputs, logs, credentials, and deployment settings remain private.
+
+## Recorded incremental builds
+
+| Evidence | 00.8.6 | 00.8.7 | 00.8.8 |
+| --- | ---: | ---: | ---: |
+| Script-reported duration | 47 min 17 s | 252.9992772 s | 122.6864001 s |
+| Full MSBuild log elapsed | Not supplied for this comparison | 4 min 12.00 s | 2 min 1.94 s |
+| Warnings / errors in full log | Not supplied for this comparison | 301 / 0 | 243 / 0 |
+| Existing objects at entry | Not compared | 290 | 290 |
+| Rewritten / not rewritten | Not compared | 9 / 281 | 10 / 280 |
+
+Both newer runs report reuse of the dependency cache. Script time includes its own build workflow boundary; MSBuild log elapsed is a separate measurement. The newer script duration was 51.5% lower than 00.8.7; the historical 47-minute record is roughly 23.1:1 against 00.8.8. These are recorded elapsed times across different changes and cache conditions, not controlled compiler speed or evidence that all the warning reductions are fixes. Full rebuild, dependency preparation, incremental build, controlled test deployment and ordinary launch are separate steps. The documented legacy SafeSEH exception applies only to isolated local development; production promotion remains blocked with that configuration.
+
+The owner-reported 00.8.8 launcher overhead was **619.27 ms**. This measures the launcher, not time to interactive login.

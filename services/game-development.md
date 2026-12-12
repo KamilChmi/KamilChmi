@@ -90,3 +90,5 @@ Relevant links or examples:
 Please don’t send credentials or private source in your first message. We can agree what access is needed during scoping.
 
 [Portfolio](../README.md) · [Recruitment and public code](../recruitment/game-development.md)
+
+For newer gameplay examples, see [FORSAKEN citizens and navigation](../projects/forsaken/npc-systems.md) and [C.1.1 item ownership and equipment](../projects/forsaken/rpg-item-systems.md). The item candidate is documented at source level, with runtime acceptance pending.

@@ -45,3 +45,5 @@ Tell me your engine, what you need in-game and what references or project assets
 [Email chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_` · [All game development services](game-development.md)
 
 Paid international remote collaboration, with written, asynchronous communication.
+
+[Version-scoped Ashenhold production](../projects/forsaken/world-architecture.md) documents modular buildings, articulated doors, landscape layers and atmosphere. [Latest NPC and weapon integration](../projects/forsaken/technical-art.md#animation-and-later-production-scope) separates assisted asset production, authored integration and pending runtime acceptance.

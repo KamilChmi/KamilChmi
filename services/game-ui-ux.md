@@ -35,3 +35,5 @@ Player vitality and endurance, boss health and phase, ability icons with cooldow
 A useful pilot is one HUD feed, contextual panel or menu with clearly defined input and game states. I scope how it behaves with normal, unavailable or stale data and verify the agreed states with your target layout and input method.
 
 [Email chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · [Web Game Development](web-game-development.md) · [Portfolio](../README.md)
+
+The [FORSAKEN C.1.1 item architecture](../projects/forsaken/rpg-item-systems.md) provides another source-level example: inventory, equipment and merchant flows validate revision, ownership and capacity before changing local state. Those interfaces are not yet runtime-accepted; the existing combat HUD captures are separate evidence.

@@ -1,5 +1,7 @@
 # WIZZARD4S engineering notes
 
+**00.8.8 evidence:** Local integration and recorded world entry are distinct from the rendering outcome. Independently recalculated owner-run results show **3.35 → 4.70 CPU-side Present FPS**; this is still far below 60 FPS. Compare the [render timings](performance-engineering.md#recalculated-world-benchmark) and [incremental build evidence](build-infrastructure.md#recorded-incremental-builds).
+
 [Return to case study](../../case-studies/wizzard4s.md)
 
 WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring its native Windows client onto a newer build toolchain. The useful distinction is between rebuilding the program, launching it, and getting a fully authenticated session into the game world.

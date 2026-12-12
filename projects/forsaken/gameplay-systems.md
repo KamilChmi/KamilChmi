@@ -45,3 +45,11 @@ Arena entry triggers an approximately 23.5-second introduction that coordinates 
 The HUD reports health, stamina, phases, ability cooldowns and availability, target lock and contextual interactions. Persistent settings cover graphics, audio, input sensitivity, window modes and difficulty. Combat feedback uses weapon trails, blade ribbons, telegraphs, spectral projectiles, impacts and scalable particles. Fire and frost are presentation effects, not a completed elemental damage system. Owned audio follows encounter and phase changes and has explicit cleanup on transitions.
 
 [Technical overview](README.md) · [Verification and limits](verification-and-roadmap.md)
+
+## Local game architecture
+
+GameRoot coordinates world lifecycle, actors and core rules. Combat and interaction make decisions, physics applies movement and contact, animation supplies pose and presentation exposes camera, HUD and cinematic state. Environment, cinematics, NPCs and items are separate responsibilities; tests and production tools are kept outside the player-facing flow. The configured 60 Hz physics step does not make every subsystem deterministic. Rules are local to the single-player game, not a multiplayer server.
+
+Light attacks chain in three stages. Heavy attacks retain windup, active and recovery commitment; pending input is validated against state, stamina and cooldown. Directional block, timed parry, guard break, stagger, hit reaction, hit-stop and dodge invulnerability use distinct rules. Weapon contact samples a blade volume between consecutive physics poses, with obstacle-aware queries and per-attack hit deduplication, not exact full-mesh collision.
+
+The design includes Guardian, Frozen Wrath and Eternal Winter, five special boss abilities and four player abilities, with in-engine introduction and victory sequences. The public stills document phases 1 and 2 only. The C.1.1 equipment path feeds basic attack parameters and contact geometry from the selected item while leaving specials separately configured; see [item systems](rpg-item-systems.md) for runtime limits.

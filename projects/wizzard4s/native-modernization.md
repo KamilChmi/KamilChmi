@@ -13,3 +13,7 @@ Stage 00.8.5 reports a matching executable and PDB from the build and a successf
 The renderer work focuses on maintaining a valid device and resources through window transitions and device resets. The report records changes around renderer and device handling, frame limits, the network queue, and audio thread priorities. The wider work concerns lost-device handling, Alt+Tab recovery, texture and resource lifetimes, and reducing unnecessary background work.
 
 The renderer remains **Direct3D 9**. Broader graphics stability, resource streaming, and memory work are ongoing. There was no Direct3D 11/12 migration, repeatable GPU profile or measured frame-time improvement. See the [00.8.6 performance investigation](performance-engineering.md) for what the reviewed update actually instruments.
+
+## 00.8.8 local evidence
+
+The supplied evidence records another MSVC v143/Win32 build with matching artifacts, a controlled client validation/deployment step, and an owner-observed Iberia session. Ordinary launch is separate from build, dependency preparation and deployment. [Measured build and launch boundaries](build-infrastructure.md#recorded-incremental-builds) · [Render-state and billboard investigations](performance-engineering.md).

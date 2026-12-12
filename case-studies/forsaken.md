@@ -1,5 +1,9 @@
 # FORSAKEN
 
+**Original standalone action RPG for Windows PC, in pre-alpha.** The Godot .NET/C# project expanded beyond the boss encounter into city navigation, citizens, dialogue and an initial item economy. **C.1 HF1** is the last owner-launched milestone; **C.1.1** is the latest delivered source candidate and **runtime acceptance is pending**.
+
+[Citizens and navigation](../projects/forsaken/npc-systems.md) · [RPG item architecture](../projects/forsaken/rpg-item-systems.md) · [Performance engineering](../projects/forsaken/performance-engineering.md)
+
 **Original third-person dark fantasy action RPG · Godot .NET / C# · Windows PC**  
 **WIZZARD Interactive · In development · Documented baseline: v0.5.0B.2 ASTRA**
 
@@ -34,3 +38,9 @@ The game source, assets and unapproved recordings remain private. For public C# 
 [Explore the FORSAKEN engineering notes](../projects/forsaken/README.md)
 
 **Working on something similar?** [C# gameplay or Godot integration help](../services/game-development.md#gameplay-systems-in-c-and-godot) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)
+
+## From boss prototype to RPG architecture
+
+Selected city activities and dialogue are owner observations scoped to C.1 HF1. The C.1.1 audit describes an additional weapon merchant, item identity across purchase, equip, drop and pickup, and a revision-checked local ownership ledger. The candidate encountered a failed update and rollback on the owner machine, so these are source-level results, not gameplay acceptance. B.6 performance measurements predate these NPC and item stages.
+
+The supplied technical audit reports reconstructing the B.1 HF3 baseline and ten successive packages through C.1.1, with no detected manifest hash mismatches. This portfolio review did not rerun that reconstruction. The [evidence ledger](../projects/forsaken/verification-and-roadmap.md) records the version-scoped inventory and what has not been validated.

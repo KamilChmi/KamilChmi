@@ -29,11 +29,15 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [WARSAW RACING](../case-studies/warsaw-racing.md) demonstrates how steering and grip feed checkpoint and drift logic.
 
+[Citizen tasks and bounded A*](../projects/forsaken/npc-systems.md) · [Data-driven RPG items](../projects/forsaken/rpg-item-systems.md). The latter documents a revision-checked local ownership ledger and pending C.1.1 equipment integration, not an accepted runtime or multiplayer system.
+
 ### Native Engine & Systems Engineering
 
 <a name="native-c-and-game-engine-systems"></a>
 
 [WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). Follow a legacy Windows client from matching symbols to a documented local world-entry milestone.
+
+[Recalculated 00.8.8 render timings](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). CPU timing and scope limits remain visible.
 
 ### Web Game Development
 

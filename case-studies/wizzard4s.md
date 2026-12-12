@@ -1,5 +1,7 @@
 # WIZZARD4S: Rebuilding a legacy MMORPG client
 
+**00.8.8 milestone:** The owner ran the rebuilt legacy client in the local world. In two owner-run captures, billboard timing fell from **89.301 to 18.764 ms** and the overall Present rate rose from **3.35 to 4.70 FPS**. These CPU-side intervals were independently recalculated; scene and workload were not controlled. The client remains well below the 60 FPS target. [Benchmark and limitations](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild and incremental reuse](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds)
+
 **Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**
 
 Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, Kamil also recorded the rebuilt client entering Iberia. The recording showed severe stutter. A later 00.8.6 build succeeded, but its final deployment and performance gains are not established.

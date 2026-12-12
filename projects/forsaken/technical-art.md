@@ -42,3 +42,9 @@ Blackmere layers snowfall, fog, mist, frost and warm fire around the encounter. 
 Python tooling supports asset generation, inventory and validation. Exports are integrated into Godot; Python is a development dependency, not an ordinary gameplay requirement. Assets, scripts, raw source reports and unapproved visuals remain private.
 
 [Technical overview](README.md) · [World architecture](world-architecture.md) · [Verification and limits](verification-and-roadmap.md)
+
+## Animation and later production scope
+
+Skeletal tracks use quaternion interpolation and blending; foot placement anchors contact in world space with pelvis correction. Ground IK and two-handed grip corrections feed the final pose used by physics-synchronized blade sampling. The cloak presentation uses a shader. Procedural animation is not motion capture.
+
+The NPC library uses documented 26-bone rigs with 24 clips each, separate from the earlier Knight/Warden assets. The C.1.1 candidate documents 14 redesigned NPC models (678,434 triangles across the library, six shared 2048² PBR atlas maps), and six new weapon-and-sheath pairs (17,472 triangles). These are version-specific audit counts; assets combine procedural and AI-assisted production, review and manual integration. Runtime and artistic acceptance remain pending. [City inventory](world-architecture.md) · [Item attachment and weapon parameters](rpg-item-systems.md)

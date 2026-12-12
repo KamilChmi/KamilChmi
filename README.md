@@ -29,6 +29,8 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 
 [Visual showcase](projects/forsaken/visual-showcase.md) · [Case study](case-studies/forsaken.md) · [Gameplay](projects/forsaken/gameplay-systems.md) · [World architecture](projects/forsaken/world-architecture.md) · [Technical art](projects/forsaken/technical-art.md) · [Patch delivery](projects/forsaken/development-infrastructure.md) · [Project documentation](projects/forsaken/README.md)
 
+**Latest evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
+
 ### IMPERIAL FIRE DEPARTMENT
 
 **FiveM / CfxLua / NUI · Recorded local solo gameplay; separate private source audit**
@@ -79,6 +81,8 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 - Integrate a seven-service local stack through SQL Server and ODBC, with incremental builds and recoverable deployment.
 
 [Case study and recorded local world entry](case-studies/wizzard4s.md) · [Crash investigation](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md). Recorded entry is a scoped milestone, not proof of a later deployment or measured performance improvement.
+
+**00.8.8 evidence:** Local world entry is owner-observed. The measured billboard phase fell from 89.301 to 18.764 ms, while overall CPU-side Present remained at **4.70 FPS**. [Recalculated benchmark](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Recorded incremental builds](projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds).
 
 ### WIZZARD DRIVE
 

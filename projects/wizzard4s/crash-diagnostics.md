@@ -12,3 +12,9 @@
 Finding an empty-stack operation was only useful after locating it in the failing build. The same build-aware diagnostics also record where startup stopped, Winsock and graphics errors, and device resets, so a client crash is not confused with an unavailable network service. The [00.8.6 performance instruments](performance-engineering.md) are separate from crash symbolization; their presence does not establish that the earlier failure cannot recur.
 
 **Verification:** The investigation and corrective change are documented; the original sequence was not independently replayed for this portfolio. No code, offsets, private symbols, or raw logs are included.
+
+## Runtime health and measurement limits
+
+Matching EXE/PDB and module-relative fault locations support crash diagnosis. A heartbeat and separate watchdog record process and system memory, graphics context and bounded profiler output; resource/state-failure counters are distinguishable from crash evidence.
+
+In one 00.8.8 sample (56 rows over about 117 seconds), observed peak private bytes were 968.2 MiB and peak working set 941.1 MiB; minimum available system memory was 835.4 MiB. Those are different quantities, not system commit. A sustained-growth heuristic flagged 35 rows, which warrants a longer test but does not establish a leak. The sample recorded no GPU reset event; its short window cannot rule out historical or future GPU resets, hangs or long-session problems. The owner reported improved desktop stability alongside browser slowdown; game timing remained poor. See [CPU-side measurements](performance-engineering.md#recalculated-world-benchmark).

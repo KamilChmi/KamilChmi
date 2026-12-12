@@ -34,6 +34,13 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 | [WIZZARD4S: C++/Win32, MSVC and MSBuild, Direct3D 9, SQL/ODBC and Winsock integration](../case-studies/wizzard4s.md) | Documented Windows build and launch in a third-party codebase. Owner-recorded local Iberia entry after 00.8.5.1; 00.8.6 source and build evidence do not establish deployment or measured graphics gains. |
 | [WIZZARD Drive: projective geometry and clipping](../case-studies/wizzard-drive.md) · [Hotel Booking Core: deterministic TypeScript rules](../engineering-samples/hotel-booking-core/README.md) | Browser rendering comparison and public TypeScript tests. Separate [Tatra](../case-studies/tatra-grand-resort.md) and [Bistro](../case-studies/bistro-reservations.md) reports cover private local database work, not public production back ends. |
 
+## Recent version-scoped evidence
+
+- **Game AI:** [Citizen tasks, branching dialogue and bounded A*](../projects/forsaken/npc-systems.md). Selected C.1 HF1 owner observations are distinct from C.1.1 source inventory and static route coverage.
+- **RPG architecture and UI:** [Item identity, equip flow, merchant checks and local saves](../projects/forsaken/rpg-item-systems.md). Inventory and merchant integration belong to the delivered C.1.1 candidate, pending installation and runtime acceptance.
+- **Graphics and technical art:** [Modular city and environment production](../projects/forsaken/world-architecture.md) · [B.6 batching and owner benchmark](../projects/forsaken/performance-engineering.md). The benchmark does not include the newer production population.
+- **Native engine and tooling:** [Raw-CSV recalculation](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild records](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). Versioned work on a third-party engine, not a production performance or stability claim.
+
 ## Reading the evidence
 
 Public code can be inspected and rerun. A private audit establishes what is in the implementation, while a recording establishes what happened in that recorded run. Project reports and owner-reported milestones are labeled where they are the source. Public samples and private-project production use AI assistance where disclosed, alongside Kamil’s direction, integration, technical decisions and testing. The Imperial title is a current project role; it does not claim paid employment, ownership or authorship of the entire project.

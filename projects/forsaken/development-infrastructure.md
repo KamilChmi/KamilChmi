@@ -25,3 +25,11 @@ Quality budgets and shared meshes, materials and textures are design choices. Th
 Dedicated review modes isolate characters, animations, combat input, cinematics, effects, city/door access, world travel and cleanup. Automated gameplay-rule tests and engine probes complement, rather than replace, ordinary input, graphical and stability checks. The [verification ledger](verification-and-roadmap.md) distinguishes test availability from executed results.
 
 [Technical overview](README.md)
+
+## FAST START measurement and rollout boundary
+
+In the owner’s B.6 run, launcher preparation took **1.622 s**, with a cache hit and compilation and import skipped. This is launcher preparation only, not click-to-interactive gameplay.
+
+The supplied audit reports that C.1.1 is a **32.75 MiB** patch with **109 operations**: 60 added, 49 replaced, no removal, and **3,269** target manifest entries. The exact C.1 HF1 base was reconstructed in that audit. Preflight, SHA-256 manifests, staged application, journals, backups and recovery are distinct checks rather than one guarantee of recoverability.
+
+The owner install encountered a Windows file-replacement error. Rollback ended in `RollbackFailed` and the updater reported an unfinished transaction. At the audit cutoff there was no confirmed recovery, installed-file integrity, C.1.1 compilation or runtime acceptance. A matching baseline manifest did not establish the health of the partially updated installation.

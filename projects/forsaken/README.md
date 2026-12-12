@@ -1,5 +1,11 @@
 # FORSAKEN technical documentation
 
+**Windows PC · Godot 4.7.2 .NET / C# / .NET 10 · Active development, pre-alpha · Steam is the distribution target, not a release.**
+
+Last owner-launched: **v0.5.0C.1 HF1 ASTRA LOCAL DEV**. Latest delivered source: **v0.5.0C.1.1 ASTRA LOCAL DEV**, awaiting successful installation, build and runtime acceptance.
+
+[Citizens and navigation](npc-systems.md) · [Local item ownership and economy](rpg-item-systems.md) · [Rendering and B.6 benchmark](performance-engineering.md)
+
 FORSAKEN ties animation, physics and gameplay together inside a single encounter, then carries the player and their state into the developing game world. The same project has to keep iteration safe as the city, assets and combat grow. These notes follow those three jobs: resolve a hit, move between scenes, and ship a recoverable change.
 
 [Gameplay and development screenshot gallery](visual-showcase.md)
