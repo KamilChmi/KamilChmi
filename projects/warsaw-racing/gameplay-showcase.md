@@ -6,7 +6,7 @@
 
 *Promotional artwork inspired by the project. Watch the actual recorded gameplay below.* AI-generated cover, not an in-engine screenshot.
 
-[Watch the Gameplay & Tuning Showcase on YouTube](https://youtu.be/z03YUEdWXWU). The video is unlisted and shared by link. Its exact playable place revision has not been established; the separate CP10 audit documents implementation, not the identity of this build.
+[Watch the Gameplay & Tuning Showcase on YouTube](https://youtu.be/z03YUEdWXWU). The recorded showcase is available on YouTube. Its exact playable place revision has not been established; the separate CP10 audit documents implementation, not the identity of this build.
 
 ## Chapter guide
 

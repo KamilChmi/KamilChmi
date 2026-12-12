@@ -4,9 +4,19 @@
 
 **Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**
 
-Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, Kamil also recorded the rebuilt client entering Iberia. The recording showed severe stutter. A later 00.8.6 build succeeded, but its final deployment and performance gains are not established.
+Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, Kamil also recorded the rebuilt client entering Iberia. The recording showed severe stutter. The 00.8.6 build succeeded, but final deployment and measured gains were not established for that version. The 00.8.8 evidence above is a separate milestone.
 
 [Debugging and technical integration services](../services/game-development.md#additional-engineering-support)
+
+## Historical gameplay evidence
+
+This December 11, 2026 recording shows the local client already in the game world, with uneven motion that motivates the frame-pacing investigation. It is not the separately documented 00.8.5.1 entry or an identified benchmark run.
+
+[<img src="../assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="720">](https://youtu.be/N_75ZfVTP1o)
+
+*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
+
+[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](../projects/wizzard4s/modernization-journey.md)
 
 ## From access violation to root cause
 
@@ -22,7 +32,7 @@ The existing project inventory contains **1,248 C++ source files, 1,349 headers,
 
 ## Role and evidence
 
-Kamil directed the local work under WIZZARD Interactive, supervised AI-assisted implementation, integrated the components, and oversaw local testing and debugging. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. No original implementation or artifacts are distributed.
+Kamil directed the local work under WIZZARD Interactive, supervised AI-assisted implementation, integrated the components, and oversaw local testing and debugging. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. This portfolio shows recorded gameplay and documentation, not the original code, builds or standalone game assets.
 
 [Crash investigation](../projects/wizzard4s/crash-diagnostics.md) · [Engineering notes and verification](../projects/wizzard4s/README.md) · [GameDev portfolio](../recruitment/game-development.md)
 

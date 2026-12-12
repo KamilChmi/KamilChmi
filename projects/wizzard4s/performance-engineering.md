@@ -4,6 +4,8 @@
 
 The rebuilt client entered Iberia after the 00.8.5.1 server update. Kamil’s recording shows terrain, vegetation, characters and UI rendering, alongside visible stutter. The video stream’s frame rate is not the engine’s frame rate, and the recording cannot identify a GPU, driver or CPU bottleneck by itself.
 
+The [December 11 historical recording](modernization-journey.md#01-early-optimization--historical-gameplay) is a separate visual reference with an unconfirmed revision. None of the measurements below are derived from that clip.
+
 | Inspected 00.8.6 source | Why it matters |
 | --- | --- |
 | Frame deadlines use actual start and finish time; an overrun does not automatically add another full frame wait. | Corrects an avoidable scheduling delay without changing simulation cadence. |
@@ -11,7 +13,7 @@ The rebuilt client entered Iberia after the 00.8.5.1 server update. Kamil’s re
 | CPU phase timings cover input, rendering, resource setup and waits; a bounded queue moves reporting off the frame loop. | Lets developers separate types of delay without synchronous per-frame writes. CPU-side Present measurements and adapter metadata are not GPU execution timings. |
 | Startup timings and an offline frame-interval summary report tail latency and stall counts. | Supports a measured comparison on the same machine and scene once the candidate can run reliably. |
 
-The later local build succeeded and an isolated client candidate was prepared. The reviewed promotion ran into a logging-service readiness issue. No accepted 00.8.6 world entry, measured FPS gain, validated GPU bottleneck, startup target or stability improvement is claimed. This is local R&D on an existing MMORPG and engine, not a graphics API migration or official release.
+The later local build succeeded and an isolated client candidate was prepared. The reviewed promotion ran into a logging-service readiness issue. For 00.8.6, the evidence does not establish accepted world entry, measured FPS gains, a GPU bottleneck, the startup target or improved stability. See the later 00.8.7 and 00.8.8 comparison below. This is local R&D on an existing MMORPG and engine, not a graphics API migration or official release.
 
 ## Recalculated world benchmark
 

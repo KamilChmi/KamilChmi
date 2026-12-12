@@ -92,6 +92,16 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 
 **00.8.8 evidence:** Local world entry is owner-observed. The measured billboard phase fell from 89.301 to 18.764 ms, while overall CPU-side Present remained at **4.70 FPS**. [Recalculated benchmark](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Recorded incremental builds](projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds).
 
+**Engine Modernization — Historical Gameplay Evidence**
+
+This early local recording shows the legacy client rendering its world and HUD, with visible stutter and uneven motion. Some optimization work had already taken place; the exact client revision is unconfirmed. The recording is separate from the benchmark above.
+
+[<img src="assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="540">](https://youtu.be/N_75ZfVTP1o)
+
+*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
+
+[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](projects/wizzard4s/modernization-journey.md)
+
 ### WIZZARD DRIVE
 
 **TypeScript / React / SVG · Playable browser driving simulation**

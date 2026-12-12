@@ -2,7 +2,7 @@
 
 **00.8.8 evidence:** Local integration and recorded world entry are distinct from the rendering outcome. Independently recalculated owner-run results show **3.35 → 4.70 CPU-side Present FPS**; this is still far below 60 FPS. Compare the [render timings](performance-engineering.md#recalculated-world-benchmark) and [incremental build evidence](build-infrastructure.md#recorded-incremental-builds).
 
-[Return to case study](../../case-studies/wizzard4s.md)
+[Return to case study](../../case-studies/wizzard4s.md) · [Modernization journey and historical gameplay](modernization-journey.md)
 
 WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring its native Windows client onto a newer build toolchain. The useful distinction is between rebuilding the program, launching it, and getting a fully authenticated session into the game world.
 
@@ -20,6 +20,6 @@ WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring it
 | Native build and launch | Stage 00.8.5 report: rebuilt executable launched on Windows 11; matching PDB generated. |
 | Login to world | Earlier client first; then owner-recorded local Iberia entry on the rebuilt client after 00.8.5.1. No final 00.8.6 world-entry or multi-client acceptance. |
 | Crash correction | Root cause, reported guard, and affected variants. Independent regression replay is outstanding. |
-| [Performance investigation](performance-engineering.md) | Source-inspected timing instruments and error handling; owner build log verified. No native FPS improvement or stability certification. |
+| [Performance investigation](performance-engineering.md) | Source-inspected timing instruments and error handling; owner build log verified. No measured gain was established for 00.8.6. Separate 00.8.7/00.8.8 owner runs show a scoped increase in CPU-side Present rate, not controlled workload equivalence or a stability certification. |
 
 No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of Kamil’s project direction, integration, and local R&D, with AI-assisted implementation.
