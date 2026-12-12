@@ -1,0 +1,32 @@
+# WIZZARD Interactive — Development Log
+
+Dated engineering milestones from Kamil Chmielowski’s game development work. Start here to see what changed, how it was verified and which problems remain open. Dates use Europe/Warsaw; a publication date is not necessarily the date the underlying work ran.
+
+[Portfolio](../README.md) · [Game development recruitment](../recruitment/game-development.md) · [Technical evidence matrix](../recruitment/technical-skills.md)
+
+## Recent milestones
+
+- **[December 12: FORSAKEN, WIZZARD4S and WARSAW RACING](2026/december.md#december-12-2026).** New in-engine captures and workshop footage, with a separate, recalculated legacy renderer benchmark.
+- **[December 11: WIZZARD4S and public engineering samples](2026/december.md#december-11-2026).** Early client gameplay capture and links to the C# and Lua CI evidence.
+- **[December 4: Imperial Fire Department](2026/december.md#december-4-2026).** Recovery paths for a stalled medical handover and failed appearance restore, with solo completion reported by the owner.
+
+## Archives
+
+- **2026:** [December](2026/december.md)
+
+## How to read the evidence
+
+- **Source implementation / static inspection:** functionality present in reviewed code or an inventory. It may still be uninstalled or untested in-engine.
+- **Automated verification:** named checks with their environment and scope, including headless and mocked tests where applicable.
+- **Owner-verified local runtime / public gameplay recording:** an observed local run or published excerpt, not necessarily tied to the exact audited build.
+- **Measured benchmark:** scoped results with the stated method and limits; video capture rate is not engine FPS.
+- **Multiplayer verification / production acceptance:** separate milestones that require explicit evidence of their own.
+- **Work in progress:** a pending verification step or unresolved investigation, not a shipped feature.
+
+Kamil directs the work, reviews source, integrates and debugs systems, and tests hands-on. Entries credit AI-assisted implementation and third-party technology where relevant; they do not imply ownership of an inherited engine, game or assets.
+
+## Publication policy
+
+Publish only meaningful, owner-approved milestones. Group related work into one readable entry per day and keep older entries under their month. A weekly milestone summary or a major gameplay or technology showcase is useful when it adds evidence, not as a posting quota.
+
+Record successful implementation and significant unresolved investigations alike. Keep earlier failures and verification limits visible. Do not make empty commits for activity, publish unverified gains or imply production readiness without evidence. Private source archives, credentials, raw logs and sensitive infrastructure stay private.

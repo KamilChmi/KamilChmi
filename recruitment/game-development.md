@@ -75,7 +75,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 - **Recorded gameplay:** [Imperial Fire Department](https://www.youtube.com/watch?v=sCjpi1mm2Hg) is a local solo scenario. Its [source audit](../projects/imperial-fire-department/verification.md) is supported by a separate private package. The [Combat Framework Windows clip](../engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) shows a different project: combat, defeat, restart and victory.
 - **Project milestones:** [FORSAKEN](../projects/forsaken/verification-and-roadmap.md), [WARSAW RACING](../projects/warsaw-racing/verification.md) and [WIZZARD4S](../projects/wizzard4s/README.md) each identify the version and verification behind their claims.
 
-[Technical evidence matrix and contribution scope](technical-skills.md) · [Full portfolio](../README.md)
+[Technical evidence matrix and contribution scope](technical-skills.md) · [Full portfolio](../README.md) · [Development log](../development-log/README.md)
 
 ## Contact
 

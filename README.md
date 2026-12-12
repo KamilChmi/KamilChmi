@@ -8,7 +8,7 @@ Poland · Programming since 2020 · Available for paid international remote coll
 I design, integrate and debug gameplay systems, from combat and physical interactions to the tools and interfaces that support them. I lead technical development on Imperial Roleplay.
 
 [Game Development Portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Recruitment Portfolio](recruitment/game-development.md) · [Selected Projects](#game-development) · [Public Engineering Samples](#engineering-samples)
-[Technical Expertise](#technical-expertise) · [Web Development Portfolio](https://chmwebstudio.pl/) · [Contact](#contact)
+[Development Log — Follow the Engineering Progress](development-log/README.md) · [Technical Expertise](#technical-expertise) · [Web Development Portfolio](https://chmwebstudio.pl/) · [Contact](#contact)
 
 **Engineering evidence:** Three public samples, **142 distinct automated cases**. The C# and Lua game frameworks account for **132** cases tested on both Windows and Linux; the TypeScript sample adds **10** business-rule cases. [Source, CI and what each run verifies](#engineering-samples).
 
