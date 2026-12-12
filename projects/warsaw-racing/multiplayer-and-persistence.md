@@ -21,6 +21,8 @@ The persistent owner, the currently seated player, and the network owner of an a
 
 These are scoped trust boundaries, not a complete anti-cheat assessment. Two-client contention, transfer behavior under latency, and reconnect lifecycle have not been independently exercised. The inspected event coordinator manages one human participant with configured AI opponents; it does not establish human matchmaking.
 
+See the [local workshop UI and development-credit feedback](https://youtu.be/z03YUEdWXWU?t=131) in the [December 12 showcase](gameplay-showcase.md). It does not exercise hosted validation, DataStore writes, rejoin or multiple concurrent drivers.
+
 ## Wallet, records, and save behavior
 
 The server profile is the source of truth for currency, the garage, vehicle selection and configuration, and supported race records. The displayed wallet mirrors profile state. The wired service handles catalog-priced purchases, eligible driving rewards, and career-event results, with server-side validation and transaction receipts for relevant writes. The presence of older courier, neighborhood, and career UI modules is not evidence that those loops boot in CP10.

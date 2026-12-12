@@ -27,7 +27,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 <a name="vehicle-and-racing-gameplay"></a>
 
-[WARSAW RACING](../case-studies/warsaw-racing.md) demonstrates how steering and grip feed checkpoint and drift logic.
+[WARSAW RACING](../case-studies/warsaw-racing.md) demonstrates how steering and grip feed checkpoint and drift logic. The [3:05 Roblox/Luau showcase](https://youtu.be/z03YUEdWXWU) puts vehicle selection, live telemetry, urban driving and [workshop customization](../projects/warsaw-racing/gameplay-showcase.md) alongside the separate source audit.
 
 [Citizen tasks and bounded A*](../projects/forsaken/npc-systems.md) · [Data-driven RPG items](../projects/forsaken/rpg-item-systems.md). The latter documents a revision-checked local ownership ledger and pending C.1.1 equipment integration, not an accepted runtime or multiplayer system.
 

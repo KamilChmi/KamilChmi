@@ -2,6 +2,8 @@
 
 A driver’s steering, braking and throttle become wheel forces. The simulated motion then feeds checkpoints, opponent behavior, scoring and the UI. These notes follow that chain through the Stage 02.2 CP10 HIGH Roblox/Luau project, including what happens when the car is damaged, tuned, stored or entered in a race.
 
+[Watch the 3:05 gameplay and workshop showcase](https://youtu.be/z03YUEdWXWU) · [Chapter guide and verification boundaries](gameplay-showcase.md). The edited local footage is a separate evidence source from the CP10 audit.
+
 | Engineering challenge | Inside the implementation |
 | --- | --- |
 | [Shape the car’s response at the contact patch](vehicle-physics.md) | Input ownership, torque curves, Ackermann steering, surface grip, damage and workshop setup |

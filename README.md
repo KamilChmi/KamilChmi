@@ -44,10 +44,16 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 
 ### WARSAW RACING
 
-**Roblox / Luau · Vehicle gameplay engineering; private source audit and earlier local observations**
+**Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
 
 - Ackermann steering, drivetrain torque, suspension and ground contact feed a surface-aware tire model. Tuning and damage affect handling.
 - Race state uses directional checkpoints and drift scoring. Scripted rivals drive through the same simulation path.
+
+The December 12 local showcase follows vehicle switching, city telemetry, a physical workshop visit and post-installation driving with drift effects. The separate CP10 audit documents the handling model, racing logic and server-side workshop checks.
+
+[<img src="https://i.ytimg.com/vi/z03YUEdWXWU/hqdefault.jpg" alt="WARSAW RACING gameplay: a vehicle in the city beside WIZZARD Performance" width="480">](https://youtu.be/z03YUEdWXWU)
+
+[**Watch the 3:05 Gameplay & Tuning Showcase**](https://youtu.be/z03YUEdWXWU) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
 
 [Case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md) · [Race systems and rivals](projects/warsaw-racing/racing-systems.md)
 

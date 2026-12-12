@@ -38,6 +38,8 @@ Repair clears transient damage and resets condition, then checks the restored ge
 
 Parts and presets produce an effective handling profile. The inspected paths cover engine/torque curves and gearing, differential behavior, brakes, suspension/ride height, tires and cosmetic options. Compatibility and ownership are checked server-side. The driver, owned vehicle, stationary workshop state and revision must match the request. The server looks for a stable parked installation before committing a spend/configuration change; a failed check or commit attempts to restore the previous setup.
 
+The December 12 showcase provides separate visual references for [urban driving and telemetry](https://youtu.be/z03YUEdWXWU?t=70), [physical workshop entry](https://youtu.be/z03YUEdWXWU?t=110), [part selection and development-credit feedback](https://youtu.be/z03YUEdWXWU?t=131), and [post-workshop driving](https://youtu.be/z03YUEdWXWU?t=158). The edited footage does not establish exact CP10 parity, tuning effect size, durable purchases or recovery behavior. [Gameplay showcase](gameplay-showcase.md).
+
 The [fleet and profile notes](multiplayer-and-persistence.md) describe the persistent record and transaction boundaries. The [verification ledger](verification.md) separates the inspected installation path from live purchases, DataStore writes and hardware-dependent behavior.
 
 [Project overview](README.md) · [Racing and drift](racing-systems.md) · [Verification](verification.md)

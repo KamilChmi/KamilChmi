@@ -10,6 +10,8 @@ CP10 stores the original driveable area alongside a metropolitan expansion. Its 
 
 The plan keeps metropolitan road topology separate from presentation geometry. A Studio-only map and on-foot site-review tool let a builder inspect preset locations. Before moving a reviewer to a preset pad, the server checks the supporting surface and standing clearance, then rechecks the character and the pad after requesting streamed geometry. The tool is not public player travel or a live routing service. Metropolitan topology is flagged for preview, not production routing.
 
+The [December 12 urban driving sequence](https://youtu.be/z03YUEdWXWU?t=30) and [workshop approach](https://youtu.be/z03YUEdWXWU?t=110) show streets, intersections and an in-world service bay. They are visual evidence of local driving, not validation of the metropolitan topology, residential access or routing. See the [gameplay showcase](gameplay-showcase.md).
+
 ## A* over an earlier baked road grid
 
 A separate navigation module in the place implements A*: it prioritizes accumulated route distance plus a straight-line estimate in a binary min-heap. It searches an eight-neighbor road-cell grid, prevents diagonal shortcuts past blocked corners, reconstructs the route from predecessor links, and removes collinear points from the display polyline. It can decline an off-road or unreachable destination instead of drawing a direct line through non-road terrain.

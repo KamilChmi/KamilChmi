@@ -17,9 +17,13 @@ In WARSAW RACING, how the car approaches a corner affects more than its feel. Dr
 
 ## What has been verified
 
-The CP10 audit reproduced **80,498 serialized instances, 880 models, 153 embedded script sources and 37,868 physical source lines**. All 153 script payloads matched the private export. These are project inventory figures, including inherited and generated material. Kamil Chmielowski directs gameplay requirements, integrates changes and reviews playtests; production incorporates AI-assisted work as well as that material. The place, source and recordings remain private.
+The CP10 audit reproduced **80,498 serialized instances, 880 models, 153 embedded script sources and 37,868 physical source lines**. All 153 script payloads matched the private export. These are project inventory figures, including inherited and generated material. Kamil Chmielowski directs gameplay requirements, integrates changes and reviews playtests; production incorporates AI-assisted work as well as that material. The original place, source, assets and other recordings remain private. The linked December 12 showcase is the exception.
 
 Earlier Stage 02.1.1 recording reviews show part of a race against three AI cars and a separate drift-school finish. CP10 implements one human participant with configured AI and one active event per server. The earlier A* grid router is retained but disconnected from the active CP10 bootstrap. The [verification ledger](../projects/warsaw-racing/verification.md) separates earlier gameplay, static CP10 evidence and still-open runtime, persistence and performance checks. It does not claim real-vehicle correlation or a public gameplay build.
+
+### Recorded workshop workflow
+
+[Watch the 3:05 local showcase](https://youtu.be/z03YUEdWXWU) or [jump to customization](https://youtu.be/z03YUEdWXWU?t=131). The sequence goes from selecting the Ardent S6 and driving into a service bay to comparing parts, seeing installation and credit feedback, and returning to the road. It shows the local interaction and UI; it does not verify production transactions, race results or the exact CP10 build. [Chapters and technical context](../projects/warsaw-racing/gameplay-showcase.md).
 
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)
 
