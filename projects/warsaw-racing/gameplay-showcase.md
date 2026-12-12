@@ -8,6 +8,8 @@
 
 [Watch the Gameplay & Tuning Showcase on YouTube](https://youtu.be/z03YUEdWXWU). The recorded showcase is available on YouTube. Its exact playable place revision has not been established; the separate CP10 audit documents implementation, not the identity of this build.
 
+**YouTube Short:** [I Built Car Physics in Roblox](https://www.youtube.com/shorts/alv5yXP1n0g) shows drift, acceleration and a close-up of the recorded HUD. It is a promotional cut of real gameplay, not additional physics or benchmark verification.
+
 ## Chapter guide
 
 Approximate chapter ranges checked against the edited local export.

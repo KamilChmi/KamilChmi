@@ -30,6 +30,8 @@ Build and wire a HUD, a contextual menu or a gameplay interface from an existing
 
 **Relevant work:** [Imperial Vehicle HUD](../case-studies/vehicle-hud.md) · [Try the independent telemetry demo](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Imperial rescue NUI](../case-studies/emergency-response.md) · [Game UI/UX services](game-ui-ux.md).
 
+**Not sure where to start?** Pick one feature, one defect or one interface for a [paid pilot](#how-we-work-together). [Send a short project brief](#have-a-game-project-lets-work-together).
+
 ## Additional engineering support
 
 [Game Tools Development](game-tools-development.md) · [Game Backend Development](game-backend-development.md)
@@ -78,13 +80,13 @@ For an agreed implementation: editable code and original assets included in scop
 **[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact). You don’t need a finished brief. Start with the problem and engine; add anything you already know:
 
 ~~~text
-Game / project:
-Engine / framework:
-Feature or problem:
-Current state:
-What should be delivered:
-Preferred deadline / budget if known:
-Relevant links or examples:
+Game / project (one or two sentences):
+Engine / framework and version:
+Feature to build or issue to reproduce:
+Expected deliverable and what counts as done:
+Approximate budget or range:
+Target date and any hard deadline:
+Public reference, clip or screenshot (optional):
 ~~~
 
 Please don’t send credentials or private source in your first message. We can agree what access is needed during scoping.

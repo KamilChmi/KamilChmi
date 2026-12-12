@@ -18,6 +18,8 @@ These short recordings show local development gameplay from an unreleased projec
 
 [Watch NPC Dialogue & Weapon Shop on YouTube](https://youtu.be/6Cz6QfX5p_A). A weapons merchant opens the shop interface; the player browses swords and their displayed stats, then opens a separate NPC dialogue near the Waygate. See the [NPC systems](npc-systems.md) and [item engineering notes](rpg-item-systems.md). The recording does not show a completed purchase or validate equipment persistence, progression, or multiplayer.
 
+**YouTube Short:** [Building an RPG Weapon Shop in Godot](https://www.youtube.com/shorts/CXrHChE6EGE) is a vertical excerpt of the merchant interface. Use the full recording above for context; neither demonstrates a completed purchase.
+
 ## A. World building & environment design
 
 ### Ashenhold commercial district

@@ -11,6 +11,12 @@ I design and integrate gameplay systems, then follow them through to the player 
 
 **[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
 
+**Review by role:**
+
+- **Gameplay / systems programmer:** [FORSAKEN combat](../projects/forsaken/gameplay-systems.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
+- **Native / technical game developer:** [WIZZARD4S case study](../case-studies/wizzard4s.md) · [Frame-timing measurements](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Build and patch tooling](../services/game-tools-development.md).
+- **Game UI / technical art:** [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [FORSAKEN materials and rigs](../projects/forsaken/technical-art.md) · [Authentic gameplay recordings](https://www.youtube.com/@WizzardInteractive).
+
 **Choose a specialty:** [Game Programming](../services/game-development.md) · [Web Game Development](../services/web-game-development.md) · [Game UI/UX](../services/game-ui-ux.md) · [3D Modeling & Technical Art](../services/technical-art.md).
 
 [Native Engine & Systems Engineering](../case-studies/wizzard4s.md) · [Game tools development](../services/game-tools-development.md) · [Game backend development](../services/game-backend-development.md)

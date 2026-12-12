@@ -41,6 +41,14 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 - **Graphics and technical art:** [Modular city and environment production](../projects/forsaken/world-architecture.md) · [B.6 batching and owner benchmark](../projects/forsaken/performance-engineering.md). The benchmark does not include the newer production population.
 - **Native engine and tooling:** [Raw-CSV recalculation](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild records](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). Versioned work on a third-party engine, not a production performance or stability claim.
 
+## Match the claim to the evidence
+
+- **Implemented and tested:** Run the [C# core](../engineering-samples/wizzard-combat-framework/README.md) or [Lua portable and mocked suites](../engineering-samples/wizzard-physical-interaction-framework/README.md). These do not replace a live engine or multiplayer test.
+- **Owner-observed runtime:** Review the [original FORSAKEN recordings](../projects/forsaken/visual-showcase.md#gameplay-videos) or [WIZZARD4S historical gameplay](../projects/wizzard4s/modernization-journey.md). A recording verifies the actions it shows, not later revisions.
+- **Delivered source awaiting acceptance:** [FORSAKEN C.1.1 items and equipment](../projects/forsaken/rpg-item-systems.md) remain pending installation and runtime acceptance.
+- **Private implementation audit:** [WARSAW RACING](../projects/warsaw-racing/verification.md) and [SOSNOWIEC RPG](../projects/sosnowiec-rpg/verification.md) document inspected systems; private repositories are not part of this portfolio.
+- **In progress or planned:** Follow the [development log](../development-log/README.md). The published WIZZARD4S evidence covers Direct3D 9; it does not establish a completed DirectX 12 migration.
+
 ## Reading the evidence
 
 Public code can be inspected and rerun. A private audit establishes what is in the implementation, while a recording establishes what happened in that recorded run. Project reports and owner-reported milestones are labeled where they are the source. Public samples and private-project production use AI assistance where disclosed, alongside Kamil’s direction, integration, technical decisions and testing. The Imperial title is a current project role; it does not claim paid employment, ownership or authorship of the entire project.

@@ -3,12 +3,22 @@
 **Game Developer & Technical Generalist**
 WIZZARD Interactive | CHM Web Studio
 
-Poland · Programming since 2020 · Available for paid international remote collaboration
+Poland · Programming since 2020 · Available for paid international remote work
 
-I design, integrate and debug gameplay systems, from combat and physical interactions to the tools and interfaces that support them. I lead technical development on Imperial Roleplay.
+I design, integrate and debug gameplay systems in C#, Lua and C++, including combat, physical interactions, game UI and engine tooling. I lead technical development on Imperial Roleplay and take on scoped features, technical art integration and longer-term collaboration. I work asynchronously in written English.
 
-[Game Development Portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Recruitment Portfolio](recruitment/game-development.md) · [Selected Projects](#game-development) · [Public Engineering Samples](#engineering-samples)
-[Development Log — Follow the Engineering Progress](development-log/README.md) · [Technical Expertise](#technical-expertise) · [Web Development Portfolio](https://chmwebstudio.pl/) · [Contact](#contact)
+**[GameDev portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · **[Recruitment](recruitment/game-development.md)** · **[YouTube](https://www.youtube.com/@WizzardInteractive)** · **[Contact](#contact)**
+
+## Explore My Work in 60 Seconds
+
+- **Original game:** [FORSAKEN](#forsaken) · Third-person Godot/C# action RPG. [Watch Ashenhold gameplay](https://youtu.be/E1isOMbNfB4).
+- **Native engine work:** [WIZZARD4S](#wizzard4s) · Legacy C++/Direct3D 9 modernization. [Inspect measured frame timings](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark).
+- **Physical gameplay systems:** [Imperial Fire Department](#imperial-fire-department) · Rescue interactions, equipment handling and recovery. [Read the case study](case-studies/emergency-response.md).
+- **Public code:** [C# combat state machine](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state and reservations](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [All three samples and CI](#engineering-samples).
+- **Gameplay recordings:** [WIZZARD Interactive on YouTube](https://www.youtube.com/@WizzardInteractive) · [FORSAKEN video evidence](projects/forsaken/visual-showcase.md#gameplay-videos) · [WARSAW RACING gameplay chapters](projects/warsaw-racing/gameplay-showcase.md#chapter-guide).
+- **Hire me:** [Scope a paid pilot](services/game-development.md#how-we-work-together) · [Send a project brief](services/game-development.md#have-a-game-project-lets-work-together).
+
+[All featured projects](#game-development) · [Development log](development-log/README.md) · [Technical expertise](#technical-expertise) · [Web development portfolio](https://chmwebstudio.pl/)
 
 **Engineering evidence:** Three public samples, **142 distinct automated cases**. The C# and Lua game frameworks account for **132** cases tested on both Windows and Linux; the TypeScript sample adds **10** business-rule cases. [Source, CI and what each run verifies](#engineering-samples).
 
