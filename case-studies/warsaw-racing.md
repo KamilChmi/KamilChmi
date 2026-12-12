@@ -23,6 +23,10 @@ Earlier Stage 02.1.1 recording reviews show part of a race against three AI cars
 
 ### Recorded workshop workflow
 
+[<img src="../assets/evidence/warsaw-racing/warsaw-racing-showcase-cover.webp" alt="AI-generated WARSAW RACING promotional artwork: blue sedan drifting, with workshop UI and vehicle telemetry" width="720">](https://youtu.be/z03YUEdWXWU)
+
+*Promotional artwork inspired by the project. Watch the actual recorded gameplay below.* AI-generated cover, not an in-engine screenshot.
+
 [Watch the 3:05 local showcase](https://youtu.be/z03YUEdWXWU) or [jump to customization](https://youtu.be/z03YUEdWXWU?t=131). The sequence goes from selecting the Ardent S6 and driving into a service bay to comparing parts, seeing installation and credit feedback, and returning to the road. It shows the local interaction and UI; it does not verify production transactions, race results or the exact CP10 build. [Chapters and technical context](../projects/warsaw-racing/gameplay-showcase.md).
 
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)

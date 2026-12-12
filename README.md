@@ -51,7 +51,9 @@ I design, integrate and debug gameplay systems, from combat and physical interac
 
 The December 12 local showcase follows vehicle switching, city telemetry, a physical workshop visit and post-installation driving with drift effects. The separate CP10 audit documents the handling model, racing logic and server-side workshop checks.
 
-[<img src="https://i.ytimg.com/vi/z03YUEdWXWU/hqdefault.jpg" alt="WARSAW RACING gameplay: a vehicle in the city beside WIZZARD Performance" width="480">](https://youtu.be/z03YUEdWXWU)
+[<img src="assets/evidence/warsaw-racing/warsaw-racing-showcase-cover.webp" alt="AI-generated WARSAW RACING promotional artwork: blue sedan drifting, with workshop UI and vehicle telemetry" width="540">](https://youtu.be/z03YUEdWXWU)
+
+*Promotional artwork inspired by the project. Watch the actual recorded gameplay below.* AI-generated cover, not an in-engine screenshot.
 
 [**Watch the 3:05 Gameplay & Tuning Showcase**](https://youtu.be/z03YUEdWXWU) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
 
