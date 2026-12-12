@@ -10,9 +10,17 @@ I’m Kamil Chmielowski. I help game teams build and integrate modular environme
 
 ## Environment modeling and modular architecture
 
+![Timber and stone storefronts, street stalls and lanterns in Ashenhold’s commercial district](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
+
+Ashenhold shows timber and masonry facades composed into a playable-scale street. [See the council building and furnished interior](../projects/forsaken/visual-showcase.md#a-world-building--environment-design).
+
 Ashenhold’s [modular building kit and material pipeline](../projects/forsaken/technical-art.md#environment-materials-and-reusable-geometry) documents 56 reusable architectural modules, 27 PBR materials, 52 unique texture maps, 136 UV-improved meshes and seven interior floor finishes. The pieces cover façades, roofs, openings and interior surfaces; [the world architecture](../projects/forsaken/world-architecture.md#physical-building-access) shows how modules, collision and hinged doors fit together. Counts describe the v0.5.0B.2 project inventory. Geometry and texture budgets are scoped per assignment, not inferred from that inventory.
 
 ## Character modeling, rigging and animation
+
+![Armored FORSAKEN knight holding a two-handed sword with fire along the blade](../assets/evidence/forsaken/forsaken-knight-fireblade.png)
+
+FORSAKEN’s knight in engine: armor, held weapon and flame effect in the same frame. The project’s [technical art notes](../projects/forsaken/technical-art.md) document rigging and animation separately. [Full gameplay showcase](../projects/forsaken/visual-showcase.md).
 
 See the [Forsaken Knight and Frost Warden GLB pipeline](../projects/forsaken/technical-art.md#character-modeling-rigging--glb-animation): geometry, UVs, skinning, material setup, skeletal clips and in-engine pose corrections. For a browser game, a first paid asset can establish triangles, materials, rig constraints and clips on the actual target renderer. The existing character example was integrated in Godot; it does not certify Three.js compatibility or a client triangle budget.
 

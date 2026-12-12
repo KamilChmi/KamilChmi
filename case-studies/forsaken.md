@@ -13,6 +13,16 @@ Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Fr
 
 **Make the hub expandable and the build recoverable.** Ashenhold is the future capital hub, Ashenwild is an exploration region, and Blackmere houses the encounter. The location registry supports asynchronous Waygate travel and validated arrivals. The city kit combines 56 reusable modules and 13 building archetypes with PBR materials, hinged doors and accessible ground-floor geometry. The original knight and Warden use documented 26-bone rigs with 40 embedded clips per character GLB. A separate PowerShell pipeline validates patch manifests and rolls back a failed update. [World architecture](../projects/forsaken/world-architecture.md) · [Character modeling, rigging and GLB](../projects/forsaken/technical-art.md#character-modeling-rigging--glb-animation) · [Materials and modular geometry](../projects/forsaken/technical-art.md#environment-materials-and-reusable-geometry) · [Patch pipeline](../projects/forsaken/development-infrastructure.md).
 
+## Selected visual evidence
+
+![Timber and stone storefronts, street stalls and lanterns in Ashenhold’s commercial district](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
+
+**World construction.** The commercial street shows how paving, stalls and repeated architectural pieces meet at player scale. [World and environment design](../projects/forsaken/world-architecture.md) · [Environment and character technical art](../projects/forsaken/technical-art.md).
+
+![Frost Warden Phase 2 with player and boss health bars, ability cooldowns and a blue ground telegraph](../assets/evidence/forsaken/forsaken-frost-warden-phase-2.png)
+
+**Combat presentation.** Frozen Wrath shows the boss phase, a visible ground telegraph and ability cooldowns together. [Gameplay systems](../projects/forsaken/gameplay-systems.md) · [All eight development captures](../projects/forsaken/visual-showcase.md). Capture date December 12, 2026; exact build not confirmed. These stills do not independently verify combat mechanics or performance.
+
 ## Evidence and contribution
 
 Kamil Chmielowski directs the game, sets gameplay and acceptance criteria, integrates changes and reviews local builds. The project uses AI-assisted engineering and procedural asset production. The development inventory describes the work integrated into the game, not sole manual authorship of every asset or line.

@@ -2,6 +2,8 @@
 
 FORSAKEN ties animation, physics and gameplay together inside a single encounter, then carries the player and their state into the developing game world. The same project has to keep iteration safe as the city, assets and combat grow. These notes follow those three jobs: resolve a hit, move between scenes, and ship a recoverable change.
 
+[Gameplay and development screenshot gallery](visual-showcase.md)
+
 | Engineering challenge | Inside the implementation |
 | --- | --- |
 | [Keep combat responsive without cancelling commitment](gameplay-systems.md) | State-driven combat windows, final-pose blade sweeps, bounded input, the Frost Warden and encounter hand-off |

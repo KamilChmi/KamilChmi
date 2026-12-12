@@ -12,6 +12,8 @@ Based in Poland. Paid international remote collaboration, with written, asynchro
 
 ### Gameplay systems in C# and Godot
 
+[See FORSAKEN in engine](../projects/forsaken/visual-showcase.md): world construction, character and weapon integration, and the first two visible phases of the Frost Warden encounter. The visuals complement the engineering notes below.
+
 Implement an ability, encounter or interactive world object; improve an attack that feels unresponsive; or define how cooldowns, resources and input flow through gameplay states. A scoped prototype can establish the rules before the feature is integrated into the wider game.
 
 **Relevant work:** [Playable combat lab and tests](../engineering-samples/wizzard-combat-framework/README.md) · [FORSAKEN combat and encounters](../projects/forsaken/gameplay-systems.md). My strongest directly inspectable C# engine evidence is Godot, not production Unity or Unreal work.

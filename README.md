@@ -40,7 +40,14 @@ Equip the engine, stabilize a wreck, extract the patient, load the ambulance and
 
 Explore Ashenhold, Ashenwild and Blackmere and fight the Frost Warden. The combat system buffers input without cutting short committed attacks, samples the moving blade from the animated pose, and hands control to and from in-engine cinematics.
 
-[Game and engineering case study](case-studies/forsaken.md) · [World, combat and technical art](projects/forsaken/README.md)
+The developing world uses modular environments and integrated character rigs and animation. The Frost Warden encounter builds through multiple phases.
+
+[Gameplay screenshot gallery](projects/forsaken/visual-showcase.md) · [Game and engineering case study](case-studies/forsaken.md) · [World, combat and technical art](projects/forsaken/README.md)
+
+<a href="projects/forsaken/visual-showcase.md#a-world-building--environment-design"><img src="assets/evidence/forsaken/forsaken-ashenhold-market.png" alt="Timber and stone storefronts, street stalls and lanterns in Ashenhold’s commercial district" width="46%"></a>
+<a href="projects/forsaken/visual-showcase.md#d-gameplay--boss-encounters"><img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="Frost Warden Phase 2 with player and boss health bars, ability cooldowns and a blue ground telegraph" width="46%"></a>
+
+*Ashenhold’s commercial district and the Frost Warden’s Frozen Wrath phase, captured during development.*
 
 ### SOSNOWIEC RPG
 

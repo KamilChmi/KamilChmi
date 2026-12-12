@@ -24,6 +24,12 @@ Simulation and instrument presentation run as separate concerns. The interface g
 
 The private audit traced browser creation, readiness and retries, and Lua bridges for in-game interfaces. This is embedded Chromium, not a separate web game. [CEF integration and verification limits](../projects/sosnowiec-rpg/ui-and-cef-integration.md).
 
+## FORSAKEN: combat feedback inside the game
+
+![Frost Warden Phase 2 with player and boss health bars, ability cooldowns and a blue ground telegraph](../assets/evidence/forsaken/forsaken-frost-warden-phase-2.png)
+
+Player vitality and endurance, boss health and phase, ability icons with cooldowns, and contextual controls stay in view. The preparation label and ground ring connect the HUD with a threat in the scene. This is the in-development interface inside FORSAKEN, not final production UI or a new responsiveness test. [See both encounter captures](../projects/forsaken/visual-showcase.md#d-gameplay--boss-encounters).
+
 ## Start with one paid UI flow
 
 A useful pilot is one HUD feed, contextual panel or menu with clearly defined input and game states. I scope how it behaves with normal, unavailable or stale data and verify the agreed states with your target layout and input method.
