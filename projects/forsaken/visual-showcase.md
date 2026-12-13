@@ -16,6 +16,10 @@ These recordings show local development gameplay from an unreleased project. The
 
 The published edit uses original FORSAKEN compositions re-rendered with newly synthesized instruments; combat effects were reconstructed from the project’s original sound assets. [Combat implementation and verification limits](gameplay-systems.md#frost-warden). The footage doesn’t identify an exact build or independently validate hit detection, balance or performance.
 
+### FORSAKEN — The First Waygate
+
+[Watch the Waygate Short](https://www.youtube.com/shorts/7pCk1lMOiac). This vertical gameplay excerpt shows Ashenhold's Waygate, dialogue with its custodian and the destination choices. It does not show a completed teleport.
+
 ### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
 
 [Watch Exploring Ashenhold on YouTube](https://youtu.be/E1isOMbNfB4). A third-person walkthrough shows the modular city environment at player scale: streets, structures, and the Waygate area. See the [world architecture notes](world-architecture.md) for what has separately been documented and tested.
