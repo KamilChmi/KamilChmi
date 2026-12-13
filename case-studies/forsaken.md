@@ -19,7 +19,7 @@ Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Fr
 
 ## Selected visual evidence
 
-**Frost Warden in play:** [Full three-phase fight](https://youtu.be/r5luXX3pOuk) · [20 HP highlight from the same run](https://www.youtube.com/shorts/zloh_rTXPo8). The recording demonstrates the three visible phase states, fire and frost effects, sword combat, attack telegraphs and the combat HUD through a completed victory. The implementation’s hit sampling and decision logic are explained above; the clip is not a test of those internals or evidence of any later build’s acceptance.
+**Frost Warden in play:** [Full three-phase fight](https://youtu.be/r5luXX3pOuk) · [20 HP highlight from the same run](https://www.youtube.com/shorts/4gOMYCCvqSc). The recording demonstrates the three visible phase states, fire and frost effects, sword combat, attack telegraphs and the combat HUD through a completed victory. The implementation’s hit sampling and decision logic are explained above; the clip is not a test of those internals or evidence of any later build’s acceptance.
 
 **Watch the development footage:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [Video scope and supporting notes](../projects/forsaken/visual-showcase.md#gameplay-videos).
 

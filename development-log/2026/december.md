@@ -4,7 +4,7 @@
 
 ## December 13, 2026
 
-**FORSAKEN · Frost Warden gameplay publication.** Published the [complete recorded encounter](https://youtu.be/r5luXX3pOuk) and [a vertical highlight](https://www.youtube.com/shorts/zloh_rTXPo8) from the same run. The fight shows The Guardian, Frozen Wrath and Eternal Winter, with the player winning at **20 HP**. For the public edit, original FORSAKEN compositions were re-rendered with newly synthesized instruments, and combat effects were reconstructed from original game sound assets. This is the **publication date**, not the implementation date or acceptance of any item, equipment, persistence or engine update. The recording’s exact build is not confirmed. [Visual showcase and evidence limits](../../projects/forsaken/visual-showcase.md).
+**FORSAKEN · Frost Warden gameplay publication.** Published the [complete recorded encounter](https://youtu.be/r5luXX3pOuk) and [a vertical highlight](https://www.youtube.com/shorts/4gOMYCCvqSc) from the same run. The fight shows The Guardian, Frozen Wrath and Eternal Winter, with the player winning at **20 HP**. For the public edit, original FORSAKEN compositions were re-rendered with newly synthesized instruments, and combat effects were reconstructed from original game sound assets. This is the **publication date**, not the implementation date or acceptance of any item, equipment, persistence or engine update. The recording’s exact build is not confirmed. [Visual showcase and evidence limits](../../projects/forsaken/visual-showcase.md).
 
 ## December 12, 2026
 

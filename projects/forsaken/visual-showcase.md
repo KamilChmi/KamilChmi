@@ -12,7 +12,7 @@ These recordings show local development gameplay from an unreleased project. The
 
 ### Frost Warden — complete three-phase fight
 
-[Watch the full encounter](https://youtu.be/r5luXX3pOuk) · [Watch the 20 HP Short](https://www.youtube.com/shorts/zloh_rTXPo8). The recording follows **The Guardian**, **Frozen Wrath** and **Eternal Winter**, with third-person sword combat, fire and frost effects, attack telegraphs, changing health and resource bars, and visible ability and cooldown feedback. The encounter ends in victory with **20 HP** remaining. The Short is an edit of the same encounter, not a second run.
+[Watch the full encounter](https://youtu.be/r5luXX3pOuk) · [Watch the 20 HP Short](https://www.youtube.com/shorts/4gOMYCCvqSc). The recording follows **The Guardian**, **Frozen Wrath** and **Eternal Winter**, with third-person sword combat, fire and frost effects, attack telegraphs, changing health and resource bars, and visible ability and cooldown feedback. The encounter ends in victory with **20 HP** remaining. The Short is an edit of the same encounter, not a second run.
 
 The published edit uses original FORSAKEN compositions re-rendered with newly synthesized instruments; combat effects were reconstructed from the project’s original sound assets. [Combat implementation and verification limits](gameplay-systems.md#frost-warden). The footage doesn’t identify an exact build or independently validate hit detection, balance or performance.
 

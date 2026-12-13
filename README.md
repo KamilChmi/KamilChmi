@@ -35,7 +35,7 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 [<img src="assets/evidence/forsaken/forsaken-frost-warden-cover.jpg" alt="FIRE VS FROST promotional artwork for the recorded Frost Warden encounter" width="540">](https://youtu.be/r5luXX3pOuk)
 
-*Promotional cover, not an in-game frame.* [Full boss fight](https://youtu.be/r5luXX3pOuk) shows all three phases and a victory with **20 HP** remaining. [Watch the Short](https://www.youtube.com/shorts/zloh_rTXPo8) for highlights from the same run.
+*Promotional cover, not an in-game frame.* [Full boss fight](https://youtu.be/r5luXX3pOuk) shows all three phases and a victory with **20 HP** remaining. [Watch the Short](https://www.youtube.com/shorts/4gOMYCCvqSc) for highlights from the same run.
 
 <a href="projects/forsaken/visual-showcase.md#a-world-building--environment-design"><img src="assets/evidence/forsaken/forsaken-ashenhold-market.png" alt="Timber-and-stone shops and market stalls in Ashenhold" width="46%"></a>
 <a href="projects/forsaken/visual-showcase.md#d-gameplay--boss-encounters"><img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="Frost Warden Phase 2 with boss health, player abilities and a blue ground telegraph" width="46%"></a>
