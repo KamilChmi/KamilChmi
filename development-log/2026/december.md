@@ -8,6 +8,8 @@
 
 The [Waygate Short](https://www.youtube.com/shorts/7pCk1lMOiac) shows Ashenhold's portal, its custodian's dialogue and the destination choices, but not a completed teleport.
 
+The [Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc) shows in-engine footage of a furnished room, the Council, the glowing Waygate and a view from Ashenhold’s ramparts, with AM Puck synthetic English narration.
+
 ## December 12, 2026
 
 **FORSAKEN · Gameplay, technical art and development infrastructure · Portfolio 07.7 / 07.9.** Published eight development captures of modular streets and interiors, character and weapon integration, and the first two Frost Warden phases. The screenshots are visual evidence, not animation or combat regression tests. The accompanying source documentation records citizen routes and dialogue, plus a revision-checked local ownership ledger for RPG items. The owner launched C.1 HF1 and observed selected NPC/dialogue interactions; the C.1.1 source was delivered, but Windows installation and rollback were not accepted. The patch workflow documents staged, hash-checked updates and rollback without treating that failure as resolved. [Visual showcase](../../projects/forsaken/visual-showcase.md) · [Combat and animation integration](../../projects/forsaken/gameplay-systems.md) · [NPC systems](../../projects/forsaken/npc-systems.md) · [RPG items](../../projects/forsaken/rpg-item-systems.md) · [Patch infrastructure](../../projects/forsaken/development-infrastructure.md).
