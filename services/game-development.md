@@ -73,7 +73,9 @@ For an agreed implementation: editable code and original assets included in scop
 5. **Verify and deliver.** Provide the agreed evidence and integration notes.
 6. **Accept and support.** Review the acceptance criteria and handle fixes within the agreed support scope.
 
-**Start with a focused paid assignment.** One ability, one HUD flow or one well-described defect is a good pilot. We can agree what a successful result looks like before deciding whether to expand the work.
+**Start with a small paid assignment.** One ability or NPC interaction, one HUD component, one well-described defect, a small animation integration or a narrow tooling fix is enough. An investigation can deliver a reproducible diagnosis rather than a code change. Before starting, agree the scope, deliverable and format, price, deadline, acceptance checks, and usage and ownership rights. Review the first delivery before deciding whether to expand the work.
+
+See the [three-phase FORSAKEN recording](../projects/forsaken/visual-showcase.md#frost-warden--complete-three-phase-fight) for gameplay presentation and the [public C# rules sample](../engineering-samples/wizzard-combat-framework/README.md) for code and CI evidence.
 
 ## Have a game project? Let’s work together.
 

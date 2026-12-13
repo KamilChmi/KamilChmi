@@ -2,6 +2,10 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+## December 13, 2026
+
+**FORSAKEN · Frost Warden gameplay publication.** Published the [complete recorded encounter](https://youtu.be/r5luXX3pOuk) and [a vertical highlight](https://www.youtube.com/shorts/zloh_rTXPo8) from the same run. The fight shows The Guardian, Frozen Wrath and Eternal Winter, with the player winning at **20 HP**. For the public edit, original FORSAKEN compositions were re-rendered with newly synthesized instruments, and combat effects were reconstructed from original game sound assets. This is the **publication date**, not the implementation date or acceptance of any item, equipment, persistence or engine update. The recording’s exact build is not confirmed. [Visual showcase and evidence limits](../../projects/forsaken/visual-showcase.md).
+
 ## December 12, 2026
 
 **FORSAKEN · Gameplay, technical art and development infrastructure · Portfolio 07.7 / 07.9.** Published eight development captures of modular streets and interiors, character and weapon integration, and the first two Frost Warden phases. The screenshots are visual evidence, not animation or combat regression tests. The accompanying source documentation records citizen routes and dialogue, plus a revision-checked local ownership ledger for RPG items. The owner launched C.1 HF1 and observed selected NPC/dialogue interactions; the C.1.1 source was delivered, but Windows installation and rollback were not accepted. The patch workflow documents staged, hash-checked updates and rollback without treating that failure as resolved. [Visual showcase](../../projects/forsaken/visual-showcase.md) · [Combat and animation integration](../../projects/forsaken/gameplay-systems.md) · [NPC systems](../../projects/forsaken/npc-systems.md) · [RPG items](../../projects/forsaken/rpg-item-systems.md) · [Patch infrastructure](../../projects/forsaken/development-infrastructure.md).

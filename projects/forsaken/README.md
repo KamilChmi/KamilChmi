@@ -10,7 +10,9 @@ FORSAKEN ties animation, physics and gameplay together inside a single encounter
 
 [Gameplay and development screenshot gallery](visual-showcase.md)
 
-[Public gameplay videos: Ashenhold and NPC dialogue / weapon shop](visual-showcase.md#gameplay-videos)
+**Public gameplay:** [Complete Frost Warden encounter](https://youtu.be/r5luXX3pOuk) · [20 HP highlight](https://www.youtube.com/shorts/zloh_rTXPo8) · [All recordings and their scope](visual-showcase.md#gameplay-videos).
+
+The full encounter shows three phases and a recorded victory. It does not identify a build or change the version-scoped installation and acceptance notes above.
 
 | Engineering challenge | Inside the implementation |
 | --- | --- |

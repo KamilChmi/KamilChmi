@@ -8,7 +8,13 @@ Eight in-engine screenshots supplied by Kamil Chmielowski, dated December 12, 20
 
 ## Gameplay videos
 
-These short recordings show local development gameplay from an unreleased project. They are separate from the eight stills below and do not establish an exact build or C.1.1 runtime acceptance. YouTube’s custom thumbnails are AI-assisted promotional artwork, not frames from the recordings.
+These recordings show local development gameplay from an unreleased project. They are separate from the eight stills below and do not establish an exact build or C.1.1 runtime acceptance. YouTube’s custom thumbnails are AI-assisted promotional artwork, not frames from the recordings.
+
+### Frost Warden — complete three-phase fight
+
+[Watch the full encounter](https://youtu.be/r5luXX3pOuk) · [Watch the 20 HP Short](https://www.youtube.com/shorts/zloh_rTXPo8). The recording follows **The Guardian**, **Frozen Wrath** and **Eternal Winter**, with third-person sword combat, fire and frost effects, attack telegraphs, changing health and resource bars, and visible ability and cooldown feedback. The encounter ends in victory with **20 HP** remaining. The Short is an edit of the same encounter, not a second run.
+
+The published edit uses original FORSAKEN compositions re-rendered with newly synthesized instruments; combat effects were reconstructed from the project’s original sound assets. [Combat implementation and verification limits](gameplay-systems.md#frost-warden). The footage doesn’t identify an exact build or independently validate hit detection, balance or performance.
 
 ### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
 
@@ -78,4 +84,4 @@ The third-person approach shows player vitality and endurance, the boss’s heal
 
 The preparation label and blue ground ring telegraph an attack. Player and boss bars, ability cooldown numbers and contextual combat controls stay visible during the exchange.
 
-[Combat architecture and encounter phases](gameplay-systems.md#frost-warden) explains the underlying systems. These captures show two phases, not Phase 3, and do not test hit detection, response times, animation responsiveness, balance or performance. The source project and unapproved assets and recordings remain private.
+[Combat architecture and encounter phases](gameplay-systems.md#frost-warden) explains the underlying systems. The stills remain limited to the first two phases; [the complete recording](#frost-warden--complete-three-phase-fight) separately shows Phase 3. Neither the stills nor the video are a test of hit detection, response times, animation responsiveness, balance or performance. The source project and unapproved assets and recordings remain private.

@@ -11,12 +11,13 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 ## Explore My Work in 60 Seconds
 
-- **Original game:** [FORSAKEN](#forsaken) · Third-person Godot/C# action RPG. [Watch Ashenhold gameplay](https://youtu.be/E1isOMbNfB4).
+- **Original game:** [FORSAKEN](#forsaken) · Third-person Godot/C# action RPG. [Watch the three-phase Frost Warden fight](https://youtu.be/r5luXX3pOuk).
 - **Native engine work:** [WIZZARD4S](#wizzard4s) · Legacy C++/Direct3D 9 modernization. [Inspect measured frame timings](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark).
 - **Physical gameplay systems:** [Imperial Fire Department](#imperial-fire-department) · Rescue interactions, equipment handling and recovery. [Read the case study](case-studies/emergency-response.md).
 - **Public code:** [C# combat state machine](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state and reservations](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [All three samples and CI](#engineering-samples).
 - **Gameplay recordings:** [WIZZARD Interactive on YouTube](https://www.youtube.com/@WizzardInteractive) · [FORSAKEN video evidence](projects/forsaken/visual-showcase.md#gameplay-videos) · [WARSAW RACING gameplay chapters](projects/warsaw-racing/gameplay-showcase.md#chapter-guide).
-- **Hire me:** [Scope a paid pilot](services/game-development.md#how-we-work-together) · [Send a project brief](services/game-development.md#have-a-game-project-lets-work-together).
+- **3D & technical art:** [Character, weapon and environment work](services/technical-art.md).
+- **Hire me:** [Start with a small paid assignment](services/game-development.md#how-we-work-together) · [Contact directly](#contact).
 
 [All featured projects](#game-development) · [Development log](development-log/README.md) · [Technical expertise](#technical-expertise) · [Web development portfolio](https://chmwebstudio.pl/)
 
@@ -32,6 +33,10 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 - Modular environments, interactive buildings and PBR materials connect Ashenhold, Ashenwild and Blackmere. The project documents asynchronous world travel and a recoverable patch pipeline.
 - Character rigs and animation feed a multi-phase Frost Warden encounter with combat HUD, cooldowns and telegraphs.
 
+[<img src="assets/evidence/forsaken/forsaken-frost-warden-cover.jpg" alt="FIRE VS FROST promotional artwork for the recorded Frost Warden encounter" width="540">](https://youtu.be/r5luXX3pOuk)
+
+*Promotional cover, not an in-game frame.* [Full boss fight](https://youtu.be/r5luXX3pOuk) shows all three phases and a victory with **20 HP** remaining. [Watch the Short](https://www.youtube.com/shorts/zloh_rTXPo8) for highlights from the same run.
+
 <a href="projects/forsaken/visual-showcase.md#a-world-building--environment-design"><img src="assets/evidence/forsaken/forsaken-ashenhold-market.png" alt="Timber-and-stone shops and market stalls in Ashenhold" width="46%"></a>
 <a href="projects/forsaken/visual-showcase.md#d-gameplay--boss-encounters"><img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="Frost Warden Phase 2 with boss health, player abilities and a blue ground telegraph" width="46%"></a>
 
@@ -41,7 +46,7 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 **Watch:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
 
-**Latest evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
+**Version-scoped engineering evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 

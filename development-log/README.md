@@ -6,13 +6,14 @@ Dated engineering milestones from Kamil Chmielowski’s game development work. S
 
 ## Recent milestones
 
+- **[December 13: FORSAKEN Frost Warden](2026/december.md#december-13-2026).** Published the complete recorded encounter and a highlight from the same run, with a re-rendered original score and reconstructed combat effects.
 - **[December 12: FORSAKEN, WIZZARD4S and WARSAW RACING](2026/december.md#december-12-2026).** New in-engine captures and workshop footage, with a separate, recalculated legacy renderer benchmark.
 - **[December 11: WIZZARD4S and public engineering samples](2026/december.md#december-11-2026).** Early client gameplay capture and links to the C# and Lua CI evidence.
 - **[December 4: Imperial Fire Department](2026/december.md#december-4-2026).** Recovery paths for a stalled medical handover and failed appearance restore, with solo completion reported by the owner.
 
 ## Current development
 
-- **FORSAKEN:** Godot/C# RPG in development. [Recent gameplay recordings](../projects/forsaken/visual-showcase.md#gameplay-videos) show Ashenhold and the weapon merchant. [C.1.1 item and equipment work](../projects/forsaken/rpg-item-systems.md) is documented at source level, pending runtime acceptance.
+- **FORSAKEN:** Godot/C# RPG in development. [Recent gameplay recordings](../projects/forsaken/visual-showcase.md#gameplay-videos) show the Frost Warden fight, Ashenhold and the weapon merchant. [C.1.1 item and equipment work](../projects/forsaken/rpg-item-systems.md) is documented at source level, pending runtime acceptance.
 - **WIZZARD4S:** Legacy C++ client modernization. [The modernization journey](../projects/wizzard4s/modernization-journey.md) separates historical Direct3D 9 footage, native build records and recalculated timings from later engineering work. It does not claim a completed DirectX 12 migration.
 
 ## Archives

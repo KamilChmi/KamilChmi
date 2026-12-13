@@ -2,9 +2,12 @@
 
 I’m Kamil Chmielowski. I help game teams build and integrate modular environments, prepare UVs and PBR materials, and connect rigs and animations to gameplay. A useful first assignment is one game-ready asset set, one representative environment section, or one interaction that needs to line up in-engine.
 
+**Looking for a 3D artist?** [See environments](#environment-modeling-and-modular-architecture) · [See characters and weapons](#character-modeling-rigging-and-animation) · [Start with one paid asset](#start-with-one-asset-or-interaction).
+
 ## What I can help with
 
 - **Modular models and environment kits.** Plan reusable components around a representative space. Scope scale, placement, collisions and material reuse alongside the geometry so the pieces work in the level, not just in a preview.
+- **Characters, weapons and props.** Scope one concept, character or equipment model and agree its intended visual style, reference, geometry budget, material needs and target-engine handoff. The examples below show an integrated dark-fantasy pipeline, not mastery of every style or rigging standard.
 - **Materials and asset integration.** Improve UVs, prepare PBR materials and maps, and bring the asset into your project with agreed import settings. Budget geometry, textures and effects for your target platform before promising a performance result.
 - **Rigs and gameplay animation.** Integrate existing rigs and clips, tune grips and foot placement, or align an interaction to a moving object. Keep player control, collision and gameplay state in sync with what the animation shows.
 
@@ -40,7 +43,7 @@ The private audit cross-checked scene definitions and packaged model, texture an
 
 ## Start with one asset or interaction
 
-Tell me your engine, what you need in-game and what references or project assets are available. For a paid pilot we can agree one reviewable deliverable, its source/export formats and what needs to work in-engine before expanding the scope.
+**Start with a small paid assignment.** Good pilots include a character concept, a scoped weapon or prop, a modular environment piece, or one rig/animation integration. Tell me the target engine and send a reference if you have one. We’ll agree scope, deliverable and source/export formats, price, deadline, acceptance criteria (for example scale, pivot, materials or an in-engine check), and usage and ownership rights before work starts. Decide on broader work after reviewing the first asset.
 
 [Email chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_` · [All game development services](game-development.md)
 

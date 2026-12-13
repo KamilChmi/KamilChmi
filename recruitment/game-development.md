@@ -9,13 +9,15 @@ Poland · Programming since 2020 · Paid international remote work · [chmielows
 
 I design and integrate gameplay systems, then follow them through to the player interaction, the failure path and release preparation. At [Imperial Roleplay](../experience/imperial-roleplay.md), I own those technical responsibilities as the project’s sole active developer.
 
-**[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
+**[Watch the Frost Warden fight](https://youtu.be/r5luXX3pOuk)** · **[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
 
 **Review by role:**
 
 - **Gameplay / systems programmer:** [FORSAKEN combat](../projects/forsaken/gameplay-systems.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
 - **Native / technical game developer:** [WIZZARD4S case study](../case-studies/wizzard4s.md) · [Frame-timing measurements](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Build and patch tooling](../services/game-tools-development.md).
-- **Game UI / technical art:** [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [FORSAKEN materials and rigs](../projects/forsaken/technical-art.md) · [Authentic gameplay recordings](https://www.youtube.com/@WizzardInteractive).
+- **Game UI/UX:** [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Start with one HUD component](#game-uiux).
+- **3D Artist / Technical Artist:** [3D asset portfolio](../services/technical-art.md) · [Characters, weapons and environments](#3d-modeling--technical-art).
+- **Technical Generalist:** [Scoped integration, debugging and tools support](#technical-generalist).
 
 **Choose a specialty:** [Game Programming](../services/game-development.md) · [Web Game Development](../services/web-game-development.md) · [Game UI/UX](../services/game-ui-ux.md) · [3D Modeling & Technical Art](../services/technical-art.md).
 
@@ -31,7 +33,9 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [FORSAKEN combat and abilities](../projects/forsaken/gameplay-systems.md) · [C# combat state](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [33-case Windows/Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485). Inspect what happens to buffered input while an attack is committed.
 
-**FORSAKEN gameplay footage:** [Ashenhold exploration and NPC dialogue / weapon shop](../projects/forsaken/visual-showcase.md#gameplay-videos). These short Godot/C# captures show the built environment and shop interface, not a completed purchase, save or multiplayer test.
+**Watch:** [Full Frost Warden encounter](https://youtu.be/r5luXX3pOuk) · [Ashenhold and the weapon shop](../projects/forsaken/visual-showcase.md#gameplay-videos). The boss recording shows three phases and a 20 HP victory; the city clips show exploration, dialogue and browsing, not purchase or persistence verification.
+
+**Paid pilot:** One ability or NPC interaction with agreed input, outcomes and failure states. [Email about this work](mailto:chmielowskikamil7@gmail.com).
 
 <a name="vehicle-and-racing-gameplay"></a>
 
@@ -47,6 +51,8 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [Recalculated 00.8.8 render timings](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). CPU timing and scope limits remain visible. [Modernization journey and historical gameplay](../projects/wizzard4s/modernization-journey.md) separates the in-engine recording, the graphics measurements and the build evidence.
 
+**Paid pilot:** Diagnose one reproducible legacy Windows crash or unblock one build step, with findings tied to the supplied version. [Email about this work](mailto:chmielowskikamil7@gmail.com).
+
 ### Web Game Development
 
 [WIZZARD Drive](../case-studies/wizzard-drive.md) · [Playable portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/). See camera-space clipping and live instruments in a TypeScript, React and SVG simulation.
@@ -55,11 +61,15 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Vehicle HUD case study](../case-studies/vehicle-hud.md) · [In-game CEF integration](../projects/sosnowiec-rpg/ui-and-cef-integration.md). See how game state, telemetry and visual feedback stay separate.
 
+**Paid pilot:** One HUD panel connected to agreed game-state inputs. [Email about this work](mailto:chmielowskikamil7@gmail.com).
+
 ### 3D Modeling & Technical Art
 
 <a name="technical-art-and-animation"></a>
 
 [FORSAKEN screenshots](../projects/forsaken/visual-showcase.md) · [Rig, animation and materials](../projects/forsaken/technical-art.md) · [Physical interaction alignment](../projects/imperial-fire-department/physical-interactions.md).
+
+**Paid pilot:** One character concept, weapon, modular prop or animation integration. [Asset delivery and rights](../services/technical-art.md#start-with-one-asset-or-interaction) · [Email about this work](mailto:chmielowskikamil7@gmail.com).
 
 ### Multiplayer & Game Backend
 
@@ -75,6 +85,12 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 **More direct evidence:** [FORSAKEN](../case-studies/forsaken.md) · [Vehicle physics](../projects/warsaw-racing/vehicle-physics.md) · [Asset pipeline](../projects/sosnowiec-rpg/technical-art.md) · [Persistent vehicles](../projects/sosnowiec-rpg/vehicle-systems.md)
 
+### Technical Generalist
+
+For small teams that need one person across gameplay, animation, UI and integration. [Watch the Imperial rescue workflow](https://www.youtube.com/watch?v=sCjpi1mm2Hg) or [inspect the interaction framework](../engineering-samples/wizzard-physical-interaction-framework/README.md).
+
+**Paid pilot:** Integrate one item interaction end to end, including UI feedback, recoverable failure cases and handoff notes. [Email about this work](mailto:chmielowskikamil7@gmail.com).
+
 ## Evidence you can inspect
 
 **142 distinct cases across three samples:** 132 across the two game frameworks, plus 10 TypeScript business-rule cases. Windows and Linux runs do not double the case count.
@@ -83,7 +99,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 - **Recorded gameplay:** [Imperial Fire Department](https://www.youtube.com/watch?v=sCjpi1mm2Hg) is a local solo scenario. Its [source audit](../projects/imperial-fire-department/verification.md) is supported by a separate private package. The [Combat Framework Windows clip](../engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) shows a different project: combat, defeat, restart and victory.
 - **Project milestones:** [FORSAKEN](../projects/forsaken/verification-and-roadmap.md), [WARSAW RACING](../projects/warsaw-racing/verification.md) and [WIZZARD4S](../projects/wizzard4s/README.md) each identify the version and verification behind their claims.
 
-[Technical evidence matrix and contribution scope](technical-skills.md) · [Full portfolio](../README.md) · [Development log](../development-log/README.md)
+[Technical evidence matrix and contribution scope](technical-skills.md) · [Full portfolio](../README.md) · [WIZZARD Interactive on YouTube](https://www.youtube.com/@WizzardInteractive) · [Development log](../development-log/README.md)
 
 ## Contact
 
