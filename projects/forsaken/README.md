@@ -2,7 +2,7 @@
 
 **Windows PC · Godot 4.7.2 .NET / C# / .NET 10 · Active development, pre-alpha · Steam is the distribution target, not a release.**
 
-Last owner-launched: **v0.5.0C.1 HF1 ASTRA LOCAL DEV**. Latest delivered source: **v0.5.0C.1.1 ASTRA LOCAL DEV**, awaiting successful installation, build and runtime acceptance.
+**Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Equipment, motion and world evolution](equipment-and-world-evolution.md) · [Historical verification ledger](verification-and-roadmap.md).
 
 [Citizens and navigation](npc-systems.md) · [Local item ownership and economy](rpg-item-systems.md) · [Rendering and B.6 benchmark](performance-engineering.md)
 

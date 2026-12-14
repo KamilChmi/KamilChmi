@@ -1,5 +1,7 @@
 # WIZZARD4S: Rebuilding a legacy MMORPG client
 
+**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [DirectX 12 case study](../projects/wizzard4s/dx12-local-world.md).
+
 **00.8.8 milestone:** The owner ran the rebuilt legacy client in the local world. In two owner-run captures, billboard timing fell from **89.301 to 18.764 ms** and the overall Present rate rose from **3.35 to 4.70 FPS**. These CPU-side intervals were independently recalculated; scene and workload were not controlled. The client remains well below the 60 FPS target. [Benchmark and limitations](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild and incremental reuse](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds)
 
 **Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**

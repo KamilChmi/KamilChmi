@@ -1,5 +1,7 @@
 # WARSAW RACING
 
+**04.2.1 development reports:** The original showroom and two-bay tuning workshop extend the driving loop. MERIDIAN adds an urban complex with parking, elevators and a valet prototype. The historical CP10 audit and later implementation reports are separate evidence. [Urban systems and vehicle commerce](../projects/warsaw-racing/automotive-world.md).
+
 **Vehicle simulation and open-world engineering · Roblox / Luau**  
 **Stage 02.2 CP10 HIGH · In development · Private implementation inspected**
 

@@ -1,5 +1,7 @@
 # WARSAW RACING engineering notes
 
+**04.2.1 development reports:** The original showroom and two-bay tuning workshop extend the driving loop. MERIDIAN adds an urban complex with parking, elevators and a valet prototype. The historical CP10 audit and later implementation reports are separate evidence. [Workshop, Motor Gallery, MERIDIAN and WR-DIFF-1](automotive-world.md).
+
 A driver’s steering, braking and throttle become wheel forces. The simulated motion then feeds checkpoints, opponent behavior, scoring and the UI. These notes follow that chain through the Stage 02.2 CP10 HIGH Roblox/Luau project, including what happens when the car is damaged, tuned, stored or entered in a race.
 
 [Watch the 3:05 gameplay and workshop showcase](https://youtu.be/z03YUEdWXWU) · [Chapter guide and verification boundaries](gameplay-showcase.md). The edited local footage is a separate evidence source from the CP10 audit.

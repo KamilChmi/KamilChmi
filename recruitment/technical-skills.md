@@ -36,6 +36,8 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 
 ## Recent version-scoped evidence
 
+[Offline DX12 and GPU uploads](../projects/wizzard4s/dx12-local-world.md) · [Roblox/Luau automotive world](../projects/warsaw-racing/automotive-world.md) · [Godot/C# equipment and rendering](../projects/forsaken/equipment-and-world-evolution.md). Recent project reports are kept separate from historical benchmarks and hosted engineering-sample CI.
+
 - **Game AI:** [Citizen tasks, branching dialogue and bounded A*](../projects/forsaken/npc-systems.md). Selected C.1 HF1 owner observations are distinct from C.1.1 source inventory and static route coverage.
 - **RPG architecture and UI:** [Item identity, equip flow, merchant checks and local saves](../projects/forsaken/rpg-item-systems.md). Inventory and merchant integration belong to the delivered C.1.1 candidate, pending installation and runtime acceptance.
 - **Graphics and technical art:** [Modular city and environment production](../projects/forsaken/world-architecture.md) · [B.6 batching and owner benchmark](../projects/forsaken/performance-engineering.md). The benchmark does not include the newer production population.

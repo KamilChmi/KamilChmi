@@ -24,9 +24,9 @@ The published edit uses original FORSAKEN compositions re-rendered with newly sy
 
 [Watch the Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc). Authentic in-engine Ashenhold footage moves from a furnished room past the Council and the glowing Waygate, then looks back over the town from the ramparts. The edit uses AM Puck synthetic English narration. It shows a local development environment, not a finished city or a completed teleport.
 
-### FORSAKEN — My RPG Finally Has an Inventory System
+### FORSAKEN — Inventory & Equipment
 
-[Watch the Equipment Short](https://www.youtube.com/shorts/BPjibJPuXlY). The in-engine clip shows drag-and-drop item movement and sorting in the inventory, an overview of equipped gear, and Arms & Steel merchant dialogue and weapon stat comparisons in Ashenhold. It does not show a completed purchase or equipment swap, or establish that inventory persists between sessions. See the [RPG item systems notes](rpg-item-systems.md) for separate implementation evidence.
+[Full Equipment Showcase](https://youtu.be/uy2NXfcoZ8c) · [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA). These recordings show local inventory and equipment interfaces and related merchant work; they do not establish a completed purchase, equipment retention, or an exact installed build. [Item systems notes](rpg-item-systems.md) · [Later equipment and world work](equipment-and-world-evolution.md)
 
 ### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
 

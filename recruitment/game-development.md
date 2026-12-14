@@ -93,6 +93,10 @@ For small teams that need one person across gameplay, animation, UI and integrat
 
 ## Evidence you can inspect
 
+- **[Native C++/DX12 engineering](../projects/wizzard4s/dx12-local-world.md):** Offline MMORPG world entry, GPU upload lifetime and renderer diagnostics. No completed migration claim.
+- **[Luau automotive gameplay and 3D environments](../projects/warsaw-racing/automotive-world.md):** Workshop, inspection UI, dealership architecture, and server-validated valet logic in development.
+- **[C# gameplay, technical art and delivery](../projects/forsaken/equipment-and-world-evolution.md):** Inventory, merchant, skeletal integration, Forward+/Vulkan material and lighting work, and recoverable patch delivery.
+
 **142 distinct cases across three samples:** 132 across the two game frameworks, plus 10 TypeScript business-rule cases. Windows and Linux runs do not double the case count.
 
 - **Public source and hosted tests:** [C# · 33 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) and [Lua · 99 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) passed on each of Windows and Linux. The Lua run uses portable code and mocked FiveM adapters. The separate [TypeScript business-rules sample](../engineering-samples/hotel-booking-core/src/booking-core.ts) and [10-case CI run](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956) cover booking rules, not gameplay.

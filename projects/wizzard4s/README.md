@@ -1,5 +1,7 @@
 # WIZZARD4S engineering notes
 
+**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [DX12 local world](dx12-local-world.md).
+
 **00.8.8 evidence:** Local integration and recorded world entry are distinct from the rendering outcome. Independently recalculated owner-run results show **3.35 → 4.70 CPU-side Present FPS**; this is still far below 60 FPS. Compare the [render timings](performance-engineering.md#recalculated-world-benchmark) and [incremental build evidence](build-infrastructure.md#recorded-incremental-builds).
 
 [Return to case study](../../case-studies/wizzard4s.md) · [Modernization journey and historical gameplay](modernization-journey.md)

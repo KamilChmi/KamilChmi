@@ -48,3 +48,7 @@ The sequence shows local installation feedback and the on-screen Studio balance 
 No new evidence is claimed for completed AI races, competitive results or drift scoring, matchmaking, multi-human sessions, save/rejoin, production spend or payout, purchase atomicity or rollback, damage and repair acceptance, every tuning modifier, metropolitan GPS, exhaustive traversal, frame rate, real-world dynamics correlation or release readiness. See the [verification ledger](verification.md).
 
 [Project case study](../../case-studies/warsaw-racing.md) · [Engineering notes](README.md) · [Game development recruitment](../../recruitment/game-development.md)
+
+## Further public gameplay
+
+[Car Physics Short](https://www.youtube.com/shorts/alv5yXP1n0g) · [Car Tuning Short](https://www.youtube.com/shorts/_uK5S2a5PwM) · [Motor Gallery and MERIDIAN development notes](automotive-world.md). The clips show separate local sessions, not full native acceptance of the later urban systems.

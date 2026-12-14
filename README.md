@@ -12,7 +12,7 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 ## Explore My Work in 60 Seconds
 
 - **Original game:** [FORSAKEN](#forsaken) · Third-person Godot/C# action RPG. [Watch the three-phase Frost Warden fight](https://youtu.be/r5luXX3pOuk).
-- **Native engine work:** [WIZZARD4S](#wizzard4s) · Legacy C++/Direct3D 9 modernization. [Inspect measured frame timings](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark).
+- **Native engine work:** [WIZZARD4S](#wizzard4s) · Legacy C++ modernization with [first offline DirectX 12 gameplay](projects/wizzard4s/dx12-local-world.md).
 - **Physical gameplay systems:** [Imperial Fire Department](#imperial-fire-department) · Rescue interactions, equipment handling and recovery. [Read the case study](case-studies/emergency-response.md).
 - **Public code:** [C# combat state machine](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state and reservations](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [All three samples and CI](#engineering-samples).
 - **Gameplay recordings:** [WIZZARD Interactive on YouTube](https://www.youtube.com/@WizzardInteractive) · [FORSAKEN video evidence](projects/forsaken/visual-showcase.md#gameplay-videos) · [WARSAW RACING gameplay chapters](projects/warsaw-racing/gameplay-showcase.md#chapter-guide).
@@ -29,6 +29,8 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 **Godot .NET / C# · Original third-person dark fantasy action RPG in development**
 
+**Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Read the equipment and world update](projects/forsaken/equipment-and-world-evolution.md).
+
 - Combat combines attack commitment, buffered input, stamina, cooldowns and directional defence with weapon contact sampled from the animated pose.
 - Modular environments, interactive buildings and PBR materials connect Ashenhold, Ashenwild and Blackmere. The project documents asynchronous world travel and a recoverable patch pipeline.
 - Character rigs and animation feed a multi-phase Frost Warden encounter with combat HUD, cooldowns and telegraphs.
@@ -44,15 +46,17 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 [Visual showcase](projects/forsaken/visual-showcase.md) · [Case study](case-studies/forsaken.md) · [Gameplay](projects/forsaken/gameplay-systems.md) · [World architecture](projects/forsaken/world-architecture.md) · [Technical art](projects/forsaken/technical-art.md) · [Patch delivery](projects/forsaken/development-infrastructure.md) · [Project documentation](projects/forsaken/README.md)
 
-**Watch:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
+**Watch:** [Full Equipment Showcase](https://youtu.be/uy2NXfcoZ8c) · [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
 
-**Version-scoped engineering evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 adds delivered RPG item source, pending successful installation and runtime acceptance. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
+**Version-scoped engineering evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 was an earlier delivered RPG item candidate; its own install and rollback limits remain in the historical record. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
 ### WIZZARD4S
 
-**C++ / Win32 / Direct3D 9 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
+**C++ / Win32 / Direct3D 9 and 12 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
+
+**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [Read the DX12 milestone](projects/wizzard4s/dx12-local-world.md).
 
 - Resolve legacy dependencies, produce matching EXE/PDB artifacts and trace native crashes. Instrument frame phases separately from evaluating performance.
 - Integrate a seven-service local stack through SQL Server and ODBC, with incremental builds and recoverable deployment.
@@ -85,6 +89,8 @@ This early local recording shows the legacy client rendering its world and HUD, 
 ### WARSAW RACING
 
 **Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
+
+**04.2.1 development reports:** The original showroom and two-bay tuning workshop extend the driving loop. MERIDIAN adds an urban complex with parking, elevators and a valet prototype. The historical CP10 audit and later implementation reports are separate evidence. [See the automotive world](projects/warsaw-racing/automotive-world.md).
 
 - Ackermann steering, drivetrain torque, suspension and ground contact feed a surface-aware tire model. Tuning and damage affect handling.
 - Race state uses directional checkpoints and drift scoring. Scripted rivals drive through the same simulation path.
@@ -201,3 +207,5 @@ Hosted tests are distinct from the Godot headless check, the owner’s Windows r
 I’m available for paid freelance features, prototypes, integration, debugging and part-time remote work, with longer-term collaboration by agreement. I prefer written, asynchronous communication in English. Freelance invoicing through Useme can be arranged under agreed terms. [Start with a paid pilot](services/game-development.md#how-we-work-together).
 
 **[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [GitHub](https://github.com/KamilChmi) · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact) · [Web studio contact](https://chmwebstudio.pl/kontakt)
+
+**Studio channels:** [Watch on YouTube](https://www.youtube.com/@wizzardinteractive) · [Instagram](https://www.instagram.com/wizzardinteractive/) · [Threads](https://www.threads.com/@wizzardinteractive) · [Bluesky](https://bsky.app/profile/wizzardinteractive.bsky.social) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/)

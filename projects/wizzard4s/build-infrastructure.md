@@ -26,3 +26,7 @@ A rebuilt legacy client is easier to diagnose if someone can identify the binary
 Both newer runs report reuse of the dependency cache. Script time includes its own build workflow boundary; MSBuild log elapsed is a separate measurement. The newer script duration was 51.5% lower than 00.8.7; the historical 47-minute record is roughly 23.1:1 against 00.8.8. These are recorded elapsed times across different changes and cache conditions, not controlled compiler speed or evidence that all the warning reductions are fixes. Full rebuild, dependency preparation, incremental build, controlled test deployment and ordinary launch are separate steps. The documented legacy SafeSEH exception applies only to isolated local development; production promotion remains blocked with that configuration.
 
 The owner-reported 00.8.8 launcher overhead was **619.27 ms**. This measures the launcher, not time to interactive login.
+
+## Later local build and launch samples
+
+See the [00.9.x build and launch samples](dx12-local-world.md#build-launch-and-diagnosis) for 79.03 seconds of incremental build time, 289 of 291 object files reused, and 309.79 ms of launcher overhead in the HF2 smoke run. These figures come from separate runs and do not measure total login time.

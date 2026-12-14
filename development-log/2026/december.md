@@ -2,6 +2,12 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+## December 14, 2026
+
+- **WIZZARD4S:** First owner-controlled offline Iberia run on the native DX12 client in HF2. Smoke and stability passed; 00.9.7 visual restoration remains a candidate. [Evidence and limitations](../../projects/wizzard4s/dx12-local-world.md)
+- **WARSAW RACING:** Workshop and Motor Gallery work expands the city loop from tuning to vehicle inspection and ownership. MERIDIAN adds architecture, parking, elevators, and a valet prototype. [Development scope](../../projects/warsaw-racing/automotive-world.md)
+- **FORSAKEN:** New reports cover item systems, armor, motion, landscapes, lighting and Pipeline 3.0. [Development scope](../../projects/forsaken/equipment-and-world-evolution.md) · [Full Equipment Showcase](https://youtu.be/uy2NXfcoZ8c) · [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA).
+
 ## December 13, 2026
 
 **FORSAKEN · Frost Warden gameplay publication.** Published the [complete recorded encounter](https://youtu.be/r5luXX3pOuk) and [a vertical highlight](https://www.youtube.com/shorts/4gOMYCCvqSc) from the same run. The fight shows The Guardian, Frozen Wrath and Eternal Winter, with the player winning at **20 HP**. For the public edit, original FORSAKEN compositions were re-rendered with newly synthesized instruments, and combat effects were reconstructed from original game sound assets. This is the **publication date**, not the implementation date or acceptance of any item, equipment, persistence or engine update. The recording’s exact build is not confirmed. [Visual showcase and evidence limits](../../projects/forsaken/visual-showcase.md).
@@ -10,7 +16,7 @@ The [Waygate Short](https://www.youtube.com/shorts/7pCk1lMOiac) shows Ashenhold'
 
 The [Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc) shows in-engine footage of a furnished room, the Council, the glowing Waygate and a view from Ashenhold’s ramparts, with AM Puck synthetic English narration.
 
-The [Equipment Short](https://www.youtube.com/shorts/BPjibJPuXlY) shows inventory drag-and-drop and sorting, the equipped gear overview, and Arms & Steel merchant dialogue and weapon stat comparisons. The footage does not demonstrate a completed purchase, equipment swap, or persistence.
+The original Equipment Short documented inventory interaction, equipped gear, and Arms & Steel browsing. It did not demonstrate a completed purchase, equipment swap, or persistence. It was superseded by the [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA).
 
 ## December 12, 2026
 

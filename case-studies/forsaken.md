@@ -1,6 +1,6 @@
 # FORSAKEN
 
-**Original standalone action RPG for Windows PC, in pre-alpha.** The Godot .NET/C# project expanded beyond the boss encounter into city navigation, citizens, dialogue and an initial item economy. **C.1 HF1** is the last owner-launched milestone; **C.1.1** is the latest delivered source candidate and **runtime acceptance is pending**.
+**Original standalone action RPG for Windows PC, in pre-alpha.** The Godot .NET/C# project expanded beyond the boss encounter into city navigation, citizens, dialogue and an initial item economy. C.1 HF1 and C.1.1 remain historical milestones. **Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Later equipment and world case study](../projects/forsaken/equipment-and-world-evolution.md).
 
 [Citizens and navigation](../projects/forsaken/npc-systems.md) · [RPG item architecture](../projects/forsaken/rpg-item-systems.md) · [Performance engineering](../projects/forsaken/performance-engineering.md)
 

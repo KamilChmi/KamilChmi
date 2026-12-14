@@ -6,6 +6,7 @@ Dated engineering milestones from Kamil Chmielowski’s game development work. S
 
 ## Recent milestones
 
+- **[December 14: WIZZARD4S, WARSAW RACING and FORSAKEN](2026/december.md#december-14-2026).** Offline DX12 gameplay, a growing automotive city, and RPG equipment, environments and rendering.
 - **[December 13: FORSAKEN Frost Warden](2026/december.md#december-13-2026).** Published the complete recorded encounter and a highlight from the same run, with a re-rendered original score and reconstructed combat effects.
 - **[December 12: FORSAKEN, WIZZARD4S and WARSAW RACING](2026/december.md#december-12-2026).** New in-engine captures and workshop footage, with a separate, recalculated legacy renderer benchmark.
 - **[December 11: WIZZARD4S and public engineering samples](2026/december.md#december-11-2026).** Early client gameplay capture and links to the C# and Lua CI evidence.

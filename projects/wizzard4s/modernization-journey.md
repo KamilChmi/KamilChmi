@@ -33,11 +33,6 @@ The [build and dependency-restoration notes](build-infrastructure.md) separate f
 
 Kamil directed the local R&D, debugged and integrated the legacy stack, and reviewed AI-assisted implementation. The underlying 4Story game, engine, code and assets are third-party work. The portfolio distributes no private build, source archive or standalone game assets.
 
-## 04. Future Visual Evidence
+## First playable DirectX 12 world
 
-| Planned evidence | Status in this portfolio |
-| --- | --- |
-| Further Direct3D 9 optimization | A new approved recording is pending. |
-| Graphics API migration | No verified full DirectX 12 migration is documented here. |
-| Modernized client gameplay | A new approved recording is pending. |
-| Controlled performance comparison | A repeatable same-workload comparison is pending. |
+**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [Read the local gameplay, renderer, GPU memory and verification notes](dx12-local-world.md).
