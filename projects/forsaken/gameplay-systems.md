@@ -53,3 +53,7 @@ GameRoot coordinates world lifecycle, actors and core rules. Combat and interact
 Light attacks chain in three stages. Heavy attacks retain windup, active and recovery commitment; pending input is validated against state, stamina and cooldown. Directional block, timed parry, guard break, stagger, hit reaction, hit-stop and dodge invulnerability use distinct rules. Weapon contact samples a blade volume between consecutive physics poses, with obstacle-aware queries and per-attack hit deduplication, not exact full-mesh collision.
 
 The design includes Guardian, Frozen Wrath and Eternal Winter, five special boss abilities and four player abilities, with in-engine introduction and victory sequences. The public stills document phases 1 and 2 only. The C.1.1 equipment path feeds basic attack parameters and contact geometry from the selected item while leaving specials separately configured; see [item systems](rpg-item-systems.md) for runtime limits.
+
+## Movement, camera, and gear integration
+
+I added third-person zoom and obstacle handling to keep the character readable in narrow spaces. The reported fixes use a spherecast and authored camera-collision proxies, revised walk/run/sprint transitions and foot locking. Equipment attachment and adjusted weights keep armor and cloak meshes following the rig. These are implementation decisions, not a claim that every scene is free of occlusion, foot sliding, or clipping. [Rig and asset fitting](black-forge.md) · [Earlier local footage](visual-showcase.md).

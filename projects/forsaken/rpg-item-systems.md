@@ -19,3 +19,9 @@ The equip path is designed to finish an active action and require the current we
 ## Local persistence
 
 The JSON profile is designed to keep identifiers, equipped instance, currency, migration state, merchant stock, world items and transaction revision together. The documented implementation uses access locking, validation on load, a temporary write and file replacement, a backup and recovery of previous valid state. Test profiles are isolated from the normal save. No general atomicity, crash-resistance guarantee or production database behaviour is claimed.
+
+## Equipment slots, bags, and merchant inspection
+
+I separated the **15 equipment slots** from bags, ownership, stat presentation, and the 3D preview. The reported bag architecture supports **8, 16, 24, and 32-slot** sizes; drag-and-drop, sorting, item comparisons and configurable bag limits belong to the inventory layer. A merchant can show the actual model, rotate it, and try it on an isolated profile copy without changing the saved player loadout. Cached inspection resources and physical stall displays are separate from transaction validation. [Asset pipeline and merchant integration](black-forge.md).
+
+The recorded shop and equipment clips show parts of this flow. Purchase, exchange, save migration and persistence after a restart still need end-to-end testing on the relevant build.

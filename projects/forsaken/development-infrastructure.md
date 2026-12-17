@@ -37,3 +37,7 @@ The owner install encountered a Windows file-replacement error. Rollback ended i
 ## Pipeline 3.0: fast updates with a recoverable baseline
 
 The reported PowerShell 5.1 workflow separates version validation, patch staging, incremental C# compilation, Godot imports, and launch. InventoryStamps accelerate unchanged-file checks and trigger hashing when timestamps change; manifests and SHA-256 establish file identity. Binary differences reduce large GLB transfers. Import progress and installation diagnostics distinguish active work from failure. Transaction records, automatic backups, staged validation, protected player saves, exact-version restoration and three-way conflict handling aim to preserve local changes and recover an eligible baseline. The later C.1.5 failure was reported to roll back successfully, separate from the C.1.1 rollback failure above. The latest installed manifest remains unconfirmed.
+
+## Pipeline 4.0: persistent and transactional
+
+[The dedicated PIPELINE 4.0 case study](pipeline-4.md) explains how I partition patch generation, fail-fast SHA-256 and path validation, persistent import/build/GI caches, FAST DEV, transactional backup and rollback. The historical restoration of C.1.4 and the current HF2 preflight recovery are separate events; the latter still requires a genuine installation run.

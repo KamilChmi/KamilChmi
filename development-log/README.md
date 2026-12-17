@@ -6,6 +6,7 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 
 ## Recent milestones
 
+- **[December 17: FORSAKEN BLACK WORLD and PIPELINE 4.0](2026/december.md#december-17-2026).** I documented the last working baseline, the update candidate and where its preflight stopped.
 - **[December 17: WIZZARD4S runtime and shutdown diagnosis](2026/december.md#december-17-2026).** I documented why a responsive local client didn't prove that the automated stability run could finish.
 - **[December 17: FORSAKEN equipment](2026/december.md#december-17-2026).** I shared a short clip focused on item interactions.
 - **[December 16: WARSAW RACING Motor Gallery](2026/december.md#december-16-2026).** I published the dealership showcase, with a look at the purchasing interface.
@@ -18,7 +19,7 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 
 ## Current development
 
-- **FORSAKEN:** Godot/C# RPG in development. [Recent gameplay recordings](../projects/forsaken/visual-showcase.md#gameplay-videos) show the Frost Warden fight, Ashenhold and the weapon merchant. [C.1.1 item and equipment work](../projects/forsaken/rpg-item-systems.md) is documented at source level, pending runtime acceptance.
+- **FORSAKEN:** I'm iterating on C# gameplay, armor and a dynamic Forward+ world. C.1.7 is my last confirmed local baseline. The next BLACK WORLD update is prepared, with HF2 install acceptance still pending. [Case study](../case-studies/forsaken.md) · [Pipeline and rollback](../projects/forsaken/pipeline-4.md).
 - **WIZZARD4S:** I'm bringing a legacy C++ client onto native DirectX 12 while preserving the original gameplay feel. I've walked through Iberia offline; my current validation work is test teardown, world rendering, and interaction coverage. [Case study](../case-studies/wizzard4s.md) · [Runtime notes](../projects/wizzard4s/runtime-verification.md).
 - **WARSAW RACING:** I'm developing the driving loop, workshop, and Motor Gallery purchasing experience in Roblox Studio. [Gameplay and tuning showcase](../projects/warsaw-racing/gameplay-showcase.md) · [Automotive world work](../projects/warsaw-racing/automotive-world.md).
 

@@ -2,11 +2,11 @@
 
 **Windows PC · Godot 4.7.2 .NET / C# / .NET 10 · Active development, pre-alpha · Steam is the distribution target, not a release.**
 
-**Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Equipment, motion and world evolution](equipment-and-world-evolution.md) · [Historical verification ledger](verification-and-roadmap.md).
+**December 17 status:** 0.5.0C.1.7 ETERNAL DARKNESS is the last confirmed local baseline. BLACK WORLD HF2 (0.5.0C.1.7.1) is prepared, with installation and runtime acceptance pending. [Current evidence and open checks](verification-and-roadmap.md#december-17-baseline-and-update-status).
 
 [Citizens and navigation](npc-systems.md) · [Local item ownership and economy](rpg-item-systems.md) · [Rendering and B.6 benchmark](performance-engineering.md)
 
-FORSAKEN ties animation, physics and gameplay together inside a single encounter, then carries the player and their state into the developing game world. The same project has to keep iteration safe as the city, assets and combat grow. These notes follow those three jobs: resolve a hit, move between scenes, and ship a recoverable change.
+I'm building FORSAKEN around responsive C# combat, equipment the player can inspect in-game, and a world that changes as they travel. I keep an installed build, a recording, and a prepared package separate in these notes.
 
 [Gameplay and development screenshot gallery](visual-showcase.md)
 
@@ -25,3 +25,10 @@ The full encounter shows three phases and a recorded victory. It does not identi
 The documented Windows PC baseline is v0.5.0B.2 ASTRA: Godot .NET / GL Compatibility, C# gameplay and scene coordination, editable JSON ability configurations, Python asset generation and validation, and PowerShell development tooling. Character and animation assets use glTF/GLB; modular geometry includes OBJ. Godot shaders support PBR materials and effects.
 
 [Back to the FORSAKEN case study](../../case-studies/forsaken.md). The project is local single-player, unreleased and documented here without private source, assets, raw reports or owner recordings.
+
+## Flagship engineering threads
+
+- [BLACK FORGE](black-forge.md): gear families, 3D inspection, rig fitting, and asset accounting.
+- [Dynamic world and lighting](dynamic-world-systems.md): Waygates, weather, time of day, Forward+ and VoxelGI.
+- [PIPELINE 4.0](pipeline-4.md): manifest-checked deltas, cache reuse, failing safely, and recorded rollback.
+- [Development chronology](equipment-and-world-evolution.md#development-chronology): how the RPG grew from the encounter to the current world baseline.

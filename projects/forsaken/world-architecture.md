@@ -45,3 +45,7 @@ Full runtime traversal of all 30 buildings remains open. The 210 semantic prepar
 | B.6 distant landscape | 48 sectors; visibility and grouped rendering described in [performance engineering](performance-engineering.md) |
 
 Ashenhold, Ashenwild Outskirts and Blackmere Frozen Citadel remain distinct. Storm at Dusk uses a custom sky panorama, wet materials, dynamic fog and atmosphere, fire, smoke, sparks and interior lighting. Layered mountains and forests are distant scenery, not promised accessible regions. Selected interiors, stairs, wall traversal and Waygate travel appear in earlier owner evidence; the inventory does not imply exhaustive acceptance of every building or route. See [NPC navigation](npc-systems.md) for the separate geometry-derived grid.
+
+## Atmosphere and environment passes
+
+I built the Waygate around validated arrivals so the lighting and geometry of a new region don't decide gameplay state. An earlier local route completed the three-region loop and restored movement; a portal clip by itself doesn't prove successful travel. Separately, BLACK WORLD's prepared geometry pass adds architecture, fortifications and world detail. Its **71 new meshes** are a package inventory, not evidence that the C.1.7.1 world is installed. [World clock, weather and GI](dynamic-world-systems.md) · [Current acceptance](verification-and-roadmap.md#december-17-baseline-and-update-status).

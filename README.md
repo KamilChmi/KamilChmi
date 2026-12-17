@@ -10,7 +10,7 @@ I'm an independent game developer and the founder of WIZZARD Interactive. I buil
 
 ## Currently developing
 
-- **[FORSAKEN](#forsaken):** I'm developing a dark fantasy action RPG in Godot .NET. My recent work includes equipment interactions and the Ashenhold hub. The public fight and equipment recordings show specific moments in development, not release readiness.
+- **[FORSAKEN](#forsaken):** I'm developing a dark fantasy action RPG in Godot .NET. I work on combat, equipment, and a dynamic world in Godot Forward+. [Read the engineering case study](case-studies/forsaken.md) for what runs locally and how I keep updates recoverable.
 - **[WIZZARD4S](#wizzard4s):** I'm modernizing a legacy MMORPG client in native C++. I've moved my character in Iberia in the offline DirectX 12 build. [Read the engineering case study](case-studies/wizzard4s.md) for what I had to rebuild and which tests still don't pass.
 - **[WARSAW RACING](#warsaw-racing):** I'm connecting vehicle handling, workshop tuning, and a custom purchasing interface in Roblox Studio. The [Motor Gallery](https://youtu.be/tvYAvAOxSMk) shows the dealership I built.
 
@@ -32,7 +32,7 @@ I develop the combat, equipment, and world systems for FORSAKEN. I wanted queued
 
 **Watch:** [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
 
-[Equipment and world development](projects/forsaken/equipment-and-world-evolution.md) · [Historical milestones and test scope](projects/forsaken/verification-and-roadmap.md)
+**[RPG engineering case study](case-studies/forsaken.md)** · [BLACK FORGE](projects/forsaken/black-forge.md) · [Dynamic world and lighting](projects/forsaken/dynamic-world-systems.md) · [PIPELINE 4.0](projects/forsaken/pipeline-4.md)
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
@@ -62,6 +62,7 @@ I wanted changes made in the workshop to affect how a car drives. The custom Lua
 
 ## Latest development updates
 
+- **December 17 · FORSAKEN:** I kept C.1.7 as my confirmed local baseline while preparing the BLACK WORLD installer recovery. [Read what passed and what is pending](projects/forsaken/verification-and-roadmap.md#december-17-baseline-and-update-status).
 - **December 17 · WIZZARD4S:** I separated a responsive local run from a failing automated shutdown. [See the health sample and open test gates](projects/wizzard4s/runtime-verification.md#december-17-health-observation).
 - **December 17 · FORSAKEN:** I shared a closer look at equipment interactions in [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM).
 - **December 16 · WARSAW RACING:** I released the [Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk), featuring the showroom and purchasing UI.

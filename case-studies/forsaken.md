@@ -1,49 +1,41 @@
-# FORSAKEN
+# FORSAKEN: building a dark fantasy RPG and keeping its builds recoverable
 
-I'm developing FORSAKEN as a third-person dark fantasy RPG for Windows in Godot .NET. I started with a boss encounter and expanded into city navigation, NPC dialogue, and item systems. [Read the equipment and world development log](../projects/forsaken/equipment-and-world-evolution.md) for version history and what is still awaiting runtime verification.
+**Godot .NET / C# · Blender · Vulkan Forward+ · Windows PC · Pre-alpha**
 
-[Citizens and navigation](../projects/forsaken/npc-systems.md) · [RPG item architecture](../projects/forsaken/rpg-item-systems.md) · [Performance engineering](../projects/forsaken/performance-engineering.md)
+I started with a character and a boss fight. Once a swing had to follow the blade on screen and the player had to carry equipment and state between locations, the work stopped being just an encounter. I had to design the rules, connect them to animation and art, and find a way to update the game without breaking my last working build.
 
-**Original third-person dark fantasy action RPG · Godot .NET / C# · Windows PC**  
-**WIZZARD Interactive · Pre-alpha**
+[Watch the Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Engineering index](../projects/forsaken/README.md) · [PIPELINE 4.0 case study](../projects/forsaken/pipeline-4.md)
 
-Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Frost Warden in Blackmere’s frozen citadel. In FORSAKEN, a committed attack carries through its swing, a well-timed defense can change the exchange, and the animated blade determines what the swing can actually touch. The encounter’s camera, sound and effects respond to events in the scene, from entering the arena to defeating the boss and returning to the hub.
+[<img src="../assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="FORSAKEN gameplay: Frost Warden phase two, ability bars, and blue ground telegraph" width="640">](https://youtu.be/r5luXX3pOuk)
+
+*Actual gameplay from an earlier development recording. It is not a BLACK WORLD HF2 capture. The recorded fight reaches all three phases and ends in a victory with 20 HP.*
 
 ## Engineering highlights
 
-**Make the next input count without cutting an attack short.** The combat state machine controls windup, active hit windows and recovery. A bounded input queue and one pending action keep the next move available; stamina, cooldowns and timing are checked again before it fires. Within the hit window, physics queries sweep between consecutive positions of the blade after skeletal and grip corrections. Per-attack tracking prevents duplicate damage from overlapping samples. [See the combat pipeline](../projects/forsaken/gameplay-systems.md#final-pose-weapon-contact).
-
-**Build an encounter that earns its cinematic payoff.** Four player abilities let the player close distance, sweep nearby targets, break a frontal guard or send a projectile. The Frost Warden escalates through three health-driven phases and five special abilities; its tactical controller considers distance, defense, recovery and stamina. Arena entry hands off to an in-engine introduction, then returns control. Victory records the result and offers an encounter restart or a return to Ashenhold. [Meet the Frost Warden](../projects/forsaken/gameplay-systems.md#frost-warden).
-
-**Make the hub expandable and the build recoverable.** Ashenhold is the future capital hub, Ashenwild is an exploration region, and Blackmere houses the encounter. The location registry supports asynchronous Waygate travel and validated arrivals. The city kit combines 56 reusable modules and 13 building archetypes with PBR materials, hinged doors and accessible ground-floor geometry. The original knight and Warden use documented 26-bone rigs with 40 embedded clips per character GLB. A separate PowerShell pipeline validates patch manifests and rolls back a failed update. [World architecture](../projects/forsaken/world-architecture.md) · [Character modeling, rigging and GLB](../projects/forsaken/technical-art.md#character-modeling-rigging--glb-animation) · [Materials and modular geometry](../projects/forsaken/technical-art.md#environment-materials-and-reusable-geometry) · [Patch pipeline](../projects/forsaken/development-infrastructure.md).
+| Design problem | What I worked on | What the evidence supports |
+| --- | --- | --- |
+| Combat should respond without canceling a committed swing | Buffer the next action, check stamina and cooldowns again before executing, and sweep the blade between sampled final animation poses. Deduplicate hits within an attack. | The recording shows telegraphs, abilities, and an encounter victory. It doesn't independently verify individual hit rules or every animation. [C# combat](../projects/forsaken/gameplay-systems.md#final-pose-weapon-contact) |
+| The camera and armor need to follow the player, not fight them | Use collision-aware third-person distance, improve walk/run/sprint transitions and foot contact, and fit equipment and cloth to the character's rig. | A 26-bone rig and attachment/weight revisions are documented. Exact fit, movement quality and occlusion still need wider testing. [Motion and technical art](../projects/forsaken/technical-art.md) |
+| Equipment should be understandable before a purchase | Design a 15-slot character loadout, separate ownership from presentation, and let the player inspect and try on 3D items without committing a transaction. | Equipment and merchant clips show local interactions. They don't demonstrate every item, a completed purchase, or persistence after restart. [RPG systems](../projects/forsaken/rpg-item-systems.md) · [BLACK FORGE](../projects/forsaken/black-forge.md) |
+| Three regions need to share a world clock without looking the same | Develop Ashenhold, Ashenwild, and Blackmere around Waygate travel, then separate time of day, weather, local GI, and rendering profiles. | Earlier local travel and scene captures establish specific interactions. The reported clock and weather features still need visual and performance validation across regions. [Dynamic world](../projects/forsaken/dynamic-world-systems.md) |
+| A bad update must not erase a usable build | Validate the baseline and delta by hash, reuse imports and C# builds when inputs allow it, and keep stage-level diagnostics and rollback. | A recorded C.1.5 failure was followed by restoration of the 4,164-file C.1.4 baseline. This does not certify the current HF2 installer. [PIPELINE 4.0](../projects/forsaken/pipeline-4.md) |
 
 ## Selected visual evidence
 
-**Frost Warden in play:** [Full three-phase fight](https://youtu.be/r5luXX3pOuk) · [20 HP highlight from the same run](https://www.youtube.com/shorts/4gOMYCCvqSc). The recording demonstrates the three visible phase states, fire and frost effects, sword combat, attack telegraphs and the combat HUD through a completed victory. The implementation’s hit sampling and decision logic are explained above; the clip is not a test of those internals or evidence of any later build’s acceptance.
+![Development gameplay of Ashenhold's market, stalls and timber buildings](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
 
-**Watch the development footage:** [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [Video scope and supporting notes](../projects/forsaken/visual-showcase.md#gameplay-videos).
+*Earlier in-engine Ashenhold capture. It shows the city at player scale, not acceptance of the later capital rebuild.*
 
-![Timber and stone storefronts, street stalls and lanterns in Ashenhold’s commercial district](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
-
-**World construction.** The commercial street shows how paving, stalls and repeated architectural pieces meet at player scale. [World and environment design](../projects/forsaken/world-architecture.md) · [Environment and character technical art](../projects/forsaken/technical-art.md).
-
-![Frost Warden Phase 2 with player and boss health bars, ability cooldowns and a blue ground telegraph](../assets/evidence/forsaken/forsaken-frost-warden-phase-2.png)
-
-**Combat presentation.** Frozen Wrath shows the boss phase, a visible ground telegraph and ability cooldowns together. [Gameplay systems](../projects/forsaken/gameplay-systems.md) · [All eight development captures](../projects/forsaken/visual-showcase.md). Capture date December 12, 2026; exact build not confirmed. These stills do not independently verify combat mechanics or performance.
-
-## Evidence and contribution
-
-I direct the game, set gameplay and acceptance criteria, integrate changes, and review local builds. The project uses AI-assisted engineering and procedural asset production. The development inventory describes the work integrated into the game, not sole manual authorship of every asset or line.
-
-Earlier owner gameplay showed the three-location Waygate loop on v0.5.0A.2 + HF1. A v0.5.0B.2 owner review documents travel between Ashenhold and Blackmere and a preliminary look at the new materials. The [verification ledger and RPG roadmap](../projects/forsaken/verification-and-roadmap.md) separate those runs from the documented inventory, incomplete progression systems and open acceptance checks. No new runtime run was performed for this portfolio update. FORSAKEN is unreleased.
-
-The game source, assets and unapproved recordings remain private. For public C# code and reproducible test evidence, inspect the independently built [WIZZARD Combat Framework](../engineering-samples/wizzard-combat-framework/README.md).
-
-[Explore the FORSAKEN engineering notes](../projects/forsaken/README.md)
-
+[Frost Warden](https://youtu.be/r5luXX3pOuk) · [Equipment V4](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Weapon merchant](https://youtu.be/6Cz6QfX5p_A) · [Recording and screenshot notes](../projects/forsaken/visual-showcase.md)
 
 ## From boss prototype to RPG architecture
 
-Selected city activities and dialogue are owner observations scoped to C.1 HF1. The C.1.1 audit describes an additional weapon merchant, item identity across purchase, equip, drop and pickup, and a revision-checked local ownership ledger. The candidate encountered a failed update and rollback on the owner machine, so these are source-level results, not gameplay acceptance. B.6 performance measurements predate these NPC and item stages.
+I took the project from an encounter prototype through BLACK FORGE equipment, a three-region world, Forward+ lighting, time of day and weather, and a transactional update workflow. The December history reports **three equipment families, 24 armor elements, 15 jewelry elements, 39 icons, and 60 mesh identities**. It also reports an earlier BLACK WORLD package with **71 new meshes** and a **4,421-file** managed target. Identities, variants, item definitions, managed files, and source code aren't interchangeable measures.
 
-The supplied technical audit reports reconstructing the B.1 HF3 baseline and ten successive packages through C.1.1, with no detected manifest hash mismatches. This portfolio review did not rerun that reconstruction. The [evidence ledger](../projects/forsaken/verification-and-roadmap.md) records the version-scoped inventory and what has not been validated.
+[Full development chronology](../projects/forsaken/equipment-and-world-evolution.md#development-chronology) · [Asset accounting](../projects/forsaken/black-forge.md) · [Verification ledger](../projects/forsaken/verification-and-roadmap.md)
+
+## Evidence and contribution
+
+I direct the game, set gameplay and acceptance criteria, integrate changes, and review local builds. I use AI-assisted engineering and procedural asset production where documented; these inventories aren't claims of sole manual authorship. This portfolio doesn't distribute the game source, art assets, or private logs.
+
+**Current state, December 17:** ETERNAL DARKNESS (0.5.0C.1.7) is the last confirmed local baseline. BLACK WORLD HF2 (0.5.0C.1.7.1) was prepared after ZIP-path validation blocked the previous attempt. Installation, import/build, and gameplay acceptance are pending for that update. Stable 60 FPS, photorealism, production readiness, and a Steam release are not established. My next gate is to install on that exact baseline, verify the target manifest, then test native gameplay separately.

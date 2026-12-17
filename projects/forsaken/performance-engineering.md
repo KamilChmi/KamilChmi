@@ -23,3 +23,9 @@ These are owner-run measurements reported in the supplied technical audit. The r
 ## Measurement design
 
 The tooling provides a five-second quick check and a 60-second benchmark with warm-up, frame-time percentiles, draw-call sampling, adapter and renderer metadata, and selected memory and managed-runtime counters. The synthetic population check exercises animation at 0–100 characters, not 100 autonomous, navigation-enabled production NPCs.
+
+## Forward+, CPU and GPU budgets
+
+I use MultiMesh for repeated vegetation, shared materials, visibility ranges, bounded shadow casters, shorter shadow ranges, and lower shader sample counts. Texture/material lookup and runtime asset caches aim to reduce repeated CPU-side work. Forward+ adds lighting features but does not make them free: TAA, SSAO, SSIL, probes, weather and VoxelGI need separate review on representative scenes. Selective GI generation primarily reduces developer update time, not measured in-game frame time. [Graphics and regional lighting](dynamic-world-systems.md) · [Bake reuse](pipeline-4.md).
+
+The December history includes FPS and low-percentile readings from different recordings and conditions. I don't average them together or claim a build-to-build speedup. Stable 60 FPS at 1080p on the RTX 4050 Laptop GPU remains a target, not achieved evidence.

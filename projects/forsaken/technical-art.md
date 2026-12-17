@@ -48,3 +48,7 @@ Python tooling supports asset generation, inventory and validation. Exports are 
 Skeletal tracks use quaternion interpolation and blending; foot placement anchors contact in world space with pelvis correction. Ground IK and two-handed grip corrections feed the final pose used by physics-synchronized blade sampling. The cloak presentation uses a shader. Procedural animation is not motion capture.
 
 The NPC library uses documented 26-bone rigs with 24 clips each, separate from the earlier Knight/Warden assets. The C.1.1 candidate documents 14 redesigned NPC models (678,434 triangles across the library, six shared 2048² PBR atlas maps), and six new weapon-and-sheath pairs (17,472 triangles). These are version-specific audit counts; assets combine procedural and AI-assisted production, review and manual integration. Runtime and artistic acceptance remain pending. [City inventory](world-architecture.md) · [Item attachment and weapon parameters](rpg-item-systems.md)
+
+## BLACK FORGE asset accounting
+
+I use a 26-bone rig as a fitting contract. A mesh identity, variant, item entry, icon, UV/material variant, and generated Godot import are different things. The reported **60 mesh identities** cover a library and do not imply sole manual authorship. The **24 armor elements, 15 jewelry elements and 39 icons** describe separate asset types. For shoulders and cloaks I iterate on geometry, attachment offsets and weights rather than masking clipping in a showcase. [BLACK FORGE scope and footage](black-forge.md).

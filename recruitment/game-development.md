@@ -15,7 +15,7 @@ I work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native
 
 **Review by role:**
 
-- **Gameplay / systems programmer:** [FORSAKEN combat](../projects/forsaken/gameplay-systems.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
+- **Gameplay / systems programmer:** [FORSAKEN RPG case study](../case-studies/forsaken.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
 - **Native / technical game developer:** [WIZZARD4S case study](../case-studies/wizzard4s.md) · [GPU resource decisions](../projects/wizzard4s/gpu-resource-management.md) · [Runtime verification](../projects/wizzard4s/runtime-verification.md).
 - **Game UI/UX:** [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Start with one HUD component](#game-uiux).
 - **3D Artist / Technical Artist:** [3D asset portfolio](../services/technical-art.md) · [Characters, weapons and environments](#3d-modeling--technical-art).
@@ -83,7 +83,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 <a name="game-tools-and-development-infrastructure"></a>
 
-[DevStudio world editor](../projects/sosnowiec-rpg/devstudio-world-editor.md) · [FORSAKEN patch tooling](../projects/forsaken/development-infrastructure.md) · [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md). Compare scene revisions, validated incremental delivery and native build diagnostics.
+[DevStudio world editor](../projects/sosnowiec-rpg/devstudio-world-editor.md) · [FORSAKEN PIPELINE 4.0](../projects/forsaken/pipeline-4.md) · [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md). Compare scene revisions, validated incremental delivery and native build diagnostics.
 
 **More direct evidence:** [FORSAKEN](../case-studies/forsaken.md) · [Vehicle physics](../projects/warsaw-racing/vehicle-physics.md) · [Asset pipeline](../projects/sosnowiec-rpg/technical-art.md) · [Persistent vehicles](../projects/sosnowiec-rpg/vehicle-systems.md)
 

@@ -2,7 +2,7 @@
 
 [Project notes](README.md) · [Gameplay evidence](visual-showcase.md#gameplay-videos) · [Development infrastructure](development-infrastructure.md)
 
-FORSAKEN is a Windows PC pre-alpha RPG in Godot .NET/C#. Steam is the distribution target, not a release. The latest reported package is 0.5.0C.1.5.1.1; the installed manifest and full runtime acceptance are unconfirmed. Milestones below come from separate reports and should not be read as a single accepted build.
+FORSAKEN is a Windows PC pre-alpha RPG in Godot .NET/C#. Steam is the distribution target, not a release. The latest confirmed local baseline is C.1.7 ETERNAL DARKNESS. C.1.7.1 BLACK WORLD HF2 is prepared, not accepted. The C.1.5.1.1 material below is historical. Milestones below come from separate reports and should not be read as a single accepted build.
 
 
 ![Player in Ashenhold’s stone market with lit stalls and the in-game HUD](../../assets/evidence/forsaken/forsaken-ashenhold-lighting-review.webp)
@@ -11,7 +11,7 @@ FORSAKEN is a Windows PC pre-alpha RPG in Godot .NET/C#. Steam is the distributi
 
 ## Equipment and item systems
 
-The inventory work adds drag-and-drop, sorting, six bags, a larger character panel, 3D equipment previews, and stat comparisons. The item system separates ownership from visual equipment attachment and prepares save migration; the footage does not establish migration or persistence. BLACK FORGE IV–VII develops Ironbound, Ashen Vanguard, and Obsidian Sovereign armor families, helmets, shoulders, cloaks, and jewelry. The reported inventory includes 24 armor items, 15 jewelry items, 39 icons, and a 60-model library compatible with the 26-bone rig. The library includes variants and generated assets, not 60 unique hand-modeled meshes. The workflow includes Blender, steel/leather/fabric PBR materials, high-to-low detail projection, and skeletal fitting.
+The inventory work adds drag-and-drop, sorting, six bags, a larger character panel, 3D equipment previews, and stat comparisons. The item system separates ownership from visual equipment attachment and prepares save migration; the footage does not establish migration or persistence. BLACK FORGE IV–VII develops Ironbound, Ashen Vanguard, and Obsidian Sovereign armor families, helmets, shoulders, cloaks, and jewelry. The reported inventory includes 24 armor items, 15 jewelry items, 39 icons, and a library with 60 mesh identities compatible with the 26-bone rig. The library includes variants and generated assets, not 60 unique hand-modeled meshes. The workflow includes Blender, steel/leather/fabric PBR materials, high-to-low detail projection, and skeletal fitting.
 
 THE FINAL FORGE connects a rebuilt merchant and physical trading station to seven reported displayed equipment models, inspection, rotating and zoomable previews, character fitting, and cached equipment assets. The Showcase camera adds orbit, FOV, and HUD controls. Public shop footage shows browsing and stats, not completed purchases. [Item engineering](rpg-item-systems.md) · [Technical art](technical-art.md)
 
@@ -34,3 +34,16 @@ LIGHTING REBORN I and II revise 58 light sources and 30 lit interiors, add six l
 ## Scoped performance work
 
 The reported MultiMesh pass reduced rendering objects from 206 to 125 in its affected scope (39.3%); the affected facade shader dropped from 7 to 4 texture samples (42.9%). Further work adjusts LOD and 76 visibility ranges, disables shadow casting on 58 decorative objects, and tunes shadow distances, active lights, and reflection-probe updates. These counts do not imply the same gain in FPS. The reported target manifest grew from 3,269 to 4,164 entries (+895), including generated assets, variants and tooling, not 895 separately modeled or verified installed assets. [Version-scoped performance](performance-engineering.md)
+
+## Development chronology
+
+| Milestone | What I worked on | Where to inspect it |
+| --- | --- | --- |
+| A/B foundations | Third-person control and camera, state-driven C# combat, boss behavior, regional travel, and early patch tools. | [Gameplay](gameplay-systems.md) · [World](world-architecture.md) |
+| BLACK FORGE I–III | Shape a gear library around the character with PBR, rigging, and attachment fitting. | [Technical art](technical-art.md) |
+| BLACK FORGE IV–VII | Define original families and icons; refine fit, geometry and materials; add merchant display, inspection, and non-committing try-on. | [BLACK FORGE](black-forge.md) · [Items](rpg-item-systems.md) |
+| REALISM and Graphics Revolution | Locomotion, camera spherecast, collision proxies, terrain revisions, and Forward+ integration. | [Gameplay](gameplay-systems.md) · [Dynamic world](dynamic-world-systems.md) |
+| C.1.4–C.1.5 and Lighting Reborn | Expand architecture and environments; revise character/armor integration, lighting profiles, sky, and VoxelGI. Separate failed installs and rollback from graphics changes. | [PIPELINE 4.0](pipeline-4.md) · [Verification](verification-and-roadmap.md) |
+| WORLD SOUL through C.1.6.3 | Add the world clock, region-aware weather, wet surfaces, lightning, capital architecture, and persistent update tooling. | [Time and weather](dynamic-world-systems.md) · [Build engineering](pipeline-4.md) |
+| C.1.7 ETERNAL DARKNESS | Integrate the world and atmosphere pass. I reviewed an actual local night-city recording; it isn't a complete acceptance test. | [Evidence ledger](verification-and-roadmap.md#december-17-baseline-and-update-status) |
+| C.1.7.1 BLACK WORLD HF2 | Prepare the next architectural update and installer recovery. Original package inspection found 71 new OBJ meshes and the target manifest reports 4,421 managed files. | [Preflight and recovery](pipeline-4.md#where-recovery-mattered). Install pending. |
