@@ -1,11 +1,11 @@
 # FORSAKEN
 
-**Original standalone action RPG for Windows PC, in pre-alpha.** The Godot .NET/C# project expanded beyond the boss encounter into city navigation, citizens, dialogue and an initial item economy. C.1 HF1 and C.1.1 remain historical milestones. **Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Later equipment and world case study](../projects/forsaken/equipment-and-world-evolution.md).
+I'm developing FORSAKEN as a third-person dark fantasy RPG for Windows in Godot .NET. I started with a boss encounter and expanded into city navigation, NPC dialogue, and item systems. [Read the equipment and world development log](../projects/forsaken/equipment-and-world-evolution.md) for version history and what is still awaiting runtime verification.
 
 [Citizens and navigation](../projects/forsaken/npc-systems.md) · [RPG item architecture](../projects/forsaken/rpg-item-systems.md) · [Performance engineering](../projects/forsaken/performance-engineering.md)
 
 **Original third-person dark fantasy action RPG · Godot .NET / C# · Windows PC**  
-**WIZZARD Interactive · In development · Documented baseline: v0.5.0B.2 ASTRA**
+**WIZZARD Interactive · Pre-alpha**
 
 Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Frost Warden in Blackmere’s frozen citadel. In FORSAKEN, a committed attack carries through its swing, a well-timed defense can change the exchange, and the animated blade determines what the swing can actually touch. The encounter’s camera, sound and effects respond to events in the scene, from entering the arena to defeating the boss and returning to the hub.
 
@@ -33,7 +33,7 @@ Leave the sanctuary of Ashenhold, cross the Ashenwild Outskirts, and face the Fr
 
 ## Evidence and contribution
 
-Kamil Chmielowski directs the game, sets gameplay and acceptance criteria, integrates changes and reviews local builds. The project uses AI-assisted engineering and procedural asset production. The development inventory describes the work integrated into the game, not sole manual authorship of every asset or line.
+I direct the game, set gameplay and acceptance criteria, integrate changes, and review local builds. The project uses AI-assisted engineering and procedural asset production. The development inventory describes the work integrated into the game, not sole manual authorship of every asset or line.
 
 Earlier owner gameplay showed the three-location Waygate loop on v0.5.0A.2 + HF1. A v0.5.0B.2 owner review documents travel between Ashenhold and Blackmere and a preliminary look at the new materials. The [verification ledger and RPG roadmap](../projects/forsaken/verification-and-roadmap.md) separate those runs from the documented inventory, incomplete progression systems and open acceptance checks. No new runtime run was performed for this portfolio update. FORSAKEN is unreleased.
 
@@ -41,7 +41,6 @@ The game source, assets and unapproved recordings remain private. For public C# 
 
 [Explore the FORSAKEN engineering notes](../projects/forsaken/README.md)
 
-**Working on something similar?** [C# gameplay or Godot integration help](../services/game-development.md#gameplay-systems-in-c-and-godot) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)
 
 ## From boss prototype to RPG architecture
 

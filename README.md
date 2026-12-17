@@ -1,27 +1,18 @@
 # Kamil Chmielowski
 
-**Game Developer & Technical Generalist**
-WIZZARD Interactive | CHM Web Studio
+**Game programmer and founder of WIZZARD Interactive**
 
-Poland · Programming since 2020 · Available for paid international remote work
+I build, integrate, and debug gameplay systems in C++, C#, Lua, and Luau. My work spans combat in Godot .NET, vehicle systems in Roblox Studio, and a native DirectX 12 client for a legacy MMORPG. I'm available for paid remote GameDev work and collaborate in written English.
 
-I design, integrate and debug gameplay systems in C#, Lua and C++, including combat, physical interactions, game UI and engine tooling. I lead technical development on Imperial Roleplay and take on scoped features, technical art integration and longer-term collaboration. I work asynchronously in written English.
+**[Watch gameplay](https://www.youtube.com/@wizzardinteractive)** · **[Inspect my public engineering samples](#engineering-samples)** · **[Email me](mailto:chmielowskikamil7@gmail.com)**
 
-**[GameDev portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/)** · **[Recruitment](recruitment/game-development.md)** · **[YouTube](https://www.youtube.com/@WizzardInteractive)** · **[Contact](#contact)**
+- **[WIZZARD4S](#wizzard4s):** I reached Iberia and moved my character in the developing C++/DX12 client, offline. The migration is still in progress.
+- **[FORSAKEN](#forsaken):** I'm developing a Godot action RPG. [Watch the three-phase Frost Warden encounter](https://youtu.be/r5luXX3pOuk) from arena entry to victory.
+- **[WARSAW RACING](#warsaw-racing):** I'm developing vehicle handling, workshop tuning, and a custom purchasing interface. [Watch the workshop flow](https://youtu.be/z03YUEdWXWU?t=131).
 
-## Explore My Work in 60 Seconds
+[Recruitment and availability](recruitment/game-development.md) · [Playable portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Development log](development-log/README.md)
 
-- **Original game:** [FORSAKEN](#forsaken) · Third-person Godot/C# action RPG. [Watch the three-phase Frost Warden fight](https://youtu.be/r5luXX3pOuk).
-- **Native engine work:** [WIZZARD4S](#wizzard4s) · Legacy C++ modernization with [first offline DirectX 12 gameplay](projects/wizzard4s/dx12-local-world.md).
-- **Physical gameplay systems:** [Imperial Fire Department](#imperial-fire-department) · Rescue interactions, equipment handling and recovery. [Read the case study](case-studies/emergency-response.md).
-- **Public code:** [C# combat state machine](engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state and reservations](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [All three samples and CI](#engineering-samples).
-- **Gameplay recordings:** [WIZZARD Interactive on YouTube](https://www.youtube.com/@WizzardInteractive) · [FORSAKEN video evidence](projects/forsaken/visual-showcase.md#gameplay-videos) · [WARSAW RACING gameplay chapters](projects/warsaw-racing/gameplay-showcase.md#chapter-guide).
-- **3D & technical art:** [Character, weapon and environment work](services/technical-art.md).
-- **Hire me:** [Start with a small paid assignment](services/game-development.md#how-we-work-together) · [Contact directly](#contact).
-
-[All featured projects](#game-development) · [Development log](development-log/README.md) · [Technical expertise](#technical-expertise) · [Web development portfolio](https://chmwebstudio.pl/)
-
-**Engineering evidence:** Three public samples, **142 distinct automated cases**. The C# and Lua game frameworks account for **132** cases tested on both Windows and Linux; the TypeScript sample adds **10** business-rule cases. [Source, CI and what each run verifies](#engineering-samples).
+<a name="explore-my-work-in-60-seconds"></a>
 
 ## Game development
 
@@ -29,26 +20,17 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 **Godot .NET / C# · Original third-person dark fantasy action RPG in development**
 
-**Later development reports:** Equipment and merchant workflows, BLACK FORGE armor, HUMAN MOTION, Forward+/Vulkan rendering, and the Ashenhold, Ashenwild, and Blackmere passes are documented through reported package 0.5.0C.1.5.1.1. Installation and full runtime acceptance are not implied. [Read the equipment and world update](projects/forsaken/equipment-and-world-evolution.md).
+I develop the combat, equipment, and world systems for FORSAKEN. I wanted queued inputs to remain responsive without letting players cancel a committed swing. The combat system buffers input, checks stamina and cooldowns before executing, and samples blade contact from the animated pose.
 
-- Combat combines attack commitment, buffered input, stamina, cooldowns and directional defence with weapon contact sampled from the animated pose.
-- Modular environments, interactive buildings and PBR materials connect Ashenhold, Ashenwild and Blackmere. The project documents asynchronous world travel and a recoverable patch pipeline.
-- Character rigs and animation feed a multi-phase Frost Warden encounter with combat HUD, cooldowns and telegraphs.
+[<img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="FORSAKEN gameplay: Frost Warden phase two, ability cooldowns and a ground attack telegraph" width="640">](https://youtu.be/r5luXX3pOuk)
 
-[<img src="assets/evidence/forsaken/forsaken-frost-warden-cover.jpg" alt="FIRE VS FROST promotional artwork for the recorded Frost Warden encounter" width="540">](https://youtu.be/r5luXX3pOuk)
-
-*Promotional cover, not an in-game frame.* [Full boss fight](https://youtu.be/r5luXX3pOuk) shows all three phases and a victory with **20 HP** remaining. [Watch the Short](https://www.youtube.com/shorts/4gOMYCCvqSc) for highlights from the same run.
-
-<a href="projects/forsaken/visual-showcase.md#a-world-building--environment-design"><img src="assets/evidence/forsaken/forsaken-ashenhold-market.png" alt="Timber-and-stone shops and market stalls in Ashenhold" width="46%"></a>
-<a href="projects/forsaken/visual-showcase.md#d-gameplay--boss-encounters"><img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="Frost Warden Phase 2 with boss health, player abilities and a blue ground telegraph" width="46%"></a>
-
-*Development captures: Ashenhold’s market and Frost Warden Phase 2. They show in-engine presentation, not an independently tested build.*
+[Watch the full encounter](https://youtu.be/r5luXX3pOuk). The recording shows all three phases and a victory with **20 HP** remaining. It does not verify the hit-detection internals or acceptance of later builds.
 
 [Visual showcase](projects/forsaken/visual-showcase.md) · [Case study](case-studies/forsaken.md) · [Gameplay](projects/forsaken/gameplay-systems.md) · [World architecture](projects/forsaken/world-architecture.md) · [Technical art](projects/forsaken/technical-art.md) · [Patch delivery](projects/forsaken/development-infrastructure.md) · [Project documentation](projects/forsaken/README.md)
 
-**Watch:** [Full Equipment Showcase](https://youtu.be/uy2NXfcoZ8c) · [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
+**Watch:** [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
 
-**Version-scoped engineering evidence:** C.1 HF1 was owner-launched with selected NPC and dialogue interactions. C.1.1 was an earlier delivered RPG item candidate; its own install and rollback limits remain in the historical record. [NPCs and navigation](projects/forsaken/npc-systems.md) · [Items and local persistence](projects/forsaken/rpg-item-systems.md) · [Version-scoped B.6 performance](projects/forsaken/performance-engineering.md).
+[Equipment and world development](projects/forsaken/equipment-and-world-evolution.md) · [Historical milestones and test scope](projects/forsaken/verification-and-roadmap.md)
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
@@ -56,28 +38,19 @@ I design, integrate and debug gameplay systems in C#, Lua and C++, including com
 
 **C++ / Win32 / Direct3D 9 and 12 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
 
-**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [Read the DX12 milestone](projects/wizzard4s/dx12-local-world.md).
+I work on the legacy build, renderer integration, and crash diagnosis. In the first verified native DX12 offline milestone, I entered Iberia and moved my character. WorldSmoke and WorldStability passed on that build. Full rendering parity, multiplayer, and production readiness are not established.
 
-- Resolve legacy dependencies, produce matching EXE/PDB artifacts and trace native crashes. Instrument frame phases separately from evaluating performance.
-- Integrate a seven-service local stack through SQL Server and ODBC, with incremental builds and recoverable deployment.
+[<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="WIZZARD4S development gameplay: moving a character through Iberia in the offline native DirectX 12 client" width="640">](projects/wizzard4s/dx12-local-world.md)
 
-[Case study and recorded local world entry](case-studies/wizzard4s.md) · [Crash investigation](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md). Recorded entry is a scoped milestone, not proof of a later deployment or measured performance improvement.
+[Offline DX12 evidence](projects/wizzard4s/dx12-local-world.md) · [Technical case study](case-studies/wizzard4s.md) · [Crash diagnosis](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md)
 
-**00.8.8 evidence:** Local world entry is owner-observed. The measured billboard phase fell from 89.301 to 18.764 ms, while overall CPU-side Present remained at **4.70 FPS**. [Recalculated benchmark](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Recorded incremental builds](projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds).
-
-**Engine Modernization — Historical Gameplay Evidence**
-
-This early local recording shows the legacy client rendering its world and HUD, with visible stutter and uneven motion. Some optimization work had already taken place; the exact client revision is unconfirmed. The recording is separate from the benchmark above.
-
-[<img src="assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="540">](https://youtu.be/N_75ZfVTP1o)
-
-*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
-
-[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](projects/wizzard4s/modernization-journey.md)
+I also measured an earlier **Direct3D 9** build: the mean billboard CPU phase dropped from **89.301 to 18.764 ms** across two local traces. The later trace averaged **4.70 successful Present events/sec**. This wasn't a controlled benchmark or a DX12 performance result. [Trace methodology and limits](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Historical footage](https://youtu.be/N_75ZfVTP1o)
 
 ### IMPERIAL FIRE DEPARTMENT
 
 **FiveM / CfxLua / NUI · Recorded local solo gameplay; separate private source audit**
+
+I led the integration of the rescue flow at [Imperial Roleplay](experience/imperial-roleplay.md), from vehicle stabilization to hospital handover. The recorded run is solo, not a multiplayer acceptance test.
 
 - Retrieve equipment, stabilize a wreck and extract the patient. Animation and vehicle-local anchors keep physical actions aligned.
 - Keep the same patient through stretcher transport, ambulance loading and hospital handover. Server-controlled progression waits for observed transfers; contextual UI and recovery paths handle interruptions.
@@ -90,18 +63,11 @@ This early local recording shows the legacy client rendering its world and HUD, 
 
 **Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
 
-**04.2.1 development reports:** The original showroom and two-bay tuning workshop extend the driving loop. MERIDIAN adds an urban complex with parking, elevators and a valet prototype. The historical CP10 audit and later implementation reports are separate evidence. [See the automotive world](projects/warsaw-racing/automotive-world.md).
+I wanted changes made in the workshop to affect how a car drives. The custom Luau handling layer calculates steering and tire forces; Roblox integrates the resulting motion. The recorded tuning showcase shows part installation followed by a drive. It does not verify purchase persistence after a restart.
 
-- Ackermann steering, drivetrain torque, suspension and ground contact feed a surface-aware tire model. Tuning and damage affect handling.
-- Race state uses directional checkpoints and drift scoring. Scripted rivals drive through the same simulation path.
+[<img src="assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING development capture inside the original Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
 
-The December 12 local showcase follows vehicle switching, city telemetry, a physical workshop visit and post-installation driving with drift effects. The separate CP10 audit documents the handling model, racing logic and server-side workshop checks.
-
-[<img src="assets/evidence/warsaw-racing/warsaw-racing-showcase-cover.webp" alt="AI-generated WARSAW RACING promotional artwork: blue sedan drifting, with workshop UI and vehicle telemetry" width="540">](https://youtu.be/z03YUEdWXWU)
-
-*Promotional artwork inspired by the project. Watch the actual recorded gameplay below.* AI-generated cover, not an in-engine screenshot.
-
-[**Watch the 3:05 Gameplay & Tuning Showcase**](https://youtu.be/z03YUEdWXWU) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
+[Watch Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Watch the tuning flow](https://youtu.be/z03YUEdWXWU?t=131) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
 
 [Case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md) · [Race systems and rivals](projects/warsaw-racing/racing-systems.md)
 
@@ -111,8 +77,7 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 
 **FiveM NUI / Lua / web UI · Interactive standalone browser exhibit**
 
-- Separate game state and incoming telemetry messages from instrument and warning states.
-- Show speed, RPM, gears and fuel against changing vehicle state. The browser exhibit is not the private in-game integration.
+I worked on the NUI integration and driver feedback, keeping telemetry messages separate from what the instruments display. The browser exhibit is an independent demo, not the private in-game HUD.
 
 [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Case study](case-studies/vehicle-hud.md)
 
@@ -129,8 +94,7 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 
 **TypeScript / React / SVG · Playable browser driving simulation**
 
-- Generate vehicle geometry procedurally. Transform, clip against five frustum planes, project, cull and depth-sort it before rendering.
-- Simulate independent traffic and connect the driving state to live instruments.
+I built a camera-space clipping pipeline for procedural vehicle geometry after close traffic exposed broken surfaces in the earlier sprite-based approach. The playable demo pairs independent traffic with live driving instruments.
 
 [Play via the portfolio homepage](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Rendering comparison](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/chm-drive) · [Case study](case-studies/wizzard-drive.md)
 
@@ -154,6 +118,8 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 
 ## Engineering samples
 
+[Two code walkthroughs: buffered combat input and stale interaction requests](recruitment/engineering-walkthroughs.md)
+
 <a name="engineering-work-you-can-inspect"></a>
 
 ### Reproduce the results
@@ -166,9 +132,7 @@ The December 12 local showcase follows vehicle switching, city telemetry, a phys
 
 - **WIZZARD Physical Interaction Framework:** [Core rules](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [Server service](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/server/service.lua) · [Client snapshots](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/client/sync.lua) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Protocol](engineering-samples/wizzard-physical-interaction-framework/docs/PROTOCOL.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [CI: 99 cases per OS](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) · [Install](engineering-samples/wizzard-physical-interaction-framework/docs/INSTALL.md)
 
-- **Hotel Booking Core:** [Setup and scope](engineering-samples/hotel-booking-core/README.md) · [TypeScript source](engineering-samples/hotel-booking-core/src/booking-core.ts) · [CI: 10 cases](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956). Booking validation and deterministic business rules, not a game.
-
-Hosted tests are distinct from the Godot headless check, the owner’s Windows recording and live FiveM multiplayer acceptance. I use AI-assisted implementation and procedural production where documented, alongside technical direction, source review, integration, debugging and hands-on testing. [Evidence, contributions and limitations](recruitment/technical-skills.md#reading-the-evidence)
+The two GameDev samples cover **132 distinct automated cases** tested on Windows and Linux. Hosted tests are distinct from the Godot headless check, the local Windows recording, and live FiveM multiplayer acceptance. I use AI-assisted implementation and procedural production where documented, alongside technical direction, source review, integration, debugging and hands-on testing. [Evidence, contributions and limitations](recruitment/technical-skills.md#reading-the-evidence)
 
 <a name="how-i-can-help-your-game"></a>
 <a name="game-ui-and-technical-art"></a>
@@ -177,7 +141,7 @@ Hosted tests are distinct from the Godot headless check, the owner’s Windows r
 ## Technical expertise
 
 1. **[Gameplay Programming](services/game-development.md):** C#, Godot, combat, AI and physical interactions. [FORSAKEN gameplay](projects/forsaken/gameplay-systems.md)
-2. **[Native Engine & Systems Engineering](case-studies/wizzard4s.md):** C++, Win32, Direct3D 9 and diagnostics. [PDB crash investigation](projects/wizzard4s/crash-diagnostics.md)
+2. **[Native Engine & Systems Engineering](case-studies/wizzard4s.md):** C++, Win32, DirectX 12, legacy Direct3D 9, and diagnostics. [PDB crash investigation](projects/wizzard4s/crash-diagnostics.md)
 3. **[Web Game Development](services/web-game-development.md):** JavaScript, TypeScript, React, SVG and simulation. [WIZZARD Drive](case-studies/wizzard-drive.md)
 4. **[Game UI/UX](services/game-ui-ux.md):** HUDs, telemetry, interface states and feedback. [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
 5. **[3D Modeling & Technical Art](services/technical-art.md):** Modular geometry, UVs, PBR materials, rigs and animation. [FORSAKEN technical art](projects/forsaken/technical-art.md)
@@ -196,7 +160,7 @@ Hosted tests are distinct from the Godot headless check, the owner’s Windows r
 - <a name="dommur"></a>[DOMMUR](case-studies/dommur.md): construction website and enquiry flows.
 - <a name="bistro-coffee--cookies"></a>[Bistro reservations](case-studies/bistro-reservations.md): restaurant reservations and administration.
 - <a name="maison-noir"></a>[MAISON NOIR](case-studies/maison-noir.md): storefront portfolio concept.
-- <a name="hotel-booking-core"></a>[Hotel Booking Core](engineering-samples/hotel-booking-core/README.md): testable pricing, availability and date rules.
+- <a name="hotel-booking-core"></a>[Hotel Booking Core](engineering-samples/hotel-booking-core/README.md): testable pricing, availability and date rules. [TypeScript source](engineering-samples/hotel-booking-core/src/booking-core.ts) · [CI: 10 cases](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956).
 
 <img src="assets/branding/wizzard-profile-banner.svg" alt="WIZZARD Interactive wordmark" width="360">
 
@@ -208,4 +172,4 @@ I’m available for paid freelance features, prototypes, integration, debugging 
 
 **[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [GitHub](https://github.com/KamilChmi) · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact) · [Web studio contact](https://chmwebstudio.pl/kontakt)
 
-**Studio channels:** [Watch on YouTube](https://www.youtube.com/@wizzardinteractive) · [Instagram](https://www.instagram.com/wizzardinteractive/) · [Threads](https://www.threads.com/@wizzardinteractive) · [Bluesky](https://bsky.app/profile/wizzardinteractive.bsky.social) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/)
+**Selected links:** [Watch on YouTube](https://www.youtube.com/@wizzardinteractive) · [Instagram](https://www.instagram.com/wizzardinteractive/) · [Bluesky](https://bsky.app/profile/wizzardinteractive.bsky.social) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/)

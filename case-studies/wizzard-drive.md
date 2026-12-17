@@ -2,7 +2,7 @@
 
 **Independent browser driving simulation · TypeScript / React / SVG**
 
-Traffic and the player simulation move independently, while a custom SVG renderer keeps nearby vehicles readable and the HUD follows speed and other live instrument signals.
+I built WIZZARD Drive to test how far I could take a driving simulation in the browser. My SVG renderer handles nearby traffic while the HUD reads live data from the player simulation.
 
 [Play on the WIZZARD home page](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Rendering comparison](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/chm-drive) · [Web game development services](../services/web-game-development.md)
 

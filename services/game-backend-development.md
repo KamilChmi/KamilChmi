@@ -8,4 +8,4 @@ Integrate or repair one persistent gameplay flow: ownership, inventory, economy 
 
 A paid pilot starts with one operation, one data boundary and agreed success and failure cases. Remote collaboration is written and asynchronous. Useme invoicing may be an option for an agreed milestone, subject to agreed terms.
 
-[Email Kamil](mailto:chmielowskikamil7@gmail.com) · [GameDev portfolio](../recruitment/game-development.md)
+[Email me](mailto:chmielowskikamil7@gmail.com) · [GameDev portfolio](../recruitment/game-development.md)

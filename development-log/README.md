@@ -1,6 +1,6 @@
 # WIZZARD Interactive — Development Log
 
-Dated engineering milestones from Kamil Chmielowski’s game development work. Start here to see what changed, how it was verified and which problems remain open. Dates use Europe/Warsaw; a publication date is not necessarily the date the underlying work ran.
+I keep this log to show what changed in my game projects, what I tested, and what is still open. Dates use Europe/Warsaw; a publication date is not necessarily the date the underlying work ran.
 
 [Portfolio](../README.md) · [Game development recruitment](../recruitment/game-development.md) · [Technical evidence matrix](../recruitment/technical-skills.md)
 
@@ -30,7 +30,7 @@ Dated engineering milestones from Kamil Chmielowski’s game development work. S
 - **Multiplayer verification / production acceptance:** separate milestones that require explicit evidence of their own.
 - **Work in progress:** a pending verification step or unresolved investigation, not a shipped feature.
 
-Kamil directs the work, reviews source, integrates and debugs systems, and tests hands-on. Entries credit AI-assisted implementation and third-party technology where relevant; they do not imply ownership of an inherited engine, game or assets.
+I direct the work, review source, integrate and debug systems, and test builds hands-on. Entries credit AI-assisted implementation and third-party technology where relevant; they do not imply ownership of an inherited engine, game or assets.
 
 ## Publication policy
 

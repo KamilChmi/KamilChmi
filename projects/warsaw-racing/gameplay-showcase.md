@@ -2,9 +2,9 @@
 
 **Roblox / Luau · Edited local development gameplay · December 12, 2026 · 3:05**
 
-[<img src="../../assets/evidence/warsaw-racing/warsaw-racing-showcase-cover.webp" alt="AI-generated WARSAW RACING promotional artwork: blue sedan drifting, with workshop UI and vehicle telemetry" width="720">](https://youtu.be/z03YUEdWXWU)
+[<img src="../../assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING in-game development capture inside the Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
 
-*Promotional artwork inspired by the project. Watch the actual recorded gameplay below.* AI-generated cover, not an in-engine screenshot.
+*Actual Motor Gallery development capture. The linked dealership showcase is separate from the December 12 tuning recording below.*
 
 [Watch the Gameplay & Tuning Showcase on YouTube](https://youtu.be/z03YUEdWXWU). The recorded showcase is available on YouTube. Its exact playable place revision has not been established; the separate CP10 audit documents implementation, not the identity of this build.
 

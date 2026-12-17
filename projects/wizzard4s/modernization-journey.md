@@ -31,8 +31,8 @@ These are CPU-side timings, not GPU execution or hardware-displayed FPS. The new
 
 The [build and dependency-restoration notes](build-infrastructure.md) separate full build, incremental rebuild, isolated deployment and launch. The [recorded incremental build comparison](build-infrastructure.md#recorded-incremental-builds) documents MSBuild time and object reuse. The [PDB crash investigation](crash-diagnostics.md) shows why the exact executable and matching symbols matter.
 
-Kamil directed the local R&D, debugged and integrated the legacy stack, and reviewed AI-assisted implementation. The underlying 4Story game, engine, code and assets are third-party work. The portfolio distributes no private build, source archive or standalone game assets.
+I direct the local R&D, debug and integrate the legacy stack, and review AI-assisted implementation. The underlying 4Story game, engine, code and assets are third-party work. The portfolio distributes no private build, source archive or standalone game assets.
 
 ## First playable DirectX 12 world
 
-**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [Read the local gameplay, renderer, GPU memory and verification notes](dx12-local-world.md).
+**00.9.6 HF2 — First playable DirectX 12 world.** I entered Iberia and moved my character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The later 00.9.7 visual changes have a separate verification record; full rendering parity, online play and production validation are not established. [Read the local gameplay, renderer, GPU memory and verification notes](dx12-local-world.md).

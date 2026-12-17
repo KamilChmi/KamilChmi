@@ -1,6 +1,6 @@
 # Game Development Services — WIZZARD Interactive
 
-**Need a gameplay feature, a custom HUD or a broken system fixed?** I’m Kamil Chmielowski, a game developer and technical generalist. I take on scoped gameplay features, browser game development, UI integration and technical fixes. I currently lead development at Imperial Roleplay.
+I’m Kamil Chmielowski, the developer behind WIZZARD Interactive. I take on paid gameplay features, HUD integration, and debugging in C++, C#, Lua, and Luau. I lead technical development on Imperial Roleplay.
 
 **[chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [Review engineering experience](../recruitment/game-development.md)
 

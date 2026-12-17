@@ -4,12 +4,14 @@
 
 <a name="gameplay-systems-that-hold-up-in-play"></a>
 
-**Kamil Chmielowski · Game Developer & Technical Generalist · Lead Developer at Imperial Roleplay**  
+**Kamil Chmielowski · Gameplay programmer · Founder of WIZZARD Interactive**  
 Poland · Programming since 2020 · Paid international remote work · [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)
 
-I design and integrate gameplay systems, then follow them through to the player interaction, the failure path and release preparation. At [Imperial Roleplay](../experience/imperial-roleplay.md), I own those technical responsibilities as the project’s sole active developer.
+I work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. I can take on a scoped paid feature or a debugging assignment and explain what I tested before handing it back. I lead technical development on [Imperial Roleplay](../experience/imperial-roleplay.md) as a project role, not an employment claim.
 
 **[Watch the Frost Warden fight](https://youtu.be/r5luXX3pOuk)** · **[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
+
+[Read two annotated code paths and the checks behind them](engineering-walkthroughs.md).
 
 **Review by role:**
 

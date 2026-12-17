@@ -35,7 +35,7 @@ See the [Forsaken Knight and Frost Warden GLB pipeline](../projects/forsaken/tec
 | **WARSAW RACING · Roblox / Luau** | A metropolitan scene separates roads, districts and geometry; residential entrances use actual hinges and obstruction checks. [City layout and physical doors](../projects/warsaw-racing/world-and-navigation.md#physical-residential-doors) |
 | **Imperial Fire Department · FiveM** | Local attachment points align equipment and patient poses through extraction, stretcher transport and ambulance loading. [Spatial alignment and animation](../projects/imperial-fire-department/physical-interactions.md) · [Watch the approved rescue showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg) |
 
-**Evidence and attribution.** The linked project records explain Kamil’s integration and review work, procedural and AI-assisted production, third-party dependencies and verification scope. The FORSAKEN and WARSAW examples are documentation only. This page does not distribute their game assets or add unapproved visuals.
+**Evidence and attribution.** The linked project records explain my integration and review work, procedural and AI-assisted production, third-party dependencies and verification scope. The FORSAKEN and WARSAW examples are documentation only. This page does not distribute their game assets or add unapproved visuals.
 
 ## SOSNOWIEC RPG: model, texture and collision integration
 

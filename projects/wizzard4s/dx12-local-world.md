@@ -9,7 +9,7 @@
 
 ## Offline milestone
 
-On December 14, 2026, Kamil entered Iberia and manually controlled the character offline on the developing C++/DirectX 12 client, 00.9.6 HF2. The same build recorded WorldSmoke PASS (19.301 seconds), WorldStability PASS (621.307 seconds), and ASTRA_LOCAL_AUTOMATED PASS. The recorded owner session still had an incomplete sky and horizon, harsh terrain transitions, and empty HUD states. The 00.9.7 implementation candidate addresses those issues with restored sky and fog data, terrain material blending, and HUD initialization; it is pending owner runtime review. Complete visual parity, stable 60 FPS, online play, multiplayer, skills, quests, and production acceptance are not established.
+On December 14, 2026, I entered Iberia and moved my character offline on the developing C++/DirectX 12 client, 00.9.6 HF2. The same build recorded WorldSmoke PASS (19.301 seconds), WorldStability PASS (621.307 seconds), and ASTRA_LOCAL_AUTOMATED PASS. The recorded owner session still had an incomplete sky and horizon, harsh terrain transitions, and empty HUD states. The 00.9.7 implementation candidate addresses those issues with restored sky and fog data, terrain material blending, and HUD initialization; it is pending owner runtime review. Complete visual parity, stable 60 FPS, online play, multiplayer, skills, quests, and production acceptance are not established.
 
 ## From login to what appears on screen
 

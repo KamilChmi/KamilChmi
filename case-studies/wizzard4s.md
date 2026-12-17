@@ -1,12 +1,12 @@
 # WIZZARD4S: Rebuilding a legacy MMORPG client
 
-**00.9.6 HF2 — First playable DirectX 12 world.** Kamil entered Iberia and manually controlled the character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The 00.9.7 visual fixes are pending owner runtime review; full rendering parity, online play and production validation are not established. [DirectX 12 case study](../projects/wizzard4s/dx12-local-world.md).
+**00.9.6 HF2 — First playable DirectX 12 world.** I entered Iberia and moved my character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The later 00.9.7 visual changes have a separate verification record; full rendering parity, online play and production validation are not established. [DirectX 12 case study](../projects/wizzard4s/dx12-local-world.md).
 
 **00.8.8 milestone:** The owner ran the rebuilt legacy client in the local world. In two owner-run captures, billboard timing fell from **89.301 to 18.764 ms** and the overall Present rate rose from **3.35 to 4.70 FPS**. These CPU-side intervals were independently recalculated; scene and workload were not controlled. The client remains well below the 60 FPS target. [Benchmark and limitations](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild and incremental reuse](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds)
 
 **Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**
 
-Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, Kamil also recorded the rebuilt client entering Iberia. The recording showed severe stutter. The 00.8.6 build succeeded, but final deployment and measured gains were not established for that version. The 00.8.8 evidence above is a separate milestone.
+Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, I recorded the rebuilt client entering Iberia. The recording showed severe stutter. The 00.8.6 build succeeded, but final deployment and measured gains were not established for that version. The 00.8.8 evidence above is a separate milestone.
 
 [Debugging and technical integration services](../services/game-development.md#additional-engineering-support)
 
@@ -34,8 +34,6 @@ The existing project inventory contains **1,248 C++ source files, 1,349 headers,
 
 ## Role and evidence
 
-Kamil directed the local work under WIZZARD Interactive, supervised AI-assisted implementation, integrated the components, and oversaw local testing and debugging. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. This portfolio shows recorded gameplay and documentation, not the original code, builds or standalone game assets.
+I direct the local work at WIZZARD Interactive, review AI-assisted implementation, and handle integration, debugging, and local testing. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. This portfolio shows recorded gameplay and documentation, not the original code, builds or standalone game assets.
 
 [Crash investigation](../projects/wizzard4s/crash-diagnostics.md) · [Engineering notes and verification](../projects/wizzard4s/README.md) · [GameDev portfolio](../recruitment/game-development.md)
-
-**Working on something similar?** [Scoped debugging and native integration support](../services/game-development.md#additional-engineering-support) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

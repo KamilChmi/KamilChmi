@@ -2,7 +2,7 @@
 
 **Original third-person dark fantasy action RPG · Godot .NET / C# · In development**
 
-Eight in-engine screenshots supplied by Kamil Chmielowski, dated December 12, 2026 by their original filenames. The exact build is not confirmed. These are development captures, not release media or a fresh gameplay test.
+These eight screenshots are from my development captures. Their original filenames date them to December 12, 2026. The exact build is not confirmed. These are development captures, not release media or a fresh gameplay test.
 
 [Technical case study](../../case-studies/forsaken.md) · [Engineering notes](README.md) · [Recruitment portfolio](../../recruitment/game-development.md)
 
@@ -26,7 +26,7 @@ The published edit uses original FORSAKEN compositions re-rendered with newly sy
 
 ### FORSAKEN — Inventory & Equipment
 
-[Full Equipment Showcase](https://youtu.be/uy2NXfcoZ8c) · [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA). These recordings show local inventory and equipment interfaces and related merchant work; they do not establish a completed purchase, equipment retention, or an exact installed build. [Item systems notes](rpg-item-systems.md) · [Later equipment and world work](equipment-and-world-evolution.md)
+[Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA). This Short shows local inventory and equipment interactions. It does not establish a completed purchase, equipment retention, or an exact installed build. [Item systems notes](rpg-item-systems.md) · [Later equipment and world work](equipment-and-world-evolution.md)
 
 ### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
 

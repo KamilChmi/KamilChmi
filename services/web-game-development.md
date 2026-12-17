@@ -2,7 +2,7 @@
 
 I build and integrate browser gameplay, simulation, rendering and interactive game interfaces. I work in TypeScript and JavaScript with React, HTML, CSS and SVG; I use Node.js for tooling and automated tests. Based in Poland, available for paid international remote work with written, asynchronous communication.
 
-**[Email Kamil](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [All GameDev services](game-development.md)
+**[Email me](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [All GameDev services](game-development.md)
 
 ## WIZZARD Drive: simulation and SVG rendering
 

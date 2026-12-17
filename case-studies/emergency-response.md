@@ -31,8 +31,6 @@ An earlier run exposed two separate blockers: the medic stayed seated in the amb
 
 [Gameplay architecture](../projects/imperial-fire-department/gameplay-architecture.md) · [Verification details](../projects/imperial-fire-department/verification.md) · [Independent public Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)
 
-**Contribution and assets.** Kamil Chmielowski directed, integrated and locally playtested the project with AI-assisted implementation. The case study shares approved gameplay and original documentation, not private source, calibration or map files. [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO) created the separate Sandy Shores station MLO used in development.
+**Contribution and assets.** I directed development, integrated the systems, and playtested the rescue locally. Implementation used AI assistance. The case study shares approved gameplay and original documentation, not private source, calibration or map files. [Ottoerich](https://github.com/Ottoerich/Fivem-sandy-Shores-Firestation-MLO) created the separate Sandy Shores station MLO used in development.
 
 [Game UI/UX services](../services/game-ui-ux.md) · [Back to the engineering portfolio](../README.md)
-
-**Working on something similar?** [FiveM gameplay or integration help](../services/game-development.md#primary-services) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

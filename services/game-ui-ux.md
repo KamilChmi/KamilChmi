@@ -2,7 +2,7 @@
 
 I design and implement HUDs, menus and contextual interfaces that make game state readable. I can take an existing design into the game, connect it to gameplay and trace UI defects back to their data or interaction path. Available for paid international remote work with written, asynchronous communication.
 
-**[Email Kamil](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [All GameDev services](game-development.md)
+**[Email me](mailto:chmielowskikamil7@gmail.com)** · Discord: `unclewizzard_` · [All GameDev services](game-development.md)
 
 ## Imperial Vehicle HUD: telemetry and readable states
 

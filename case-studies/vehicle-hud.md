@@ -2,7 +2,7 @@
 
 **FiveM / Lua / HTML, CSS and JavaScript · Game interface programming**
 
-The HUD turns changing vehicle data into instruments the driver can read at a glance: speed, RPM, gear and fuel. Game data and instrument rendering are separate, so the interface can handle ignition, warnings and a non-driving state without pretending the instruments own the vehicle simulation.
+I worked on the integration that turns vehicle data into instruments a driver can read at a glance: speed, RPM, gear, and fuel. Game data and instrument rendering are separate, so the interface can handle ignition, warnings and a non-driving state without pretending the instruments own the vehicle simulation.
 
 [Open the interactive browser exhibit](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Published integration record](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/imperial-hud)
 
@@ -25,5 +25,3 @@ Game vehicle data → NUI messages → UI state → instruments and warning feed
 **Evidence:** the interactive exhibit and image are public standalone work, not footage of the private Imperial integration or proof that the latest digital-cluster concept is deployed. The published record describes the integration scope; no cleared production-client runtime capture is included.
 
 [Game UI/UX services](../services/game-ui-ux.md) · [Back to portfolio](../README.md)
-
-**Working on something similar?** [HUD or NUI integration help](../services/game-development.md#game-ui-hud-and-nui) · [Contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)

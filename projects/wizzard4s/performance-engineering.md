@@ -2,7 +2,7 @@
 
 [Engineering notes](README.md) · [Case study](../../case-studies/wizzard4s.md)
 
-The rebuilt client entered Iberia after the 00.8.5.1 server update. Kamil’s recording shows terrain, vegetation, characters and UI rendering, alongside visible stutter. The video stream’s frame rate is not the engine’s frame rate, and the recording cannot identify a GPU, driver or CPU bottleneck by itself.
+The rebuilt client entered Iberia after the 00.8.5.1 server update. My recording shows terrain, vegetation, characters and UI rendering, alongside visible stutter. The video stream’s frame rate is not the engine’s frame rate, and the recording cannot identify a GPU, driver or CPU bottleneck by itself.
 
 The [December 11 historical recording](modernization-journey.md#01-early-optimization--historical-gameplay) is a separate visual reference with an unconfirmed revision. None of the measurements below are derived from that clip.
 
