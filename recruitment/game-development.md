@@ -16,7 +16,7 @@ I work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native
 **Review by role:**
 
 - **Gameplay / systems programmer:** [FORSAKEN combat](../projects/forsaken/gameplay-systems.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
-- **Native / technical game developer:** [WIZZARD4S case study](../case-studies/wizzard4s.md) · [Frame-timing measurements](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Build and patch tooling](../services/game-tools-development.md).
+- **Native / technical game developer:** [WIZZARD4S case study](../case-studies/wizzard4s.md) · [GPU resource decisions](../projects/wizzard4s/gpu-resource-management.md) · [Runtime verification](../projects/wizzard4s/runtime-verification.md).
 - **Game UI/UX:** [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud) · [Start with one HUD component](#game-uiux).
 - **3D Artist / Technical Artist:** [3D asset portfolio](../services/technical-art.md) · [Characters, weapons and environments](#3d-modeling--technical-art).
 - **Technical Generalist:** [Scoped integration, debugging and tools support](#technical-generalist).
@@ -49,7 +49,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 <a name="native-c-and-game-engine-systems"></a>
 
-[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). Follow a legacy Windows client from matching symbols to a documented local world-entry milestone.
+[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and an automated shutdown failure, without claiming release readiness.
 
 [Recalculated 00.8.8 render timings](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). CPU timing and scope limits remain visible. [Modernization journey and historical gameplay](../projects/wizzard4s/modernization-journey.md) separates the in-engine recording, the graphics measurements and the build evidence.
 

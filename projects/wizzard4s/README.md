@@ -6,16 +6,20 @@
 
 [Return to case study](../../case-studies/wizzard4s.md) · [Modernization journey and historical gameplay](modernization-journey.md)
 
-WIZZARD4S is a local R&D effort to restore an existing MMORPG stack and bring its native Windows client onto a newer build toolchain. The useful distinction is between rebuilding the program, launching it, and getting a fully authenticated session into the game world.
+I work on WIZZARD4S as a local R&D project: recover the legacy C++ build and services, bring up the native DX12 renderer, then test what the player can actually do offline. I keep building, launching, local login, world activation, and interactive play as separate checkpoints.
 
 | Engineering thread | What it shows |
 | --- | --- |
 | [Crash investigation](crash-diagnostics.md) | Used the matching PDB to turn an access violation into a concrete lifecycle fix. |
 | [Native client and renderer](native-modernization.md) | Rebuilt and launched the native client with MSVC v143; worked on the existing Direct3D 9 renderer. |
 | [Server and database recovery](server-architecture.md) | Restored the seven-service local environment and isolated a SQL logging failure. |
+| [GPU resource management](gpu-resource-management.md) | Upload pages, fences, cache pressure, index packing, and measurable next checks. |
+| [Automated runtime verification](runtime-verification.md) | Separates manual play, health monitoring, test completion, and next acceptance gates. |
 | [Build and launch engineering](build-infrastructure.md) | Separated dependency restoration, builds, isolated deployment, and normal startup. |
 
 ## Verification
+
+The December 17 health record reports 899.67 seconds of responsiveness with zero unsafe samples. It is not a pass for the automated stability run. [Compare the evidence](runtime-verification.md#december-17-health-observation).
 
 | Milestone | What is documented |
 | --- | --- |

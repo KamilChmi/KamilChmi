@@ -17,3 +17,7 @@ The renderer remains **Direct3D 9**. Broader graphics stability, resource stream
 ## 00.8.8 local evidence
 
 The supplied evidence records another MSVC v143/Win32 build with matching artifacts, a controlled client validation/deployment step, and an owner-observed Iberia session. Ordinary launch is separate from build, dependency preparation and deployment. [Measured build and launch boundaries](build-infrastructure.md#recorded-incremental-builds) · [Render-state and billboard investigations](performance-engineering.md).
+
+## Native DirectX 12 milestone
+
+I carried the build and crash-diagnosis practices from the legacy renderer into the native DX12 work. The [first playable offline Iberia run](dx12-local-world.md#offline-milestone) is the evidence for local controller input and rendering in that build. It is not proof of full migration, parity or multiplayer. See [December engineering history](modernization-journey.md#december-917-engineering-timeline) for what changed after it.

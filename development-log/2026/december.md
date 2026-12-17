@@ -4,6 +4,8 @@
 
 ## December 17, 2026
 
+**WIZZARD4S · The client responded, but my test didn't finish.** After getting back into Iberia on the native DX12 client in an earlier build, I wanted the automation to show whether the game stayed responsive and whether the test could close it cleanly. The HF1 health trace covered almost 15 minutes, with 12,439 successful Present returns and no unsafe samples. The later stability run still failed its shutdown, with the log left open. I prepared a lifecycle repair; its first Windows build failed, and the header correction still needs a fresh build and runtime check. [Case study](../../case-studies/wizzard4s.md) · [What the health trace can establish](../../projects/wizzard4s/runtime-verification.md#december-17-health-observation).
+
 **FORSAKEN · Equipment in play.** I published [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM) to show what equipment interactions look like in play without turning the clip into a tour of every inventory screen. The video is a gameplay excerpt, not a new verification of item persistence, merchant transactions, or multiplayer. [Item systems and verification scope](../../projects/forsaken/rpg-item-systems.md).
 
 ## December 16, 2026

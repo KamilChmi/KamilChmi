@@ -32,3 +32,11 @@ A later incremental build recorded 79.03 seconds and reused 289 of 291 object fi
 Resumable checks and bounded runtime CSV/evidence capture separate build, installation, launch, automated checks, and owner validation. Native diagnostics pair build IDs, exception codes and relative addresses with matching PDBs. An earlier renderer access violation was localized to an object render routine; animated-texture pointer handling was investigated, not established here as a final fix. The historical Direct3D 9 comparison remains separate, with 89.301 to 18.764 ms measured for billboards and 4.70 CPU-side Present FPS in the later trace.
 
 This is local R&D on third-party technology. No proprietary source, binaries, assets, raw logs, or signing material are distributed.
+
+## Later world rendering and interaction work
+
+After the first offline run, I focused on the parts that made Iberia look unfinished: missing sky and far geometry, abrupt terrain transitions, fog and lighting, water, and incomplete first frames. The 00.9.7–00.9.8 reports describe a sky/fog restoration pass, terrain material blending, better frame initialization, water in DX12 and NPC name rendering. The first HF2 recording predates these fixes and is not their acceptance evidence.
+
+The HUD work includes a reported **22 gauge bindings** in an earlier diagnostic pass. NPC population and names were shown in a later local review; targeting, target portraits and click feedback were implementation work, not confirmation of a complete selection-to-dialog flow. The owner review did not establish working original dialog. Audio restoration needs separate tests. World streaming has scoped sector-transition evidence, not coverage of every zone or asset.
+
+[GPU resource decisions](gpu-resource-management.md) · [Runtime evidence by build](runtime-verification.md)

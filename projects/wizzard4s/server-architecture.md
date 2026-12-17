@@ -35,3 +35,7 @@ The earlier client was reported to connect and authenticate, select a server and
 ## 00.8.8 readiness and world entry
 
 The supplied owner records show a successful controlled authorization deployment, **7/7 local service health checks**, **5/5 login SQL connections**, and established world linkage. Health and version-specific authorization are service/deployment evidence; the owner's Iberia session is separate runtime evidence, not an automated result of the deployment check. The release workflow checks build identity and compatibility, uses scoped backup and recovery, and verifies readiness. No production service readiness or external exposure is claimed.
+
+## Authentication and the offline world are separate evidence
+
+I treat successful local service startup, login, map activation, and offline character control as different acceptance gates. Earlier reports document a functioning seven-service local setup and login procedure compatibility. Later local DX12 entry demonstrates the offline path, not internet-facing authentication, production database readiness or a multiplayer session. [Local world evidence](dx12-local-world.md) · [Runtime checks](runtime-verification.md).

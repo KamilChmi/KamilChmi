@@ -30,3 +30,18 @@ The owner-reported 00.8.8 launcher overhead was **619.27 ms**. This measures the
 ## Later local build and launch samples
 
 See the [00.9.x build and launch samples](dx12-local-world.md#build-launch-and-diagnosis) for 79.03 seconds of incremental build time, 289 of 291 object files reused, and 309.79 ms of launcher overhead in the HF2 smoke run. These figures come from separate runs and do not measure total login time.
+
+## Selected December build measurements
+
+| Revision | Recorded elapsed | Interpretation |
+| --- | ---: | --- |
+| 00.9.6 | 45 min 36 s | Broad MSVC client build recorded in the development history. |
+| 00.9.7 | 9 min 10 s | Separate later build, not a rerun of the same inputs. |
+| 00.9.7 HF1 | 52.35 s | Incremental sample; reuse and changed inputs affect elapsed time. |
+| 00.9.9 HF1 | 15.41 s | Narrow later sample, not the duration of a clean build or an estimate for another computer. |
+
+I use these measurements to see how expensive an iteration actually was, not to advertise a compiler speedup. Input scope, dependency state, cache, and build boundaries differ across records. Launcher overhead in the Dec 17 observation was **285.35 ms**; it excludes login and world loading.
+
+**FAST START and rollback.** Ordinary WorldPlay starts the previously built client without compiling, rehashing the full source tree, or waiting for test-only clicks. Resumable stages keep build/verification separate from launch. The developer updater validates the baseline and payload against a manifest before writing, records the installed state atomically, and preserves a rollback path. The December history includes PowerShell 5.1 acceptance-write recovery and JSON index validation fixes. These are local workflow mechanisms, not a released player updater or blanket package acceptance.
+
+[Automated shutdown validation](runtime-verification.md#shutdown-recovery-and-remaining-validation) remains separate from build and deployment verification.

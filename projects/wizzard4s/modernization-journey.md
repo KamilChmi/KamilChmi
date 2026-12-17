@@ -36,3 +36,28 @@ I direct the local R&D, debug and integrate the legacy stack, and review AI-assi
 ## First playable DirectX 12 world
 
 **00.9.6 HF2 — First playable DirectX 12 world.** I entered Iberia and moved my character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The later 00.9.7 visual changes have a separate verification record; full rendering parity, online play and production validation are not established. [Read the local gameplay, renderer, GPU memory and verification notes](dx12-local-world.md).
+
+## December 9–17 engineering timeline
+
+| Window | What I focused on | Evidence boundary |
+| --- | --- | --- |
+| Dec 9–12 | Get the C++ client and local services compiling again. Fix SDK and dependency mismatches, restore local authentication, and use matching symbols to diagnose native faults. | Earlier build, launch, local service and login-path evidence; not production authentication or online play. |
+| Dec 11–14 | Identify the worst legacy frame phases, then bring up the native DX12 path from login and world activation to interactive Iberia. | D3D9 traces are separate from DX12. HF2 has recorded manual offline movement and version-scoped automated passes. |
+| Dec 14–16 | Address cache pressure, terrain transitions and missing world visuals; extend the character, equipment, NPC, and HUD paths. | Reported implementation and scoped checks. NPC names were seen in owner review; original targeting and dialog interaction still need end-to-end proof. |
+| Dec 16–17 | Recover the local DXGI environment, monitor the client independently of the test runner, and correct the test's shutdown path. | The health trace stayed responsive; later automated completion failed. The HF3.1 include correction is not a verified Windows build or runtime pass. |
+
+## Development history by system
+
+I grouped the December work log here rather than presenting it as a bug-closure score. The supplied inventory has **79 tabulated records** plus build measurements, monitoring evidence, and remaining work; its estimate of “about 90” includes overlapping problems, mechanisms and milestones. Not every entry represents a separate fix or independently replayed result.
+
+| System | Work tracked in the December history |
+| --- | --- |
+| Build and dependencies | Source write-attribute recovery; modern Winsock declarations; loop scope compatibility; MSVC compile-error batch; networking, control, login and map modules; NuGet and D3DX restoration; local-only legacy linker compatibility; matching artifacts; dependency-aware OBJ reuse; earlier service deployment; HF3.1 declaration visibility. [Build notes](build-infrastructure.md) |
+| Login, world entry and renderer | Local service bring-up, login procedure compatibility, native DX12 device and login UI, character preview, world/map activation, cancellation and frame completeness; DXGI environment checks and render counters/HRESULT reporting. Preview and other candidate paths are not blanket validation. [Native world](dx12-local-world.md) · [Services](server-architecture.md) |
+| GPU memory and frame cost | Upload pressure, fence-safe lifetime, pinned terrain objects, adaptive geometry cache, 384 MiB ceiling and reported 112 MiB pressure target, admission rejections, separate soft and hard limits, index packing and memory profiling. Older D3D9 billboard scheduling, shadow batching and state caching belong in a separate evidence track. [GPU notes](gpu-resource-management.md) · [Performance](performance-engineering.md) |
+| World rendering and streaming | Sky and far geometry restoration, map fog color, terrain blending, water path, lighting, frame initialization and terrain completeness; sector transitions, and coverage counters. These changes do not establish original visual parity. [World rendering](dx12-local-world.md#later-world-rendering-and-interaction-work) |
+| Characters and interfaces | Character movement and camera, skeletal pose checks, equipment rendering, native HUD and gauge bindings, NPC data and nameplates, target portrait and click feedback, partially restored panels, and audio-loading work. NPC selection, original dialogs and old audio behavior require further validation. [Local gameplay](dx12-local-world.md) |
+| Launcher and patch delivery | FAST START, launch/build separation, resumable stages, normal WorldPlay, argument validation, removal of mandatory diagnostic click in manual mode, atomic acceptance writes and recovery, JSON index validation, DXGI identity and transactional baseline/rollback. [Build and launch](build-infrastructure.md) |
+| Verification and diagnostics | Build reports and IDs, matching EXE/PDB, symbolized access violation, bounded memory profiling, heartbeat and health monitor, streaming counters, WorldSmoke, WorldStability, WorldLifecycle, separate shutdown events, a 64-bit test clock and locked-log/cleanup recovery. The last three mechanisms are candidates until actual Windows execution confirms them. [Runtime verification](runtime-verification.md) · [Crash diagnosis](crash-diagnostics.md) |
+
+Remaining work includes end-to-end NPC targeting and dialogs, quests, combat and inventory progression, persistence, original asset compatibility, visual parity, stable runtime acceptance, and multiplayer. The intended player-facing updater is planned; it is not the local developer patch tool already documented.

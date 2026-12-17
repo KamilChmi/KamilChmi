@@ -1,39 +1,50 @@
-# WIZZARD4S: Rebuilding a legacy MMORPG client
+# WIZZARD4S: Bringing Iberia back on a native DirectX 12 client
 
-**00.9.6 HF2 — First playable DirectX 12 world.** I entered Iberia and moved my character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The later 00.9.7 visual changes have a separate verification record; full rendering parity, online play and production validation are not established. [DirectX 12 case study](../projects/wizzard4s/dx12-local-world.md).
+**C++ / Win32 · MSVC v143 · Direct3D 9 and 12 · Local MMORPG R&D**
 
-**00.8.8 milestone:** The owner ran the rebuilt legacy client in the local world. In two owner-run captures, billboard timing fell from **89.301 to 18.764 ms** and the overall Present rate rose from **3.35 to 4.70 FPS**. These CPU-side intervals were independently recalculated; scene and workload were not controlled. The client remains well below the 60 FPS target. [Benchmark and limitations](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [MSBuild and incremental reuse](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds)
+I started with a legacy Windows client that was difficult to build and even harder to diagnose. I wanted to get back into Iberia on a native DirectX 12 renderer without losing the character, camera, and world behavior that made the original game recognizable. On December 14 I entered Iberia and moved my character in the offline development build. That was the milestone. It wasn't the end of the migration.
 
-**Native C++ / Win32 · Direct3D 9 · SQL Server · Local R&D · 00.8.5.1 world entry / 00.8.6 build**
+[Engineering timeline](../projects/wizzard4s/modernization-journey.md#december-917-engineering-timeline) · [Engineering notes](../projects/wizzard4s/README.md) · [What I tested](../projects/wizzard4s/runtime-verification.md)
 
-Restore a seven-service MMORPG stack, then rebuild its native Windows client without losing the ability to diagnose failures across graphics, networking, and the database. Stage 00.8.5 documents a native Windows 11 build and launch using MSVC v143. The earlier client completed the local login-to-world path first. After the 00.8.5.1 local server update, I recorded the rebuilt client entering Iberia. The recording showed severe stutter. The 00.8.6 build succeeded, but final deployment and measured gains were not established for that version. The 00.8.8 evidence above is a separate milestone.
+[<img src="../assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Offline native DX12 gameplay in Iberia, with the player character and work-in-progress HUD" width="640">](../projects/wizzard4s/dx12-local-world.md)
 
-[Debugging and technical integration services](../services/game-development.md#additional-engineering-support)
-
-## Historical gameplay evidence
-
-This December 11, 2026 recording shows the local client already in the game world, with uneven motion that motivates the frame-pacing investigation. It is not the separately documented 00.8.5.1 entry or an identified benchmark run.
-
-[<img src="../assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Historical WIZZARD4S gameplay: third-person character, wooded terrain, minimap and skill hotbars" width="720">](https://youtu.be/N_75ZfVTP1o)
-
-*Historical in-engine capture from an early optimization stage. Exact client revision unconfirmed.*
-
-[Watch the Early Optimization Showcase — BEFORE](https://youtu.be/N_75ZfVTP1o) · [Modernization journey](../projects/wizzard4s/modernization-journey.md)
-
-## From access violation to root cause
-
-The Windows client was exiting with a native access violation. The investigation matched the failing executable to its PDB, resolved the failure to the message-dialog lifecycle, and traced it to a close path that tried to remove an entry from an empty stack. A guard was added to both affected client variants. The diagnosis and change are documented; an independent regression rerun is still missing.
+*Actual frame from my offline HF2 session. The sky, terrain transitions, and HUD still had gaps in this build.*
 
 ## What changed
 
-- **Native build:** Moved the client to Visual Studio 2022 Build Tools and MSVC v143, resolving compiler, linker, and legacy dependency issues. The build produced a matching executable and symbol file.
-- **Service and database recovery:** Restored the local services, verified database backup and restore, and resolved legacy ODBC and collation issues. The logging repair restored a missing daily destination and granted the writer only the insert permission it needed.
-- **Graphics and development tooling:** Added CPU-side frame-phase instrumentation, adjusted frame scheduling and hardened Direct3D 9 error paths in the 00.8.6 source. [Performance investigation](../projects/wizzard4s/performance-engineering.md). Split full build, incremental rebuild, isolated deployment, and launch so each can be measured and diagnosed separately.
+| Challenge | What I worked on | What the evidence supports |
+| --- | --- | --- |
+| Make a legacy client buildable and diagnosable | Modernize the Win32/MSVC toolchain, restore SDK dependencies and local services, and keep each executable paired with its symbols. | Earlier Windows build and launch, scoped local service recovery, and a symbolized message-dialog crash diagnosis. Not production deployment. |
+| Bring up a native renderer without losing the world | Connect map activation and streaming to terrain, world objects, characters, equipment, and basic HUD; separate draw data from upload lifetime. | Manually controlled offline Iberia on HF2, with scoped smoke and stability passes on that build. Later visual changes carry their own validation status. |
+| Make memory failures visible | Add admission and lifetime counters, track fence-completed uploads, separate soft cache pressure from the hard cap, and reduce index storage where eligible. | One trace reported **1,406 pinned resources and 422 allocation rejections** as the effective target went from **384 to 112 MiB**. The design response is reported; the numbers do not prove a before/after improvement. |
+| Make local iteration and failures easier to reproduce | Reuse valid build objects, start the existing binary through FAST START, validate patch manifests and retain rollback, and distinguish a responsive client from a test that can close itself. | Separate build, launcher, health, and automated-suite records. The latest health sample stayed responsive; automated completion was not confirmed. |
 
-The existing project inventory contains **1,248 C++ source files, 1,349 headers, 38 Visual Studio solutions, seven services, and 4,629 files** in the integrated development package. These figures describe the environment, not individual authorship.
+[Build and launch](../projects/wizzard4s/build-infrastructure.md) · [GPU resources](../projects/wizzard4s/gpu-resource-management.md) · [Offline rendering and gameplay](../projects/wizzard4s/dx12-local-world.md) · [Crash diagnosis](../projects/wizzard4s/crash-diagnostics.md)
+
+## Historical gameplay evidence
+
+[<img src="../assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Earlier Direct3D 9 development gameplay in Iberia with visible vegetation and the legacy HUD" width="640">](https://youtu.be/N_75ZfVTP1o)
+
+[Watch the earlier Direct3D 9 gameplay](https://youtu.be/N_75ZfVTP1o). It shows the world already running, with visible stutter. Its exact source revision isn't known. The native DX12 frame above comes from a different run; this is a development timeline, not a side-by-side performance test.
+
+## From access violation to root cause
+
+I matched the failing executable with its PDB and traced a native crash to a close path that could remove a dialog from an empty stack. A guard was added in both affected variants. The diagnosis and correction are documented; the original failure sequence was not independently replayed for this portfolio. [Follow the investigation](../projects/wizzard4s/crash-diagnostics.md).
+
+## Measurements that changed how I worked
+
+| Evidence | What I can say |
+| --- | --- |
+| MSVC build samples | **45 min 36 s**, **9 min 10 s**, **52.35 s**, and **15.41 s** on different revisions and build scopes. These aren't a controlled speedup comparison. |
+| Earlier Direct3D 9 traces | Mean billboard CPU phase: **89.301 → 18.764 ms**. The later trace averaged **4.70 successful Present events/sec**. No matched workload or claim about DX12 speed. |
+| December 17 local health observation | **285.35 ms** launcher overhead, **899.67 s** of monitoring, **12,439** successful Present returns and **0 unsafe** samples. Monitoring observed responsiveness. It did not establish automated shutdown or stability acceptance. |
+
+[Build measurement scope](../projects/wizzard4s/build-infrastructure.md#selected-december-build-measurements) · [Legacy trace method](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [December 17 health evidence](../projects/wizzard4s/runtime-verification.md#december-17-health-observation)
 
 ## Role and evidence
 
-I direct the local work at WIZZARD Interactive, review AI-assisted implementation, and handle integration, debugging, and local testing. This is a documentation-only case study on third-party technology, not an official release or a claim to the original game, engine, code, or assets. This portfolio shows recorded gameplay and documentation, not the original code, builds or standalone game assets.
+I direct the work, review AI-assisted implementation, and handle integration, debugging, and hands-on local validation. I don't claim sole authorship or ownership of inherited 4Story technology. This portfolio includes approved gameplay imagery and documentation, not the original code, binaries, assets, raw logs, or infrastructure.
 
-[Crash investigation](../projects/wizzard4s/crash-diagnostics.md) · [Engineering notes and verification](../projects/wizzard4s/README.md) · [GameDev portfolio](../recruitment/game-development.md)
+The next gates are a Windows build and runtime check for the test-shutdown correction, repeatable world and interaction coverage, and visual work. Full DX12 migration, original NPC dialogs and combat systems, stable 60 FPS, visual parity, production readiness, and multiplayer are not verified.
+
+[Engineering index](../projects/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)

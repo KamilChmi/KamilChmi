@@ -11,7 +11,7 @@ I'm an independent game developer and the founder of WIZZARD Interactive. I buil
 ## Currently developing
 
 - **[FORSAKEN](#forsaken):** I'm developing a dark fantasy action RPG in Godot .NET. My recent work includes equipment interactions and the Ashenhold hub. The public fight and equipment recordings show specific moments in development, not release readiness.
-- **[WIZZARD4S](#wizzard4s):** I'm modernizing a legacy MMORPG client in native C++. I've moved my character in Iberia in the offline DirectX 12 build. The migration and runtime validation are still in progress.
+- **[WIZZARD4S](#wizzard4s):** I'm modernizing a legacy MMORPG client in native C++. I've moved my character in Iberia in the offline DirectX 12 build. [Read the engineering case study](case-studies/wizzard4s.md) for what I had to rebuild and which tests still don't pass.
 - **[WARSAW RACING](#warsaw-racing):** I'm connecting vehicle handling, workshop tuning, and a custom purchasing interface in Roblox Studio. The [Motor Gallery](https://youtu.be/tvYAvAOxSMk) shows the dealership I built.
 
 <a name="game-development"></a>
@@ -44,7 +44,7 @@ I work on the legacy build, renderer integration, and crash diagnosis. In the fi
 
 [<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="WIZZARD4S development gameplay: moving a character through Iberia in the offline native DirectX 12 client" width="640">](projects/wizzard4s/dx12-local-world.md)
 
-[Offline DX12 evidence](projects/wizzard4s/dx12-local-world.md) · [Technical case study](case-studies/wizzard4s.md) · [Crash diagnosis](projects/wizzard4s/crash-diagnostics.md) · [Build infrastructure](projects/wizzard4s/build-infrastructure.md)
+**[Read the flagship engineering case study](case-studies/wizzard4s.md)** · [Offline DX12 gameplay](projects/wizzard4s/dx12-local-world.md) · [GPU resources](projects/wizzard4s/gpu-resource-management.md) · [Runtime verification](projects/wizzard4s/runtime-verification.md)
 
 I also measured an earlier **Direct3D 9** build: the mean billboard CPU phase dropped from **89.301 to 18.764 ms** across two local traces. The later trace averaged **4.70 successful Present events/sec**. This wasn't a controlled benchmark or a DX12 performance result. [Trace methodology and limits](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Historical footage](https://youtu.be/N_75ZfVTP1o)
 
@@ -62,6 +62,7 @@ I wanted changes made in the workshop to affect how a car drives. The custom Lua
 
 ## Latest development updates
 
+- **December 17 · WIZZARD4S:** I separated a responsive local run from a failing automated shutdown. [See the health sample and open test gates](projects/wizzard4s/runtime-verification.md#december-17-health-observation).
 - **December 17 · FORSAKEN:** I shared a closer look at equipment interactions in [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM).
 - **December 16 · WARSAW RACING:** I released the [Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk), featuring the showroom and purchasing UI.
 - **December 14 · WIZZARD4S:** I documented my first playable offline [Iberia run in DirectX 12](projects/wizzard4s/dx12-local-world.md).

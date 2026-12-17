@@ -31,7 +31,7 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 | [WARSAW: fleet, racing, damage and upgrades](../projects/warsaw-racing/verification.md) | Static CP10 audit, earlier local observations and the separate edited December 12 showcase. No resolved build match, production save/rejoin or multiplayer matchmaking verification. |
 | [WARSAW: A*, priority queue and world door interactions](../projects/warsaw-racing/world-and-navigation.md) | The inspected A* implementation is in the inactive legacy GPS path. Current city and doors are separate systems. |
 | [Sosnowiec RPG: tools, persistent systems, CEF and content](../projects/sosnowiec-rpg/verification.md) | Private implementation and reproducible static checks. No independent MTA, migration execution or multiplayer acceptance. |
-| [WIZZARD4S: C++/Win32, MSVC and MSBuild, Direct3D 9, SQL/ODBC and Winsock integration](../case-studies/wizzard4s.md) | Documented Windows build and launch in a third-party codebase. Owner-recorded local Iberia entry after 00.8.5.1; 00.8.6 build evidence did not establish deployment or measured gains for that version. [Modernization journey](../projects/wizzard4s/modernization-journey.md) separates the historical gameplay recording from the later CPU-side measurements. |
+| [WIZZARD4S: native C++ integration, DirectX 12, and MSVC/MSBuild](../case-studies/wizzard4s.md) | I integrated and tested manually controlled offline Iberia on an HF2 native DX12 build. The later HF1 health trace supports responsiveness, not stability acceptance. [Native world](../projects/wizzard4s/dx12-local-world.md) · [Runtime evidence](../projects/wizzard4s/runtime-verification.md). |
 | [WIZZARD Drive: projective geometry and clipping](../case-studies/wizzard-drive.md) · [Hotel Booking Core: deterministic TypeScript rules](../engineering-samples/hotel-booking-core/README.md) | Browser rendering comparison and public TypeScript tests. Separate [Tatra](../case-studies/tatra-grand-resort.md) and [Bistro](../case-studies/bistro-reservations.md) reports cover private local database work, not public production back ends. |
 
 ## Recent version-scoped evidence
@@ -49,7 +49,7 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 - **Owner-observed runtime:** Review the [original FORSAKEN recordings](../projects/forsaken/visual-showcase.md#gameplay-videos) or [WIZZARD4S historical gameplay](../projects/wizzard4s/modernization-journey.md). A recording verifies the actions it shows, not later revisions.
 - **Delivered source awaiting acceptance:** [FORSAKEN C.1.1 items and equipment](../projects/forsaken/rpg-item-systems.md) remain pending installation and runtime acceptance.
 - **Private implementation audit:** [WARSAW RACING](../projects/warsaw-racing/verification.md) and [SOSNOWIEC RPG](../projects/sosnowiec-rpg/verification.md) document inspected systems; private repositories are not part of this portfolio.
-- **In progress or planned:** Follow the [development log](../development-log/README.md). The published WIZZARD4S evidence covers Direct3D 9; it does not establish a completed DirectX 12 migration.
+- **In progress or planned:** Follow the [development log](../development-log/README.md). The WIZZARD4S evidence separates early Direct3D 9 performance traces, native DX12 offline gameplay, and later validation failures. It does not establish a complete migration or multiplayer.
 
 ## Reading the evidence
 
