@@ -2,6 +2,14 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+## December 17, 2026
+
+**FORSAKEN · Equipment in play.** I published [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM) to show what equipment interactions look like in play without turning the clip into a tour of every inventory screen. The video is a gameplay excerpt, not a new verification of item persistence, merchant transactions, or multiplayer. [Item systems and verification scope](../../projects/forsaken/rpg-item-systems.md).
+
+## December 16, 2026
+
+**WARSAW RACING · A closer look at Motor Gallery.** I published the [full Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk) to show how the dealership fits into the game, from its original architecture to the custom vehicle purchasing interface. The recording illustrates the local flow; I haven't established production transaction or persistence behavior from it. [Automotive world and implementation notes](../../projects/warsaw-racing/automotive-world.md).
+
 ## December 14, 2026
 
 - **WIZZARD4S:** First owner-controlled offline Iberia run on the native DX12 client in HF2. Smoke and stability passed; 00.9.7 visual restoration remains a candidate. [Evidence and limitations](../../projects/wizzard4s/dx12-local-world.md)

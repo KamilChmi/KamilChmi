@@ -6,6 +6,9 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 
 ## Recent milestones
 
+- **[December 17: FORSAKEN equipment](2026/december.md#december-17-2026).** I shared a short clip focused on item interactions.
+- **[December 16: WARSAW RACING Motor Gallery](2026/december.md#december-16-2026).** I published the dealership showcase, with a look at the purchasing interface.
+
 - **[December 14: WIZZARD4S, WARSAW RACING and FORSAKEN](2026/december.md#december-14-2026).** Offline DX12 gameplay, a growing automotive city, and RPG equipment, environments and rendering.
 - **[December 13: FORSAKEN Frost Warden](2026/december.md#december-13-2026).** Published the complete recorded encounter and a highlight from the same run, with a re-rendered original score and reconstructed combat effects.
 - **[December 12: FORSAKEN, WIZZARD4S and WARSAW RACING](2026/december.md#december-12-2026).** New in-engine captures and workshop footage, with a separate, recalculated legacy renderer benchmark.
@@ -31,6 +34,10 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 - **Work in progress:** a pending verification step or unresolved investigation, not a shipped feature.
 
 I direct the work, review source, integrate and debug systems, and test builds hands-on. Entries credit AI-assisted implementation and third-party technology where relevant; they do not imply ownership of an inherited engine, game or assets.
+
+## How I write updates
+
+I explain what I worked on, why I changed it, what I actually tested, and what is still in development. I keep build IDs and detailed results in the project notes so the main update stays readable. A gameplay clip shows what happened in that recording, not what works in every build. When several changes tell one story, I link to the original entries instead of copying them.
 
 ## Publication policy
 

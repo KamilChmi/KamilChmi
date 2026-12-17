@@ -1,20 +1,22 @@
 # Kamil Chmielowski
 
-**Game programmer and founder of WIZZARD Interactive**
+## About me
 
-I build, integrate, and debug gameplay systems in C++, C#, Lua, and Luau. My work spans combat in Godot .NET, vehicle systems in Roblox Studio, and a native DirectX 12 client for a legacy MMORPG. I'm available for paid remote GameDev work and collaborate in written English.
+I'm an independent game developer and the founder of WIZZARD Interactive. I build and debug gameplay systems in C++, C#, Lua, and Luau, and work with DirectX 12, Godot .NET, and Roblox Studio. I'm available for paid remote GameDev work and collaborate in written English.
 
 **[Watch gameplay](https://www.youtube.com/@wizzardinteractive)** · **[Inspect my public engineering samples](#engineering-samples)** · **[Email me](mailto:chmielowskikamil7@gmail.com)**
 
-- **[WIZZARD4S](#wizzard4s):** I reached Iberia and moved my character in the developing C++/DX12 client, offline. The migration is still in progress.
-- **[FORSAKEN](#forsaken):** I'm developing a Godot action RPG. [Watch the three-phase Frost Warden encounter](https://youtu.be/r5luXX3pOuk) from arena entry to victory.
-- **[WARSAW RACING](#warsaw-racing):** I'm developing vehicle handling, workshop tuning, and a custom purchasing interface. [Watch the workshop flow](https://youtu.be/z03YUEdWXWU?t=131).
-
-[Recruitment and availability](recruitment/game-development.md) · [Playable portfolio](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Development log](development-log/README.md)
-
 <a name="explore-my-work-in-60-seconds"></a>
 
-## Game development
+## Currently developing
+
+- **[FORSAKEN](#forsaken):** I'm developing a dark fantasy action RPG in Godot .NET. My recent work includes equipment interactions and the Ashenhold hub. The public fight and equipment recordings show specific moments in development, not release readiness.
+- **[WIZZARD4S](#wizzard4s):** I'm modernizing a legacy MMORPG client in native C++. I've moved my character in Iberia in the offline DirectX 12 build. The migration and runtime validation are still in progress.
+- **[WARSAW RACING](#warsaw-racing):** I'm connecting vehicle handling, workshop tuning, and a custom purchasing interface in Roblox Studio. The [Motor Gallery](https://youtu.be/tvYAvAOxSMk) shows the dealership I built.
+
+<a name="game-development"></a>
+
+## Featured gameplay and project showcases
 
 ### FORSAKEN
 
@@ -46,6 +48,28 @@ I work on the legacy build, renderer integration, and crash diagnosis. In the fi
 
 I also measured an earlier **Direct3D 9** build: the mean billboard CPU phase dropped from **89.301 to 18.764 ms** across two local traces. The later trace averaged **4.70 successful Present events/sec**. This wasn't a controlled benchmark or a DX12 performance result. [Trace methodology and limits](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Historical footage](https://youtu.be/N_75ZfVTP1o)
 
+### WARSAW RACING
+
+**Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
+
+I wanted changes made in the workshop to affect how a car drives. The custom Luau handling layer calculates steering and tire forces; Roblox integrates the resulting motion. The recorded tuning showcase shows part installation followed by a drive. It does not verify purchase persistence after a restart.
+
+[<img src="assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING development capture inside the original Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
+
+[Watch Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Watch the tuning flow](https://youtu.be/z03YUEdWXWU?t=131) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
+
+[Case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md) · [Race systems and rivals](projects/warsaw-racing/racing-systems.md)
+
+## Latest development updates
+
+- **December 17 · FORSAKEN:** I shared a closer look at equipment interactions in [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM).
+- **December 16 · WARSAW RACING:** I released the [Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk), featuring the showroom and purchasing UI.
+- **December 14 · WIZZARD4S:** I documented my first playable offline [Iberia run in DirectX 12](projects/wizzard4s/dx12-local-world.md).
+
+[Read my development log](development-log/README.md) · [December archive](development-log/2026/december.md)
+
+## Previous projects and experience
+
 ### IMPERIAL FIRE DEPARTMENT
 
 **FiveM / CfxLua / NUI · Recorded local solo gameplay; separate private source audit**
@@ -58,18 +82,6 @@ I led the integration of the rescue flow at [Imperial Roleplay](experience/imper
 [<img src="https://i.ytimg.com/vi/sCjpi1mm2Hg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgXChcMA8=&amp;rs=AOn4CLAhX7Xg8bKSSt1qznB6bZFHComp3A" alt="Imperial Fire Department gameplay: moving a rescued patient onto a stretcher" width="540">](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
 
 [Watch the 3:28 rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Case study](case-studies/emergency-response.md) · [Verification limits](projects/imperial-fire-department/verification.md). The solo recording does not establish multiplayer acceptance.
-
-### WARSAW RACING
-
-**Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
-
-I wanted changes made in the workshop to affect how a car drives. The custom Luau handling layer calculates steering and tire forces; Roblox integrates the resulting motion. The recorded tuning showcase shows part installation followed by a drive. It does not verify purchase persistence after a restart.
-
-[<img src="assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING development capture inside the original Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
-
-[Watch Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Watch the tuning flow](https://youtu.be/z03YUEdWXWU?t=131) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
-
-[Case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md) · [Race systems and rivals](projects/warsaw-racing/racing-systems.md)
 
 <a name="vehicle-telemetry-and-nui"></a>
 
@@ -98,6 +110,40 @@ I built a camera-space clipping pipeline for procedural vehicle geometry after c
 
 [Play via the portfolio homepage](https://chm-interactive-showcase-kamil-cde9.vercel.app/) · [Rendering comparison](https://chm-interactive-showcase-kamil-cde9.vercel.app/work/chm-drive) · [Case study](case-studies/wizzard-drive.md)
 
+### Current project role
+
+**[Lead Developer — Imperial Roleplay](experience/imperial-roleplay.md).** As the project’s sole active developer, I set technical priorities, build and integrate gameplay resources and NUI, troubleshoot failures, protect existing behavior, and prepare versioned releases. This describes a project role, not an employment or ownership claim.
+
+### Web and business software
+
+[CHM Web Studio](https://chmwebstudio.pl/) is my separate web development practice. These case studies describe their demonstration or project scope individually.
+
+- <a name="tatra-grand-resort"></a>[Tatra Grand Resort](case-studies/tatra-grand-resort.md): hospitality site and booking flows.
+- <a name="dommur"></a>[DOMMUR](case-studies/dommur.md): construction website and enquiry flows.
+- <a name="bistro-coffee--cookies"></a>[Bistro reservations](case-studies/bistro-reservations.md): restaurant reservations and administration.
+- <a name="maison-noir"></a>[MAISON NOIR](case-studies/maison-noir.md): storefront portfolio concept.
+- <a name="hotel-booking-core"></a>[Hotel Booking Core](engineering-samples/hotel-booking-core/README.md): testable pricing, availability and date rules. [TypeScript source](engineering-samples/hotel-booking-core/src/booking-core.ts) · [CI: 10 cases](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956).
+
+<img src="assets/branding/wizzard-profile-banner.svg" alt="WIZZARD Interactive wordmark" width="360">
+
+<a name="technical-expertise"></a>
+
+## Technical skills and public code samples
+
+<a name="how-i-can-help-your-game"></a>
+<a name="game-ui-and-technical-art"></a>
+<a name="3d-modeling--technical-art"></a>
+
+### What I work with
+
+1. **[Gameplay Programming](services/game-development.md):** C#, Godot, combat, AI and physical interactions. [FORSAKEN gameplay](projects/forsaken/gameplay-systems.md)
+2. **[Native Engine & Systems Engineering](case-studies/wizzard4s.md):** C++, Win32, DirectX 12, legacy Direct3D 9, and diagnostics. [PDB crash investigation](projects/wizzard4s/crash-diagnostics.md)
+3. **[Web Game Development](services/web-game-development.md):** JavaScript, TypeScript, React, SVG and simulation. [WIZZARD Drive](case-studies/wizzard-drive.md)
+4. **[Game UI/UX](services/game-ui-ux.md):** HUDs, telemetry, interface states and feedback. [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
+5. **[3D Modeling & Technical Art](services/technical-art.md):** Modular geometry, UVs, PBR materials, rigs and animation. [FORSAKEN technical art](projects/forsaken/technical-art.md)
+6. **[Multiplayer & Game Backend](services/game-backend-development.md):** Server validation, synchronization, persistent state and SQL recovery. [Sosnowiec RPG persistence](projects/sosnowiec-rpg/multiplayer-and-persistence.md)
+7. **[Game Tools & Development Infrastructure](services/game-tools-development.md):** World editors, incremental delivery, validation and rollback. [DevStudio](projects/sosnowiec-rpg/devstudio-world-editor.md) · [Debugging and development tools](services/game-development.md#additional-engineering-support)
+
 ### WIZZARD COMBAT FRAMEWORK
 
 **C# / .NET / Godot · Public source and hosted core tests**
@@ -116,7 +162,9 @@ I built a camera-space clipping pipeline for procedural vehicle geometry after c
 
 [Source and setup](engineering-samples/wizzard-physical-interaction-framework/README.md) · [Architecture case study](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Protocol](engineering-samples/wizzard-physical-interaction-framework/docs/PROTOCOL.md)
 
-## Engineering samples
+<a name="engineering-samples"></a>
+
+### Code and CI
 
 [Two code walkthroughs: buffered combat input and stale interaction requests](recruitment/engineering-walkthroughs.md)
 
@@ -134,39 +182,11 @@ I built a camera-space clipping pipeline for procedural vehicle geometry after c
 
 The two GameDev samples cover **132 distinct automated cases** tested on Windows and Linux. Hosted tests are distinct from the Godot headless check, the local Windows recording, and live FiveM multiplayer acceptance. I use AI-assisted implementation and procedural production where documented, alongside technical direction, source review, integration, debugging and hands-on testing. [Evidence, contributions and limitations](recruitment/technical-skills.md#reading-the-evidence)
 
-<a name="how-i-can-help-your-game"></a>
-<a name="game-ui-and-technical-art"></a>
-<a name="3d-modeling--technical-art"></a>
+<a name="contact"></a>
 
-## Technical expertise
+## Contact and professional opportunities
 
-1. **[Gameplay Programming](services/game-development.md):** C#, Godot, combat, AI and physical interactions. [FORSAKEN gameplay](projects/forsaken/gameplay-systems.md)
-2. **[Native Engine & Systems Engineering](case-studies/wizzard4s.md):** C++, Win32, DirectX 12, legacy Direct3D 9, and diagnostics. [PDB crash investigation](projects/wizzard4s/crash-diagnostics.md)
-3. **[Web Game Development](services/web-game-development.md):** JavaScript, TypeScript, React, SVG and simulation. [WIZZARD Drive](case-studies/wizzard-drive.md)
-4. **[Game UI/UX](services/game-ui-ux.md):** HUDs, telemetry, interface states and feedback. [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
-5. **[3D Modeling & Technical Art](services/technical-art.md):** Modular geometry, UVs, PBR materials, rigs and animation. [FORSAKEN technical art](projects/forsaken/technical-art.md)
-6. **[Multiplayer & Game Backend](services/game-backend-development.md):** Server validation, synchronization, persistent state and SQL recovery. [Sosnowiec RPG persistence](projects/sosnowiec-rpg/multiplayer-and-persistence.md)
-7. **[Game Tools & Development Infrastructure](services/game-tools-development.md):** World editors, incremental delivery, validation and rollback. [DevStudio](projects/sosnowiec-rpg/devstudio-world-editor.md) · [Debugging and development tools](services/game-development.md#additional-engineering-support)
-
-## Current project role
-
-**[Lead Developer — Imperial Roleplay](experience/imperial-roleplay.md).** As the project’s sole active developer, I set technical priorities, build and integrate gameplay resources and NUI, troubleshoot failures, protect existing behavior, and prepare versioned releases. This describes a project role, not an employment or ownership claim.
-
-## Web and business software
-
-[CHM Web Studio](https://chmwebstudio.pl/) is my separate web development practice. These case studies describe their demonstration or project scope individually.
-
-- <a name="tatra-grand-resort"></a>[Tatra Grand Resort](case-studies/tatra-grand-resort.md): hospitality site and booking flows.
-- <a name="dommur"></a>[DOMMUR](case-studies/dommur.md): construction website and enquiry flows.
-- <a name="bistro-coffee--cookies"></a>[Bistro reservations](case-studies/bistro-reservations.md): restaurant reservations and administration.
-- <a name="maison-noir"></a>[MAISON NOIR](case-studies/maison-noir.md): storefront portfolio concept.
-- <a name="hotel-booking-core"></a>[Hotel Booking Core](engineering-samples/hotel-booking-core/README.md): testable pricing, availability and date rules. [TypeScript source](engineering-samples/hotel-booking-core/src/booking-core.ts) · [CI: 10 cases](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956).
-
-<img src="assets/branding/wizzard-profile-banner.svg" alt="WIZZARD Interactive wordmark" width="360">
-
-## Contact
-
-**Share your project, engine and the feature or problem you need help with.**
+**[Email me](mailto:chmielowskikamil7@gmail.com)** with your engine, the feature or problem, and your expected scope. [Recruitment and availability](recruitment/game-development.md)
 
 I’m available for paid freelance features, prototypes, integration, debugging and part-time remote work, with longer-term collaboration by agreement. I prefer written, asynchronous communication in English. Freelance invoicing through Useme can be arranged under agreed terms. [Start with a paid pilot](services/game-development.md#how-we-work-together).
 
