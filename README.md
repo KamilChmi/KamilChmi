@@ -2,7 +2,13 @@
 
 ## About me
 
-I'm an independent game developer and the founder of WIZZARD Interactive. I build and debug gameplay systems in C++, C#, Lua, and Luau, and work with DirectX 12, Godot .NET, and Roblox Studio. I'm available for paid remote GameDev work and collaborate in written English.
+**Founder & Game Developer — WIZZARD Interactive**  
+I set the technical direction for my games, design and integrate gameplay systems, and test playable builds. I work in C++, C#, Lua, and Luau across DirectX 12, Godot .NET, and Roblox Studio.
+
+**[Lead Developer — Imperial Roleplay](experience/imperial-roleplay.md) (independent project)**  
+I lead FiveM development: define gameplay architecture and what belongs on the server or client, set technical priorities, program and integrate Lua systems, debug regressions, and prepare versioned releases. This is project leadership, not employment at an external studio.
+
+I'm available for paid remote GameDev work and collaborate in written English.
 
 **[Watch gameplay](https://www.youtube.com/@wizzardinteractive)** · **[Inspect my public engineering samples](#engineering-samples)** · **[Email me](mailto:chmielowskikamil7@gmail.com)**
 

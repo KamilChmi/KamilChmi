@@ -1,8 +1,8 @@
 # Imperial Roleplay: Lead Developer
 
-**Lead Developer & sole active developer · FiveM / Lua / CfxLua / NUI**
+**Lead Developer — Imperial Roleplay (independent project) · FiveM / Lua / CfxLua / NUI**
 
-I lead technical development for Imperial Roleplay. This is a project role, not an employment or ownership claim. I set priorities, build and integrate gameplay systems, troubleshoot failures in the game and prepare FiveM resources for release. That includes the decisions that connect animations, interfaces and server rules into features with predictable behavior in play.
+I lead technical development as the project's sole active developer. I define gameplay architecture and resource boundaries, set priorities, and make the technical decisions behind each feature. I program and integrate Lua gameplay systems, connect animation and NUI to server rules, debug regressions in play, and prepare versioned releases with recovery instructions. This is an independent project leadership role, not employment at an external studio or a claim of project ownership.
 
 ## Current responsibilities
 

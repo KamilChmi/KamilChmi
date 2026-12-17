@@ -4,10 +4,13 @@
 
 <a name="gameplay-systems-that-hold-up-in-play"></a>
 
-**Kamil Chmielowski · Gameplay programmer · Founder of WIZZARD Interactive**  
+**Kamil Chmielowski · Gameplay & Systems Programmer**  
+**Founder & Game Developer — WIZZARD Interactive**  
+**[Lead Developer — Imperial Roleplay](../experience/imperial-roleplay.md) (independent project)**
+
 Poland · Programming since 2020 · Paid international remote work · [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)
 
-I work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. I can take on a scoped paid feature or a debugging assignment and explain what I tested before handing it back. I lead technical development on [Imperial Roleplay](../experience/imperial-roleplay.md) as a project role, not an employment claim.
+At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. At Imperial Roleplay, I define FiveM gameplay architecture, decide what to build next, implement and integrate Lua systems, diagnose regressions, and prepare releases. Imperial Roleplay is a project role, not an employment claim. I can take on a scoped paid feature or debugging assignment and explain what I tested before handing it back.
 
 **Evidence in 60 seconds**
 
