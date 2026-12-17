@@ -8,7 +8,7 @@ I started with a legacy Windows client that was difficult to build and even hard
 
 [<img src="../assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Offline native DX12 gameplay in Iberia, with the player character and work-in-progress HUD" width="640">](../projects/wizzard4s/dx12-local-world.md)
 
-*Actual frame from my offline HF2 session. The sky, terrain transitions, and HUD still had gaps in this build.*
+*Actual frame from my offline HF2 session, after I took manual control of my character. The sky, terrain transitions, and HUD still had gaps. The frame shows an in-world view and HUD; it doesn't demonstrate movement or establish the graphics API on its own.*
 
 ## What changed
 
@@ -25,7 +25,7 @@ I started with a legacy Windows client that was difficult to build and even hard
 
 [<img src="../assets/evidence/wizzard4s/wizzard4s-early-optimization-before.webp" alt="Earlier Direct3D 9 development gameplay in Iberia with visible vegetation and the legacy HUD" width="640">](https://youtu.be/N_75ZfVTP1o)
 
-[Watch the earlier Direct3D 9 gameplay](https://youtu.be/N_75ZfVTP1o). It shows the world already running, with visible stutter. Its exact source revision isn't known. The native DX12 frame above comes from a different run; this is a development timeline, not a side-by-side performance test.
+[Watch the earlier Direct3D 9 gameplay](https://youtu.be/N_75ZfVTP1o). It shows the world already running, with visible stutter. Its exact source revision isn't known. The native DX12 frame above comes from a different run. Read these in sequence: an already playable historical D3D9 client, then the offline milestone where I regained manual character movement with the native renderer. These captures aren't a controlled performance or visual parity comparison. [Native build and verification details](../projects/wizzard4s/dx12-local-world.md)
 
 ## From access violation to root cause
 

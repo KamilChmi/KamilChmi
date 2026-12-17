@@ -25,10 +25,14 @@ Earlier Stage 02.1.1 recording reviews show part of a race against three AI cars
 
 ### Recorded workshop workflow
 
-[<img src="../assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING in-game dealership development capture" width="640">](https://youtu.be/tvYAvAOxSMk)
+[<img src="../assets/evidence/warsaw-racing/motor-gallery-price-gate.webp" alt="WARSAW RACING: Ardent S6 in Motor Gallery with specifications, price, balance, and the insufficient funds state" width="720">](https://youtu.be/tvYAvAOxSMk)
 
-*In-game dealership capture from a separate development recording. [Watch the Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk).*
+[Motor Gallery](https://youtu.be/tvYAvAOxSMk) shows a car priced above the local balance and the resulting insufficient-funds state. The [full tuning showcase](https://youtu.be/z03YUEdWXWU) shows selecting the Ardent S6, comparing parts and returning to the road after local install feedback. Neither establishes production transactions, race results, or the exact CP10 build.
 
-[Watch the 3:05 local showcase](https://youtu.be/z03YUEdWXWU) or [jump to customization](https://youtu.be/z03YUEdWXWU?t=131). The sequence goes from selecting the Ardent S6 and driving into a service bay to comparing parts, seeing installation and credit feedback, and returning to the road. It shows the local interaction and UI; it does not verify production transactions, race results or the exact CP10 build. [Chapters and technical context](../projects/warsaw-racing/gameplay-showcase.md).
+### MERIDIAN: from destination selection to arrival
+
+[<img src="../assets/evidence/warsaw-racing/meridian-elevator-a.webp" alt="One local run of the MERIDIAN elevator, starting at Fashion Avenue" width="720">](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors)
+
+I selected Sport & Technology from the Fashion Avenue landing and walked into the destination atrium. [See the paired frames and separate commercial walkthrough](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors). This is one local route, not a test of every floor or a hosted multiplayer session.
 
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)

@@ -9,7 +9,15 @@ Poland · Programming since 2020 · Paid international remote work · [chmielows
 
 I work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. I can take on a scoped paid feature or a debugging assignment and explain what I tested before handing it back. I lead technical development on [Imperial Roleplay](../experience/imperial-roleplay.md) as a project role, not an employment claim.
 
-**[Watch the Frost Warden fight](https://youtu.be/r5luXX3pOuk)** · **[Watch the Imperial rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg)** · **[Run the C# sample](../engineering-samples/wizzard-combat-framework/README.md)** · **[Inspect the Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)** · **[Contact me](#contact)**
+**Evidence in 60 seconds**
+
+| Work | See it in play | Inspect the engineering |
+| --- | --- | --- |
+| FORSAKEN · C# and Godot | [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Equipment and merchant UI](../projects/forsaken/visual-showcase.md#gameplay-videos) | [Combat code sample](../engineering-samples/wizzard-combat-framework/README.md) |
+| WARSAW RACING · Luau and Roblox | [Motor Gallery price eligibility](https://youtu.be/tvYAvAOxSMk) · [MERIDIAN elevator sequence](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) | [Handling and workshop case study](../case-studies/warsaw-racing.md) |
+| WIZZARD4S · C++ and DirectX | [Offline DX12 Iberia](../projects/wizzard4s/dx12-local-world.md) · [Historical D3D9 video](https://youtu.be/N_75ZfVTP1o) | [GPU resources and runtime limits](../case-studies/wizzard4s.md) |
+
+[Imperial rescue: recorded solo run](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Lua interaction sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) · [Contact me](#contact)
 
 [Read two annotated code paths and the checks behind them](engineering-walkthroughs.md).
 

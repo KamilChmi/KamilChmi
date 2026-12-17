@@ -2,26 +2,23 @@
 
 **Roblox / Luau · Edited local development gameplay · December 12, 2026 · 3:05**
 
-[<img src="../../assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING in-game development capture inside the Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
+[<img src="../../assets/evidence/warsaw-racing/motor-gallery-price-gate.webp" alt="WARSAW RACING: Ardent S6 in Motor Gallery with specifications, price, balance, and the insufficient funds state" width="720">](https://youtu.be/tvYAvAOxSMk)
 
-*Actual Motor Gallery development capture. The linked dealership showcase is separate from the December 12 tuning recording below.*
+[Watch the standalone Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk). The 58,000 CR Ardent S6 is shown against 50,000 CR available; the UI blocks the purchase and displays the shortfall. That's one local example of price eligibility, not proof of purchase persistence.
 
-[Watch the Gameplay & Tuning Showcase on YouTube](https://youtu.be/z03YUEdWXWU). The recorded showcase is available on YouTube. Its exact playable place revision has not been established; the separate CP10 audit documents implementation, not the identity of this build.
+[Watch the full Gameplay & Tuning Showcase](https://youtu.be/z03YUEdWXWU). It's a separate local recording. Its exact playable place revision has not been established; the CP10 audit documents implementation, not the identity of this build.
 
-**YouTube Short:** [I Built Car Physics in Roblox](https://www.youtube.com/shorts/alv5yXP1n0g) shows drift, acceleration and a close-up of the recorded HUD. It is a promotional cut of real gameplay, not additional physics or benchmark verification.
+**YouTube Short:** [I Built Car Physics in Roblox](https://www.youtube.com/shorts/alv5yXP1n0g) shows drift and acceleration with a close-up of the recorded HUD. It is not a controlled physics test.
 
 ## Chapter guide
 
-Approximate chapter ranges checked against the edited local export.
-
-| Jump to | Approximate range | What to look for |
-| --- | --- | --- |
-| [Motor Gallery](https://youtu.be/z03YUEdWXWU?t=0) | 00:00–00:29 | Vehicle selection and first drive |
-| [City driving](https://youtu.be/z03YUEdWXWU?t=30) | 00:30–01:08 | Switching cars and driving through intersections |
-| [Driving and telemetry](https://youtu.be/z03YUEdWXWU?t=70) | 01:10–01:46 | Acceleration, changing gears and the vehicle HUD |
-| [Workshop entry](https://youtu.be/z03YUEdWXWU?t=110) | 01:50–02:10 | Selecting the Ardent S6 and driving it into the workshop |
-| [Vehicle customization](https://youtu.be/z03YUEdWXWU?t=131) | 02:11–02:37 | Comparing options, installing parts and the displayed credit balance |
-| [Post-workshop drive](https://youtu.be/z03YUEdWXWU?t=158) | 02:38–03:05 | Returning to the street, accelerating and drifting |
+| Sequence | What to look for |
+| --- | --- |
+| Motor Gallery | Vehicle selection and first drive |
+| City driving and telemetry | Changing gears, acceleration, and the live vehicle HUD |
+| Workshop entry | Selecting the Ardent S6 and driving it into the service bay |
+| Vehicle customization | Comparing options, installing parts, and the displayed credit balance |
+| Post-workshop drive | Returning to the street, accelerating, and drifting |
 
 ## Motor Gallery and the driving HUD
 
@@ -35,9 +32,29 @@ The driving sequence moves through multi-lane streets and marked intersections w
 
 ## WIZZARD Performance workshop
 
+[<img src="../../assets/evidence/warsaw-racing/workshop-parts-and-stats.webp" alt="Workshop gameplay: parts, vehicle preview and comparison values" width="720">](https://youtu.be/z03YUEdWXWU)
+
 The showcase follows the Ardent S6 into a physical service bay. A contextual interaction opens the workshop, where the 3D vehicle preview, parts categories, descriptions, comparison values and camera controls share one view. Examples shown include the 2.5 I5 Turbo, High Flow Air Filter, Reinforced Cooling, Race / Adjustable transmission, Limited Slip differential, Drift suspension, Mesh / Cross wheels, Track Splitter and Stage 2 Lightweight Package. The suspension comparison presents setup values such as ride height and spring parameters; they are not physical measurements.
 
 The sequence shows local installation feedback and the on-screen Studio balance changing from 1,000,000 to 961,630 credits before the player closes the interface and returns to driving. This connects vehicle configuration, preview and contextual UI to the same local play session. It does not isolate a handling change caused by an individual part. The [CP10 workshop implementation](vehicle-physics.md#workshop-and-tuning) separately documents compatibility, ownership and revision checks, the parked-state installation gate and recovery attempts. The [fleet and profile notes](multiplayer-and-persistence.md) describe what would require separate hosted verification.
+
+## Driving and telemetry
+
+[<img src="../../assets/evidence/warsaw-racing/local-drift-and-telemetry.webp" alt="Local driving sequence: car sliding with the speed and gear HUD visible" width="720">](https://youtu.be/z03YUEdWXWU)
+
+The HUD displays the speed and gear while the car slides. This comes from the same tuning showcase. There is no matched before/after drive to isolate a tuning effect.
+
+## MERIDIAN elevator and commercial interiors
+
+<img src="../../assets/evidence/warsaw-racing/meridian-elevator-a.webp" alt="MERIDIAN Elevator A with current floor 2 Fashion Avenue and the destination controls" width="720">
+
+<img src="../../assets/evidence/warsaw-racing/meridian-sport-technology-atrium.webp" alt="Player emerges into the Sport and Technology atrium in the same elevator recording" width="720">
+
+In one local run, I opened Elevator A on **Floor 2 / Fashion Avenue**, selected **Floor 3 / Sport & Technology**, and walked into the destination atrium. The two images are from the same sequence, not independent tests. I cropped out the Roblox Studio chrome and player list. This does not verify all destinations, edge cases, or multiplayer.
+
+<img src="../../assets/evidence/warsaw-racing/meridian-commercial-interiors.webp" alt="MERIDIAN commercial storefronts and concourse from a separate local walkthrough" width="720">
+
+*Separate local architecture capture showing the storefronts and concourse. It does not show active store transactions. The raw development recordings remain private.*
 
 ## What this evidence supports
 

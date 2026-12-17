@@ -8,9 +8,11 @@ These eight screenshots are from my development captures. Their original filenam
 
 ## Gameplay videos
 
-These recordings show local development gameplay from an unreleased project. They are separate from the eight stills below and do not establish an exact build or C.1.1 runtime acceptance. YouTube’s custom thumbnails are AI-assisted promotional artwork, not frames from the recordings.
+These are local development recordings. The linked frames are sampled from actual gameplay, not YouTube's promotional artwork. An edited recording establishes the interactions visible in that run, not an exact build or later runtime acceptance.
 
 ### Frost Warden — complete three-phase fight
+
+[<img src="../../assets/evidence/forsaken/frost-warden-phase-two-gameplay.webp" alt="FORSAKEN: Frost Warden and player in close combat, with a circular attack cue and the ability HUD" width="720">](https://youtu.be/r5luXX3pOuk)
 
 [Watch the full encounter](https://youtu.be/r5luXX3pOuk) · [Watch the 20 HP Short](https://www.youtube.com/shorts/4gOMYCCvqSc). The recording follows **The Guardian**, **Frozen Wrath** and **Eternal Winter**, with third-person sword combat, fire and frost effects, attack telegraphs, changing health and resource bars, and visible ability and cooldown feedback. The encounter ends in victory with **20 HP** remaining. The Short is an edit of the same encounter, not a second run.
 
@@ -26,17 +28,29 @@ The published edit uses original FORSAKEN compositions re-rendered with newly sy
 
 ### FORSAKEN — Inventory & Equipment
 
+[<img src="../../assets/evidence/forsaken/equipment-v4-loadout.webp" alt="Equipment V4: character preview with gear slots, item icons, and visible stats" width="300">](https://www.youtube.com/shorts/wIWVmmwS5jA)
+
 [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA). This Short shows local inventory and equipment interactions. It does not establish a completed purchase, equipment retention, or an exact installed build. [Item systems notes](rpg-item-systems.md) · [Later equipment and world work](equipment-and-world-evolution.md)
 
 ### FORSAKEN — Exploring Ashenhold | Godot 3D RPG
+
+[<img src="../../assets/evidence/forsaken/ashenhold-market-approach.webp" alt="Ashenhold at player scale: the market street with stalls, nearby buildings, and the Waygate" width="720">](https://youtu.be/E1isOMbNfB4)
 
 [Watch Exploring Ashenhold on YouTube](https://youtu.be/E1isOMbNfB4). A third-person walkthrough shows the modular city environment at player scale: streets, structures, and the Waygate area. See the [world architecture notes](world-architecture.md) for what has separately been documented and tested.
 
 ### FORSAKEN — NPC Dialogue & Weapon Shop | Godot RPG
 
+[<img src="../../assets/evidence/forsaken/weapon-shop-steel-claymore.webp" alt="Weapon Shop development capture: Steel Claymore preview and weapon statistics" width="300">](https://www.youtube.com/shorts/CXrHChE6EGE)
+
 [Watch NPC Dialogue & Weapon Shop on YouTube](https://youtu.be/6Cz6QfX5p_A). A weapons merchant opens the shop interface; the player browses swords and their displayed stats, then opens a separate NPC dialogue near the Waygate. See the [NPC systems](npc-systems.md) and [item engineering notes](rpg-item-systems.md). The recording does not show a completed purchase or validate equipment persistence, progression, or multiplayer.
 
 **YouTube Short:** [Building an RPG Weapon Shop in Godot](https://www.youtube.com/shorts/CXrHChE6EGE) is a vertical excerpt of the merchant interface. Use the full recording above for context; neither demonstrates a completed purchase.
+
+### Ashenhold after dark
+
+<img src="../../assets/evidence/forsaken/ashenhold-night-street.webp" alt="Ashenhold at night: lanterns light the street, and the HUD reads Night / Clear" width="720">
+
+*Local capture dated December 17. I cropped the desktop border; the lighting and HUD are unchanged. This frame shows nighttime architecture and one clear-weather state. It doesn't show a day-to-night transition, weather changing, or acceptance of BLACK WORLD HF2.* [Day/night and weather implementation](dynamic-world-systems.md)
 
 ## A. World building & environment design
 

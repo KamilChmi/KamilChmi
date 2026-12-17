@@ -6,7 +6,7 @@ I started with a character and a boss fight. Once a swing had to follow the blad
 
 [Watch the Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Engineering index](../projects/forsaken/README.md) · [PIPELINE 4.0 case study](../projects/forsaken/pipeline-4.md)
 
-[<img src="../assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="FORSAKEN gameplay: Frost Warden phase two, ability bars, and blue ground telegraph" width="640">](https://youtu.be/r5luXX3pOuk)
+[<img src="../assets/evidence/forsaken/frost-warden-phase-two-gameplay.webp" alt="FORSAKEN: Frost Warden and player in close combat, with a circular attack cue and the ability HUD" width="720">](https://youtu.be/r5luXX3pOuk)
 
 *Actual gameplay from an earlier development recording. It is not a BLACK WORLD HF2 capture. The recorded fight reaches all three phases and ends in a victory with 20 HP.*
 
@@ -22,11 +22,17 @@ I started with a character and a boss fight. Once a swing had to follow the blad
 
 ## Selected visual evidence
 
-![Development gameplay of Ashenhold's market, stalls and timber buildings](../assets/evidence/forsaken/forsaken-ashenhold-market.png)
+[<img src="../assets/evidence/forsaken/ashenhold-night-street.webp" alt="Ashenhold night development capture with practical lighting and a local Night / Clear HUD" width="720">](../projects/forsaken/visual-showcase.md#ashenhold-after-dark)
 
-*Earlier in-engine Ashenhold capture. It shows the city at player scale, not acceptance of the later capital rebuild.*
+I used the [Ashenhold walkthrough](https://youtu.be/E1isOMbNfB4) to show the city at player scale. The separate nighttime capture shows one lighting state, not a weather transition or acceptance of the later HF2 installer.
 
-[Frost Warden](https://youtu.be/r5luXX3pOuk) · [Equipment V4](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Weapon merchant](https://youtu.be/6Cz6QfX5p_A) · [Recording and screenshot notes](../projects/forsaken/visual-showcase.md)
+| Interaction | What to look for |
+| --- | --- |
+| [Frost Warden combat](https://youtu.be/r5luXX3pOuk) | Telegraphs, changing cooldowns, phase transitions, and the recorded victory. |
+| [Equipment V4](https://www.youtube.com/shorts/wIWVmmwS5jA) | Character preview, slot layout, and item stats. |
+| [Weapon Shop](https://www.youtube.com/shorts/CXrHChE6EGE) | A sword preview and readable item stats. Not a completed purchase or persistence test. |
+
+[More gameplay frames and capture notes](../projects/forsaken/visual-showcase.md)
 
 ## From boss prototype to RPG architecture
 

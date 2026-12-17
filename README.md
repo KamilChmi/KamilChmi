@@ -10,9 +10,9 @@ I'm an independent game developer and the founder of WIZZARD Interactive. I buil
 
 ## Currently developing
 
-- **[FORSAKEN](#forsaken):** I'm developing a dark fantasy action RPG in Godot .NET. I work on combat, equipment, and a dynamic world in Godot Forward+. [Read the engineering case study](case-studies/forsaken.md) for what runs locally and how I keep updates recoverable.
-- **[WIZZARD4S](#wizzard4s):** I'm modernizing a legacy MMORPG client in native C++. I've moved my character in Iberia in the offline DirectX 12 build. [Read the engineering case study](case-studies/wizzard4s.md) for what I had to rebuild and which tests still don't pass.
-- **[WARSAW RACING](#warsaw-racing):** I'm connecting vehicle handling, workshop tuning, and a custom purchasing interface in Roblox Studio. The [Motor Gallery](https://youtu.be/tvYAvAOxSMk) shows the dealership I built.
+- **[FORSAKEN](#forsaken):** I'm building combat, equipment, and a dynamic world in Godot .NET.
+- **[WIZZARD4S](#wizzard4s):** I'm bringing an inherited C++ MMORPG client back to playable offline Iberia on native DirectX 12.
+- **[WARSAW RACING](#warsaw-racing):** I'm building vehicle handling, workshop tuning, and dealership UI in Roblox Studio.
 
 <a name="game-development"></a>
 
@@ -20,45 +20,29 @@ I'm an independent game developer and the founder of WIZZARD Interactive. I buil
 
 ### FORSAKEN
 
-**Godot .NET / C# · Original third-person dark fantasy action RPG in development**
+**Godot .NET / C# · Dark fantasy action RPG in development**
 
-I develop the combat, equipment, and world systems for FORSAKEN. I wanted queued inputs to remain responsive without letting players cancel a committed swing. The combat system buffers input, checks stamina and cooldowns before executing, and samples blade contact from the animated pose.
+[<img src="assets/evidence/forsaken/frost-warden-phase-two-gameplay.webp" alt="FORSAKEN: Frost Warden and player in close combat, with a circular attack cue and the ability HUD" width="640">](https://youtu.be/r5luXX3pOuk)
 
-[<img src="assets/evidence/forsaken/forsaken-frost-warden-phase-2.png" alt="FORSAKEN gameplay: Frost Warden phase two, ability cooldowns and a ground attack telegraph" width="640">](https://youtu.be/r5luXX3pOuk)
-
-[Watch the full encounter](https://youtu.be/r5luXX3pOuk). The recording shows all three phases and a victory with **20 HP** remaining. It does not verify the hit-detection internals or acceptance of later builds.
-
-[Visual showcase](projects/forsaken/visual-showcase.md) · [Case study](case-studies/forsaken.md) · [Gameplay](projects/forsaken/gameplay-systems.md) · [World architecture](projects/forsaken/world-architecture.md) · [Technical art](projects/forsaken/technical-art.md) · [Patch delivery](projects/forsaken/development-infrastructure.md) · [Project documentation](projects/forsaken/README.md)
-
-**Watch:** [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA) · [Exploring Ashenhold](https://youtu.be/E1isOMbNfB4) · [NPC Dialogue & Weapon Shop](https://youtu.be/6Cz6QfX5p_A) · [What the videos demonstrate](projects/forsaken/visual-showcase.md#gameplay-videos)
-
-**[RPG engineering case study](case-studies/forsaken.md)** · [BLACK FORGE](projects/forsaken/black-forge.md) · [Dynamic world and lighting](projects/forsaken/dynamic-world-systems.md) · [PIPELINE 4.0](projects/forsaken/pipeline-4.md)
+I built combat around committed attacks and responsive inputs. This run shows three boss phases and a win with 20 HP left. [RPG case study](case-studies/forsaken.md) · [Equipment, merchant, and world footage](projects/forsaken/visual-showcase.md)
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
 ### WIZZARD4S
 
-**C++ / Win32 / Direct3D 9 and 12 / MSVC v143 / SQL Server · Local modernization of third-party MMORPG technology**
+**C++ / Win32 · Local Direct3D 9 to native DirectX 12 modernization**
 
-I work on the legacy build, renderer integration, and crash diagnosis. In the first verified native DX12 offline milestone, I entered Iberia and moved my character. WorldSmoke and WorldStability passed on that build. Full rendering parity, multiplayer, and production readiness are not established.
+[<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="WIZZARD4S: player character and work-in-progress HUD during the offline native DX12 Iberia session" width="640">](projects/wizzard4s/dx12-local-world.md)
 
-[<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="WIZZARD4S development gameplay: moving a character through Iberia in the offline native DirectX 12 client" width="640">](projects/wizzard4s/dx12-local-world.md)
-
-**[Read the flagship engineering case study](case-studies/wizzard4s.md)** · [Offline DX12 gameplay](projects/wizzard4s/dx12-local-world.md) · [GPU resources](projects/wizzard4s/gpu-resource-management.md) · [Runtime verification](projects/wizzard4s/runtime-verification.md)
-
-I also measured an earlier **Direct3D 9** build: the mean billboard CPU phase dropped from **89.301 to 18.764 ms** across two local traces. The later trace averaged **4.70 successful Present events/sec**. This wasn't a controlled benchmark or a DX12 performance result. [Trace methodology and limits](projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Historical footage](https://youtu.be/N_75ZfVTP1o)
+I entered Iberia and moved my character in the offline native DX12 build. The migration and multiplayer aren't verified as complete. [Native engine case study](case-studies/wizzard4s.md) · [Historical Direct3D 9 footage](https://youtu.be/N_75ZfVTP1o)
 
 ### WARSAW RACING
 
-**Roblox / Luau · Vehicle gameplay, urban driving and workshop customization**
+**Roblox / Luau · Driving, workshop tuning, and urban systems**
 
-I wanted changes made in the workshop to affect how a car drives. The custom Luau handling layer calculates steering and tire forces; Roblox integrates the resulting motion. The recorded tuning showcase shows part installation followed by a drive. It does not verify purchase persistence after a restart.
+[<img src="assets/evidence/warsaw-racing/motor-gallery-price-gate.webp" alt="WARSAW RACING: Ardent S6 in Motor Gallery with specifications, price, balance, and the insufficient funds state" width="640">](https://youtu.be/tvYAvAOxSMk)
 
-[<img src="assets/evidence/warsaw-racing/warsaw-motor-gallery-development.webp" alt="WARSAW RACING development capture inside the original Motor Gallery dealership" width="640">](https://youtu.be/tvYAvAOxSMk)
-
-[Watch Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Watch the tuning flow](https://youtu.be/z03YUEdWXWU?t=131) · [Gameplay chapters and evidence](projects/warsaw-racing/gameplay-showcase.md)
-
-[Case study](case-studies/warsaw-racing.md) · [Vehicle physics](projects/warsaw-racing/vehicle-physics.md) · [Race systems and rivals](projects/warsaw-racing/racing-systems.md)
+I built a dealership UI that pairs the 3D car with specs, price, and purchase eligibility. [Engineering case study](case-studies/warsaw-racing.md) · [MERIDIAN elevator, tuning, and driving](projects/warsaw-racing/gameplay-showcase.md)
 
 ## Latest development updates
 
