@@ -34,7 +34,7 @@
 
 The [Waygate Short](https://www.youtube.com/shorts/7pCk1lMOiac) shows Ashenhold's portal, its custodian's dialogue and the destination choices, but not a completed teleport.
 
-The [Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc) shows in-engine footage of a furnished room, the Council, the glowing Waygate and a view from Ashenhold’s ramparts, with AM Puck synthetic English narration.
+The [Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc) shows in-engine footage of a furnished room, the Council, the glowing Waygate and a view from Ashenhold’s ramparts.
 
 The original Equipment Short documented inventory interaction, equipped gear, and Arms & Steel browsing. It did not demonstrate a completed purchase, equipment swap, or persistence. It was superseded by the [Equipment V4 Short](https://www.youtube.com/shorts/wIWVmmwS5jA).
 

@@ -14,7 +14,7 @@ A GLB can carry the mesh, skin and clips together. In a browser integration, the
 
 ## From character rig to contact pose
 
-The Forsaken Knight and Frost Warden each have a documented 26-bone rig and 40 embedded clips per character GLB. Geometry, UVs, skinning, materials, animation and validation form one production workflow that also brings original weapon models and environment geometry into Godot. AI-assisted and procedural production contribute to that inventory; it is not a record of what one person made by hand.
+The Forsaken Knight and Frost Warden each have a documented 26-bone rig and 40 embedded clips per character GLB. Geometry, UVs, skinning, materials, animation and validation form one production workflow that also brings original weapon models and environment geometry into Godot. The inventory includes procedural production and is not a record of what one person made by hand.
 
 Foot placement anchors to the ground in world space: inverse kinematics, leg constraints and pelvis adjustment keep feet from floating through changes in height. A separate arm and wrist pass corrects the grip for two-handed actions. The physics clock evaluates the final pose before gameplay samples the blade. Physics still owns character movement; blending and the shader-driven cloak make that movement read clearly without changing the combat rules. See [final-pose contact](gameplay-systems.md#final-pose-weapon-contact).
 
@@ -47,7 +47,7 @@ Python tooling supports asset generation, inventory and validation. Exports are 
 
 Skeletal tracks use quaternion interpolation and blending; foot placement anchors contact in world space with pelvis correction. Ground IK and two-handed grip corrections feed the final pose used by physics-synchronized blade sampling. The cloak presentation uses a shader. Procedural animation is not motion capture.
 
-The NPC library uses documented 26-bone rigs with 24 clips each, separate from the earlier Knight/Warden assets. The C.1.1 candidate documents 14 redesigned NPC models (678,434 triangles across the library, six shared 2048² PBR atlas maps), and six new weapon-and-sheath pairs (17,472 triangles). These are version-specific audit counts; assets combine procedural and AI-assisted production, review and manual integration. Runtime and artistic acceptance remain pending. [City inventory](world-architecture.md) · [Item attachment and weapon parameters](rpg-item-systems.md)
+The NPC library uses documented 26-bone rigs with 24 clips each, separate from the earlier Knight/Warden assets. The C.1.1 candidate documents 14 redesigned NPC models (678,434 triangles across the library, six shared 2048² PBR atlas maps), and six new weapon-and-sheath pairs (17,472 triangles). These are version-specific audit counts; assets combine procedural production, review and manual integration. Runtime and artistic acceptance remain pending. [City inventory](world-architecture.md) · [Item attachment and weapon parameters](rpg-item-systems.md)
 
 ## BLACK FORGE asset accounting
 

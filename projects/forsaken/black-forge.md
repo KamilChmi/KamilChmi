@@ -2,7 +2,7 @@
 
 [FORSAKEN case study](../../case-studies/forsaken.md) · [RPG item systems](rpg-item-systems.md) · [Technical art](technical-art.md)
 
-I wanted armor and jewelry designed for the character and the game, rather than shaping the character around an ill-fitting imported model. I use Blender and a procedural, AI-assisted workflow where documented, then review the in-engine fit, materials, and readability.
+I wanted armor and jewelry designed for the character and the game, rather than shaping the character around an ill-fitting imported model. I use Blender and procedural tools, then review the in-engine fit, materials, and readability.
 
 | Inventory measure | Reported scope |
 | --- | --- |

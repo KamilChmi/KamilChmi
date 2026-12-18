@@ -4,12 +4,12 @@ At speed, the same steering input should not command the same road-wheel angle i
 
 ## From input to wheel forces
 
-The server ties a player’s input to the active driver session and vehicle. AI controllers supply equivalent steering and pedal requests through a separate server path. Before each Roblox simulation step, the contact model calculates the handling forces; the HUD and other presentation read derived gear, RPM and steering state rather than treating raw key presses as vehicle telemetry.
+The server ties a player’s input to the active driver session and vehicle. Opponent controllers supply equivalent steering and pedal requests through a separate server path. Before each Roblox simulation step, the contact model calculates the handling forces; the HUD and other presentation read derived gear, RPM and steering state rather than treating raw key presses as vehicle telemetry.
 
 ```mermaid
 flowchart TD
     H["Player input"] --> V["Driver session and vehicle validation"]
-    A["Server race AI: steer, throttle, brake"] --> C["Vehicle controls"]
+    A["Server opponent controller: steer, throttle, brake"] --> C["Vehicle controls"]
     V --> C
     P["Vehicle profile, tuning and damage modifiers"] --> D["Drivetrain and steering"]
     C --> D

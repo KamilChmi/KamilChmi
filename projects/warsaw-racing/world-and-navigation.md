@@ -16,7 +16,7 @@ The [December 12 urban driving sequence](https://youtu.be/z03YUEdWXWU?t=30) and 
 
 A separate navigation module in the place implements A*: it prioritizes accumulated route distance plus a straight-line estimate in a binary min-heap. It searches an eight-neighbor road-cell grid, prevents diagonal shortcuts past blocked corners, reconstructs the route from predecessor links, and removes collinear points from the display polyline. It can decline an off-road or unreachable destination instead of drawing a direct line through non-road terrain.
 
-The older grid contains 32,376 passable cells; an independent static graph check found one connected component under the module’s neighbor rules. This verifies graph connectivity, not that a car can traverse every path. The navigation interface is initialized by a disabled legacy client entry, not by the active CP10 driving client. Do not equate this implementation with operational metropolitan GPS or the race AI’s event-specific driving paths.
+The older grid contains 32,376 passable cells; an independent static graph check found one connected component under the module’s neighbor rules. This verifies graph connectivity, not that a car can traverse every path. The navigation interface is initialized by a disabled legacy client entry, not by the active CP10 driving client. Do not equate this implementation with operational metropolitan GPS or the opponents’ event-specific driving paths.
 
 ## Physical residential doors
 

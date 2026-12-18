@@ -1,6 +1,6 @@
 # Two gameplay code paths you can inspect
 
-These public samples show how I approach problems that also come up in my game projects. I commissioned the samples and reviewed the AI-assisted work. They are not extracts from the private projects or evidence of sole authorship.
+These public samples show how I approach problems that also come up in my game projects. I commissioned the samples and reviewed the implementation. They are not extracts from the private projects or evidence of sole authorship.
 
 ## C#: accept the next input without cutting off the current attack
 

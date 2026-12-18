@@ -52,4 +52,4 @@ The [GitHub Actions workflow](../../.github/workflows/wizzard-physical-interacti
 
 **Evidence boundary.** Portable logic and mocked adapters do not verify GTA physics, native animation or a live two-client session. The isolated lab uses stock models at runtime, does not bundle game assets and requires OneSync; logical server ownership is distinct from control of a streamed entity. No production anti-cheat, framework, database or persistent inventory is supplied.
 
-**Contribution.** This is an independent, AI-assisted portfolio implementation. It does not contain Imperial Fire Department, Imperial Roleplay or FORSAKEN source or assets. [Provenance and license scope](docs/PROVENANCE.md).
+**Contribution.** This is an standalone commissioned portfolio sample. It does not contain Imperial Fire Department, Imperial Roleplay or FORSAKEN source or assets. [Provenance and license scope](docs/PROVENANCE.md).

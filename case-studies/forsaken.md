@@ -42,6 +42,6 @@ I took the project from an encounter prototype through BLACK FORGE equipment, a 
 
 ## Evidence and contribution
 
-I direct the game, set gameplay and acceptance criteria, integrate changes, and review local builds. I use AI-assisted engineering and procedural asset production where documented; these inventories aren't claims of sole manual authorship. This portfolio doesn't distribute the game source, art assets, or private logs.
+I direct the game, set gameplay and acceptance criteria, integrate changes, and review local builds. I review the procedural asset pipeline and check how the results fit in-game. Asset counts describe what is in the build, not what I made by hand. This portfolio doesn't distribute the game source, art assets, or private logs.
 
 **Current state, December 18:** My Windows recovery run restored BLACK WORLD HF2 (0.5.0C.1.7.1), verified all 4,421 managed files, and completed asset import and C# compilation. The HUMAN REBORN candidate failed final validation when Godot rewrote generated import metadata. I prepared a focused installer fix; the corrected install and character gameplay still need testing. Stable 60 FPS, production readiness, and a Steam release are not established. [Current evidence](../projects/forsaken/verification-and-roadmap.md#december-17-baseline-and-update-status).

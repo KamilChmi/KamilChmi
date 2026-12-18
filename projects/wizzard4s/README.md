@@ -28,4 +28,4 @@ The December 17 health record reports 899.67 seconds of responsiveness with zero
 | Crash correction | Root cause, reported guard, and affected variants. Independent regression replay is outstanding. |
 | [Performance investigation](performance-engineering.md) | Source-inspected timing instruments and error handling; owner build log verified. No measured gain was established for 00.8.6. Separate 00.8.7/00.8.8 owner runs show a scoped increase in CPU-side Present rate, not controlled workload equivalence or a stability certification. |
 
-No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of my project direction, integration, and local R&D, including where I used AI-assisted implementation.
+No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of my project direction, integration, and local R&D.

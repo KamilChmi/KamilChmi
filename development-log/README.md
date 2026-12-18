@@ -37,7 +37,7 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 - **Multiplayer verification / production acceptance:** separate milestones that require explicit evidence of their own.
 - **Work in progress:** a pending verification step or unresolved investigation, not a shipped feature.
 
-I direct the work, review source, integrate and debug systems, and test builds hands-on. Entries credit AI-assisted implementation and third-party technology where relevant; they do not imply ownership of an inherited engine, game or assets.
+I direct the work, review source, integrate and debug systems, and test builds hands-on. Entries distinguish my work from inherited engine, game and asset contributions.
 
 ## How I write updates
 

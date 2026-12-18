@@ -59,10 +59,10 @@ In one local run, I opened Elevator A on **Floor 2 / Fashion Avenue**, selected 
 ## What this evidence supports
 
 - **December 12 showcase:** local, edited vehicle selection, urban driving and a workshop interaction sequence; not uninterrupted acceptance.
-- **Historical owner footage:** earlier AI race and drift practice observations; separate from this showcase and CP10.
+- **Historical owner footage:** earlier race against computer-controlled opponents and drift practice observations; separate from this showcase and CP10.
 - **CP10 source inspection:** vehicle simulation, racing and drift scoring, fleet and workshop architecture. The original place, scripts, assets and other recordings remain private.
 
-No new evidence is claimed for completed AI races, competitive results or drift scoring, matchmaking, multi-human sessions, save/rejoin, production spend or payout, purchase atomicity or rollback, damage and repair acceptance, every tuning modifier, metropolitan GPS, exhaustive traversal, frame rate, real-world dynamics correlation or release readiness. See the [verification ledger](verification.md).
+No new evidence is claimed for completed races against computer-controlled opponents, competitive results or drift scoring, matchmaking, multi-human sessions, save/rejoin, production spend or payout, purchase atomicity or rollback, damage and repair acceptance, every tuning modifier, metropolitan GPS, exhaustive traversal, frame rate, real-world dynamics correlation or release readiness. See the [verification ledger](verification.md).
 
 [Project case study](../../case-studies/warsaw-racing.md) · [Engineering notes](README.md) · [Game development recruitment](../../recruitment/game-development.md)
 

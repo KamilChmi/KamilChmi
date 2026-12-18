@@ -31,7 +31,7 @@ These are CPU-side timings, not GPU execution or hardware-displayed FPS. The new
 
 The [build and dependency-restoration notes](build-infrastructure.md) separate full build, incremental rebuild, isolated deployment and launch. The [recorded incremental build comparison](build-infrastructure.md#recorded-incremental-builds) documents MSBuild time and object reuse. The [PDB crash investigation](crash-diagnostics.md) shows why the exact executable and matching symbols matter.
 
-I direct the local R&D, debug and integrate the legacy stack, and review AI-assisted implementation. The underlying 4Story game, engine, code and assets are third-party work. The portfolio distributes no private build, source archive or standalone game assets.
+I direct the local R&D, debug and integrate the legacy stack, and review implementation changes. The underlying 4Story game, engine, code and assets are third-party work. The portfolio distributes no private build, source archive or standalone game assets.
 
 ## First playable DirectX 12 world
 

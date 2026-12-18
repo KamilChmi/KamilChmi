@@ -9,7 +9,7 @@ A driver’s steering, braking and throttle become wheel forces. The simulated m
 | Engineering challenge | Inside the implementation |
 | --- | --- |
 | [Shape the car’s response at the contact patch](vehicle-physics.md) | Input ownership, torque curves, Ackermann steering, surface grip, damage and workshop setup |
-| [Make the race result follow the actual drive](racing-systems.md) | Ordered checkpoint sweeps, route projection, physical AI opponents, drift scoring and results |
+| [Make the race result follow the actual drive](racing-systems.md) | Ordered checkpoint sweeps, route projection, physics-driven opponents, drift scoring and results |
 | [Turn a garage record into a simulated vehicle](multiplayer-and-persistence.md) | Driver and vehicle identity, staged fleet lifecycle and server-side profile boundaries |
 | [Connect roads, districts and physical spaces](world-and-navigation.md) | World geometry, residential doors, embedded A* and a separate preview topology |
 | [Separate CP10 inspection from earlier gameplay](verification.md) | Reproduced inventory, active-versus-legacy distinction, prior footage and unresolved checks |

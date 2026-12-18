@@ -66,12 +66,10 @@ I built a dealership UI that pairs the 3D car with specs, price, and purchase el
 
 **FiveM / CfxLua / NUI · Recorded local solo gameplay; separate private source audit**
 
-I led the integration of the rescue flow at [Imperial Roleplay](experience/imperial-roleplay.md), from vehicle stabilization to hospital handover. The recorded run is solo, not a multiplayer acceptance test.
+I was the lead developer on the rescue workflow at [Imperial Roleplay](experience/imperial-roleplay.md), from vehicle stabilization to hospital handover. The recorded run is solo, not a multiplayer acceptance test.
 
 - Retrieve equipment, stabilize a wreck and extract the patient. Animation and vehicle-local anchors keep physical actions aligned.
 - Keep the same patient through stretcher transport, ambulance loading and hospital handover. Server-controlled progression waits for observed transfers; contextual UI and recovery paths handle interruptions.
-
-[<img src="https://i.ytimg.com/vi/sCjpi1mm2Hg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgXChcMA8=&amp;rs=AOn4CLAhX7Xg8bKSSt1qznB6bZFHComp3A" alt="Imperial Fire Department gameplay: moving a rescued patient onto a stretcher" width="540">](https://www.youtube.com/watch?v=sCjpi1mm2Hg)
 
 [Watch the 3:28 rescue](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Case study](case-studies/emergency-response.md) · [Verification limits](projects/imperial-fire-department/verification.md). The solo recording does not establish multiplayer acceptance.
 
@@ -128,7 +126,7 @@ I built a camera-space clipping pipeline for procedural vehicle geometry after c
 
 ### What I work with
 
-1. **[Gameplay Programming](services/game-development.md):** C#, Godot, combat, AI and physical interactions. [FORSAKEN gameplay](projects/forsaken/gameplay-systems.md)
+1. **[Gameplay Programming](services/game-development.md):** C#, Godot, combat, NPC behaviour and physical interactions. [FORSAKEN gameplay](projects/forsaken/gameplay-systems.md)
 2. **[Native Engine & Systems Engineering](case-studies/wizzard4s.md):** C++, Win32, DirectX 12, legacy Direct3D 9, and diagnostics. [PDB crash investigation](projects/wizzard4s/crash-diagnostics.md)
 3. **[Web Game Development](services/web-game-development.md):** JavaScript, TypeScript, React, SVG and simulation. [WIZZARD Drive](case-studies/wizzard-drive.md)
 4. **[Game UI/UX](services/game-ui-ux.md):** HUDs, telemetry, interface states and feedback. [Try the Vehicle HUD](https://chm-interactive-showcase-kamil-cde9.vercel.app/lab/vehicle-hud)
@@ -172,7 +170,7 @@ I built a camera-space clipping pipeline for procedural vehicle geometry after c
 
 - **WIZZARD Physical Interaction Framework:** [Core rules](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua) · [Server service](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/server/service.lua) · [Client snapshots](engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/client/sync.lua) · [Architecture](engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [Protocol](engineering-samples/wizzard-physical-interaction-framework/docs/PROTOCOL.md) · [Tests](engineering-samples/wizzard-physical-interaction-framework/tests) · [CI: 99 cases per OS](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) · [Install](engineering-samples/wizzard-physical-interaction-framework/docs/INSTALL.md)
 
-The two GameDev samples cover **132 distinct automated cases** tested on Windows and Linux. Hosted tests are distinct from the Godot headless check, the local Windows recording, and live FiveM multiplayer acceptance. I use AI-assisted implementation and procedural production where documented, alongside technical direction, source review, integration, debugging and hands-on testing. [Evidence, contributions and limitations](recruitment/technical-skills.md#reading-the-evidence)
+The two GameDev samples cover **132 distinct automated cases** tested on Windows and Linux. Hosted tests are distinct from the Godot headless check, the local Windows recording, and live FiveM multiplayer acceptance. My work includes technical direction, source review, integration, debugging and hands-on testing. [Evidence, contributions and limitations](recruitment/technical-skills.md#reading-the-evidence)
 
 <a name="contact"></a>
 

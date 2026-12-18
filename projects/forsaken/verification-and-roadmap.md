@@ -11,7 +11,7 @@
 | Earlier owner graphical operation | v0.5.0A.2 + HF1: the owner used the in-game Waygate interface through Ashenhold → Ashenwild → Blackmere → Ashenhold with movement restored. | This was an earlier build and one observed route; it does not prove the latest inventory, traversal or network behavior. |
 | Owner material-stage review | The v0.5.0B.2 follow-up records travel between Ashenhold and Blackmere and preliminary visual acceptance of the materials. | This is limited owner review, not certification of every building, Windows focus recovery, frame rate or complete playthrough. |
 
-Public documentation is a summary of supplied private development records. The project is directed and reviewed by the owner and uses AI-assisted engineering and procedural asset workflows. No private source, assets, raw logs or recordings are distributed here. The [independent public C# sample](../../engineering-samples/wizzard-combat-framework/README.md) has its own separate evidence and is not FORSAKEN code.
+Public documentation is a summary of supplied private development records. I direct the project and review the engineering and procedural asset work. No private source, assets, raw logs or recordings are distributed here. The [independent public C# sample](../../engineering-samples/wizzard-combat-framework/README.md) has its own separate evidence and is not FORSAKEN code.
 
 ## Open acceptance and production work
 

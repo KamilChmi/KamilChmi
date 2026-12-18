@@ -19,7 +19,7 @@ flowchart LR
 
 The persistent owner, the currently seated player, and the network owner of an assembly are distinct concepts. The fleet checks the active owned record before processing vehicle requests. Seat entry also considers avatar and vehicle state, where the player is standing, and whether an interaction is underway. The server configures managed assemblies for server simulation where supported. Client input is accepted only for the current driver; the session and input freshness checks prevent the controller from treating old input as ongoing intent. Disconnect hooks clear reservations and transient state and remove the departing player’s live vehicle.
 
-These are scoped trust boundaries, not a complete anti-cheat assessment. Two-client contention, transfer behavior under latency, and reconnect lifecycle have not been independently exercised. The inspected event coordinator manages one human participant with configured AI opponents; it does not establish human matchmaking.
+These are scoped trust boundaries, not a complete anti-cheat assessment. Two-client contention, transfer behavior under latency, and reconnect lifecycle have not been independently exercised. The inspected event coordinator manages one human participant with configured computer-controlled opponents; it does not establish human matchmaking.
 
 See the [local workshop UI and development-credit feedback](https://youtu.be/z03YUEdWXWU?t=131) in the [December 12 showcase](gameplay-showcase.md). It does not exercise hosted validation, DataStore writes, rejoin or multiple concurrent drivers.
 

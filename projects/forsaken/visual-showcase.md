@@ -24,7 +24,7 @@ The published edit uses original FORSAKEN compositions re-rendered with newly sy
 
 ### FORSAKEN — Building a Medieval City for My Own RPG
 
-[Watch the Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc). Authentic in-engine Ashenhold footage moves from a furnished room past the Council and the glowing Waygate, then looks back over the town from the ramparts. The edit uses AM Puck synthetic English narration. It shows a local development environment, not a finished city or a completed teleport.
+[Watch the Medieval Town Short](https://www.youtube.com/shorts/X8GY75XgRTc). Authentic in-engine Ashenhold footage moves from a furnished room past the Council and the glowing Waygate, then looks back over the town from the ramparts. It shows a local development environment, not a finished city or a completed teleport.
 
 ### FORSAKEN — Inventory & Equipment
 
@@ -94,7 +94,7 @@ The same visual language anchors the gate against a darker courtyard and a forti
 
 ![Close view of the knight’s layered dark armor and two-handed sword with orange flames along the blade](../../assets/evidence/forsaken/forsaken-knight-fireblade.png)
 
-The close-up shows the armored silhouette, metal surfaces, how the sword sits in the hands, and orange fire against cool stone. The static frame does not establish topology, deformation or animation quality. [Character integration, rigs and animation](technical-art.md#character-modeling-rigging--glb-animation) documents the separate implementation evidence and credits owner direction, integration, procedural production and AI assistance.
+The close-up shows the armored silhouette, metal surfaces, how the sword sits in the hands, and orange fire against cool stone. The static frame does not establish topology, deformation or animation quality. [Character integration, rigs and animation](technical-art.md#character-modeling-rigging--glb-animation) documents the separate implementation evidence and distinguishes my direction and integration work from the asset production workflow.
 
 ## D. Gameplay & boss encounters
 
