@@ -2,7 +2,7 @@
 
 **Windows PC · Godot 4.7.2 .NET / C# / .NET 10 · Active development, pre-alpha · Steam is the distribution target, not a release.**
 
-**December 17 status:** 0.5.0C.1.7 ETERNAL DARKNESS is the last confirmed local baseline. BLACK WORLD HF2 (0.5.0C.1.7.1) is prepared, with installation and runtime acceptance pending. [Current evidence and open checks](verification-and-roadmap.md#december-17-baseline-and-update-status).
+**December 18 status:** BLACK WORLD HF2 (0.5.0C.1.7.1) is the verified restored local baseline: 4,421 managed files, asset import, and C# compilation passed in the owner-run Windows recovery. HUMAN REBORN still awaits acceptance; these checks do not establish gameplay or release readiness. [Current evidence and open checks](verification-and-roadmap.md#december-17-baseline-and-update-status).
 
 [Citizens and navigation](npc-systems.md) · [Local item ownership and economy](rpg-item-systems.md) · [Rendering and B.6 benchmark](performance-engineering.md)
 

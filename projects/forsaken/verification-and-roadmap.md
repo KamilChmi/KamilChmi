@@ -54,10 +54,11 @@ C.1.1 adds one release manifest outside the 3,269 managed entries and is about 3
 
 | Item | Evidence | What it does not establish |
 | --- | --- | --- |
-| C.1.7 ETERNAL DARKNESS | Last confirmed local baseline. The owner reviewed a short local night-city recording. A later C.1.7 preflight verified **4,346** static managed entries and native file hashes. | Not complete gameplay, performance, or release acceptance. |
+| C.1.7 ETERNAL DARKNESS | Earlier confirmed local baseline. The owner reviewed a short local night-city recording. A later C.1.7 preflight verified **4,346** static managed entries and native file hashes. | Not complete gameplay, performance, or release acceptance. |
 | Original BLACK WORLD candidate | Package inspection reports **71** new OBJ meshes and a **4,421-file** managed target. | Not the verified target on the owner's installed copy, or a count of original source files. |
 | Prior C171 installer runs | The initial no-op rejection was addressed; the next attempt stopped at preflight on an invalid relative ZIP path. | The failure did not show a C# compiler, Godot import, or gameplay regression in that attempt. |
-| BLACK WORLD HF2 | Prepared correction for Windows-style ZIP path normalization. | Successful installation, target verification, import/build, and owner gameplay on HF2 are pending. |
+| BLACK WORLD HF2 | The owner's Windows recovery log records `RolledBack` to 0.5.0C.1.7.1, **4,421/4,421** managed files verified, and successful asset import and C# compilation. | Confirms the restored local source and build preparation, not a gameplay or release pass. |
+| HUMAN REBORN C.1.7.2 | Owner's Windows run imported assets and compiled C#, but Godot rewrote managed import metadata and final validation failed. A focused installer correction was prepared. | No successful Windows installation or gameplay acceptance of the corrected candidate is documented. |
 | Earlier C.1.4 recovery | Local report records restoration to the **4,164-file** baseline after a failed C.1.5 update. | Not the same run as C171, and not a universal recovery guarantee. |
 
 ## Selected debugging cases
@@ -71,6 +72,6 @@ C.1.1 adds one release manifest outside the 3,269 managed entries and is about 3
 | PowerShell 5.1 rejects the plan or a required installer state is missing | JSON arrays and initialization didn't match the expected plan/state contract. | Adjusted plan parsing and initialization. Later package status is tracked separately. |
 | Versions, resource stamps or texture names disagree | CP311/CP312 were distinct baselines; timestamps aren't content, and imported resources can map to renamed inputs. | Recovered the correct base, used three-way merge, explicit asset mapping, and hash checks. Retest cache invalidation when source or engine identity changes. |
 | Repeated lighting generation and costly updates | Previously valid outputs weren't always reused or scoped to the changed regions. | Persistent fingerprints, selective GI baking, and distinct import/build steps. No controlled performance improvement or blanket cache correctness claimed. |
-| BLACK WORLD preflight stops before writes | Identical replacement, then noncanonical ZIP path handling on Windows. | Remove the no-op and prepare HF2 path normalization. Pending installation on the exact accepted baseline. |
+| BLACK WORLD preflight stops before writes | Identical replacement, then noncanonical ZIP path handling on Windows. | Remove the no-op and prepare HF2 path normalization. BLACK WORLD HF2 is now verified as the restored Windows baseline; see the recovery above. |
 
 [Pipeline and rollback details](pipeline-4.md) · [Current world and graphics implementation](dynamic-world-systems.md)

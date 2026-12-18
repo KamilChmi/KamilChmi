@@ -33,4 +33,10 @@ Hotfix 3 introduced termination handling and a short lifecycle check. Its Window
 
 My next check is to rebuild both client variants, confirm the short test emits its expected terminal result and closes cleanly, then rerun the longer suite. Ordinary WorldPlay needs an independent check that it does not exit on the test clock.
 
+## December 17 window-state retest
+
+On the later local HF3.2 build with the corrected health monitor, my Windows test log reports **WorldSmoke PASS (23.323 s)**. The longer automated run still did not pass. In the reported sample, the client's window became minimized and lost foreground status near 180 s. Successful Present returns stopped at **2,385**, while the heartbeat continued and the recorded API status remained successful.
+
+The two events line up in the log, but I have not established what initiated minimization. This is not a new stability pass, a confirmed GPU failure, or a performance benchmark. I prepared HF3.3 to improve window-state handling and diagnostics; deployment and a fresh Windows runtime pass are still pending.
+
 No raw telemetry, proprietary code, private builds, or infrastructure are published here.

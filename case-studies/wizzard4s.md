@@ -45,6 +45,6 @@ I matched the failing executable with its PDB and traced a native crash to a clo
 
 I direct the work, review AI-assisted implementation, and handle integration, debugging, and hands-on local validation. I don't claim sole authorship or ownership of inherited 4Story technology. This portfolio includes approved gameplay imagery and documentation, not the original code, binaries, assets, raw logs, or infrastructure.
 
-The next gates are a Windows build and runtime check for the test-shutdown correction, repeatable world and interaction coverage, and visual work. Full DX12 migration, original NPC dialogs and combat systems, stable 60 FPS, visual parity, production readiness, and multiplayer are not verified.
+A later Windows smoke check passed, but the longer run stopped presenting frames around a window-state change. The trigger isn't verified, and the prepared HF3.3 correction still needs a Windows retest. [Later runtime evidence](../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest). Full DX12 migration, original NPC dialogs and combat systems, stable 60 FPS, visual parity, production readiness, and multiplayer are not verified.
 
 [Engineering index](../projects/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)

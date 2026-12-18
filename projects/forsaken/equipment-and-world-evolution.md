@@ -2,7 +2,7 @@
 
 [Project notes](README.md) · [Gameplay evidence](visual-showcase.md#gameplay-videos) · [Development infrastructure](development-infrastructure.md)
 
-FORSAKEN is a Windows PC pre-alpha RPG in Godot .NET/C#. Steam is the distribution target, not a release. The latest confirmed local baseline is C.1.7 ETERNAL DARKNESS. C.1.7.1 BLACK WORLD HF2 is prepared, not accepted. The C.1.5.1.1 material below is historical. Milestones below come from separate reports and should not be read as a single accepted build.
+FORSAKEN is a Windows PC pre-alpha RPG in Godot .NET/C#. Steam is the distribution target, not a release. C.1.7.1 BLACK WORLD HF2 is the verified restored local baseline after a later rollback. This does not establish gameplay acceptance. The C.1.5.1.1 material below is historical. Milestones below come from separate reports and should not be read as a single accepted build.
 
 
 ![Player in Ashenhold’s stone market with lit stalls and the in-game HUD](../../assets/evidence/forsaken/forsaken-ashenhold-lighting-review.webp)
@@ -46,4 +46,4 @@ The reported MultiMesh pass reduced rendering objects from 206 to 125 in its aff
 | C.1.4–C.1.5 and Lighting Reborn | Expand architecture and environments; revise character/armor integration, lighting profiles, sky, and VoxelGI. Separate failed installs and rollback from graphics changes. | [PIPELINE 4.0](pipeline-4.md) · [Verification](verification-and-roadmap.md) |
 | WORLD SOUL through C.1.6.3 | Add the world clock, region-aware weather, wet surfaces, lightning, capital architecture, and persistent update tooling. | [Time and weather](dynamic-world-systems.md) · [Build engineering](pipeline-4.md) |
 | C.1.7 ETERNAL DARKNESS | Integrate the world and atmosphere pass. I reviewed an actual local night-city recording; it isn't a complete acceptance test. | [Evidence ledger](verification-and-roadmap.md#december-17-baseline-and-update-status) |
-| C.1.7.1 BLACK WORLD HF2 | Prepare the next architectural update and installer recovery. Original package inspection found 71 new OBJ meshes and the target manifest reports 4,421 managed files. | [Preflight and recovery](pipeline-4.md#where-recovery-mattered). Install pending. |
+| C.1.7.1 BLACK WORLD HF2 | Prepare the next architectural update and installer recovery. Original package inspection found 71 new OBJ meshes and the target manifest reports 4,421 managed files. | [Preflight and recovery](pipeline-4.md#where-recovery-mattered). A subsequent Windows recovery verified this restored baseline. |

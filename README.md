@@ -52,8 +52,8 @@ I built a dealership UI that pairs the 3D car with specs, price, and purchase el
 
 ## Latest development updates
 
-- **December 17 · FORSAKEN:** I kept C.1.7 as my confirmed local baseline while preparing the BLACK WORLD installer recovery. [Read what passed and what is pending](projects/forsaken/verification-and-roadmap.md#december-17-baseline-and-update-status).
-- **December 17 · WIZZARD4S:** I separated a responsive local run from a failing automated shutdown. [See the health sample and open test gates](projects/wizzard4s/runtime-verification.md#december-17-health-observation).
+- **December 18 · FORSAKEN:** I restored the BLACK WORLD baseline after a character update failed final validation. [See the verified rollback and remaining checks](projects/forsaken/verification-and-roadmap.md#december-17-baseline-and-update-status).
+- **December 18 · WIZZARD4S:** I traced a later rendering stall to the same point in the log as a window-state change. [See what the Windows retest confirmed](projects/wizzard4s/runtime-verification.md#december-17-window-state-retest).
 - **December 17 · FORSAKEN:** I shared a closer look at equipment interactions in [Move the Blade](https://www.youtube.com/shorts/XgWtx50JOfM).
 - **December 16 · WARSAW RACING:** I released the [Motor Gallery showcase](https://youtu.be/tvYAvAOxSMk), featuring the showroom and purchasing UI.
 - **December 14 · WIZZARD4S:** I documented my first playable offline [Iberia run in DirectX 12](projects/wizzard4s/dx12-local-world.md).
