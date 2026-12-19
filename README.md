@@ -30,7 +30,7 @@ I'm available for paid remote GameDev work and collaborate in written English.
 
 [<img src="assets/evidence/forsaken/frost-warden-phase-two-gameplay.webp" alt="FORSAKEN: Frost Warden and player in close combat, with a circular attack cue and the ability HUD" width="640">](https://youtu.be/r5luXX3pOuk)
 
-I built combat around committed attacks and responsive inputs. This run shows three boss phases and a win with 20 HP left. [RPG case study](case-studies/forsaken.md) · [Equipment, merchant, and world footage](projects/forsaken/visual-showcase.md)
+I built combat around committed attacks and responsive inputs. This run shows three boss phases and a win with 20 HP left. [RPG case study](case-studies/forsaken.md) · [Equipment, merchant, and world footage](projects/forsaken/visual-showcase.md) · [Project on itch.io](https://unclewizzard.itch.io/forsaken)
 
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
@@ -48,7 +48,7 @@ I entered Iberia and moved my character in the offline native DX12 build. The mi
 
 [<img src="assets/evidence/warsaw-racing/motor-gallery-price-gate.webp" alt="WARSAW RACING: Ardent S6 in Motor Gallery with specifications, price, balance, and the insufficient funds state" width="640">](https://youtu.be/tvYAvAOxSMk)
 
-I built a dealership UI that pairs the 3D car with specs, price, and purchase eligibility. [Engineering case study](case-studies/warsaw-racing.md) · [MERIDIAN elevator, tuning, and driving](projects/warsaw-racing/gameplay-showcase.md)
+I built a dealership UI that pairs the 3D car with specs, price, and purchase eligibility. [Engineering case study](case-studies/warsaw-racing.md) · [MERIDIAN elevator, tuning, and driving](projects/warsaw-racing/gameplay-showcase.md) · [Project on itch.io](https://unclewizzard.itch.io/warsaw-racing)
 
 ## Latest development updates
 
