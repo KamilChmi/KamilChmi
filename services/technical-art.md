@@ -43,7 +43,7 @@ The private audit cross-checked scene definitions and packaged model, texture an
 
 ## Start with one asset or interaction
 
-**Start with a small paid assignment.** Good pilots include a character concept, a scoped weapon or prop, a modular environment piece, or one rig/animation integration. Tell me the target engine and send a reference if you have one. We’ll agree scope, deliverable and source/export formats, price, deadline, acceptance criteria (for example scale, pivot, materials or an in-engine check), and usage and ownership rights before work starts. Decide on broader work after reviewing the first asset.
+**Start with a small paid assignment.** Good pilots include a character concept, a scoped weapon or prop, a modular environment piece, or one rig/animation integration. Tell me the target engine and send a reference if you have one. I’ll confirm the scope, deliverable and source/export formats, price, deadline, acceptance criteria (for example scale, pivot, materials or an in-engine check), and usage and ownership rights with the client before I start. Decide on broader work after reviewing the first asset.
 
 [Email chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · Discord: `unclewizzard_` · [All game development services](game-development.md)
 
