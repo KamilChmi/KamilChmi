@@ -4,9 +4,15 @@
 
 ## December 18, 2026
 
+<a name="wizzard4s-december-18-hf34-retest"></a>
+
+**WIZZARD4S · The offline retest passed, but the batch still failed.** I reran the local Windows suite to see whether the client could resume presenting playable frames after a window-state change and finish a longer run. My HF3.4 console log records **WorldSmoke PASS (30.145 s)**, **WorldWindow PASS (238.702 s)**, and **WorldStability PASS (628.357 s)**. These are elapsed test times, not frame-rate measurements. The batch catalog audit still failed, so this is a pass for the isolated offline gameplay tests only. Hands-on visual acceptance is still open, and I haven't cleared the build for production.
+
+I also shared [a short look at archived DirectX 9 gameplay and native DirectX 12 in offline Iberia](https://www.youtube.com/shorts/7o32qzjuBKc). Those clips come from different sessions and aren't footage of the HF3.4 test run or a matched rendering benchmark. [Earlier runtime evidence](../../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest).
+
 **FORSAKEN · A character update that failed safely.** I reviewed my Windows recovery run after Godot rewrote generated import metadata. The update imported and built, but it did not pass final validation. Recovery restored BLACK WORLD HF2: the log reports 4,421/4,421 managed files, successful asset import and C# compilation, and a verified rollback. I prepared a narrower installer fix; its Windows installation and the new character's look and movement are still unverified. [Recovery and evidence](../../projects/forsaken/pipeline-4.md#where-recovery-mattered).
 
-**WIZZARD4S · A responsive client that stopped presenting frames.** I compared the window-state and rendering logs. The short smoke check passed; the longer run still stopped presenting frames around the time the window minimized. The heartbeat continued, and I don't yet know what triggered the change. The new window-handling correction still needs a Windows retest. [Runtime notes](../../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest).
+**WIZZARD4S · A responsive client that stopped presenting frames.** I compared the window-state and rendering logs. The short smoke check passed; the longer run still stopped presenting frames around the time the window minimized. The heartbeat continued, and I don't yet know what triggered the change. The window-handling correction still needed a Windows retest at this earlier checkpoint. [Runtime notes](../../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest).
 
 ## December 17, 2026
 
