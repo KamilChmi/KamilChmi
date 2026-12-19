@@ -23,6 +23,6 @@ The historical comparison captures a specific near-field fix. It does not establ
 
 ## Start with one paid browser milestone
 
-A good pilot is one mechanic, one rendering issue, one HUD flow or one reproducible bug. Share the project stack, target browsers or devices and what should work on delivery. We can agree a small milestone with editable changes and verification before expanding the scope.
+A good pilot is one mechanic, one rendering issue, one HUD flow or one reproducible bug. Share the project stack, target browsers or devices and what should work on delivery. I can propose a small milestone with editable changes and verification before taking on a broader scope.
 
 [Email chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com) · [Game UI/UX](game-ui-ux.md) · [Portfolio](../README.md)
