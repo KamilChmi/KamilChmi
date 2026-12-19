@@ -43,7 +43,7 @@ Build and wire a HUD, a contextual menu or a gameplay interface from an existing
 
 ### 3D Modeling, Technical Art and Animation Integration
 
-Prepare a modular model, integrate a rig or PBR materials, or make a tool, weapon grip or character pose line up during an interaction. We agree on the asset list, engine requirements and acceptance in-game before implementation. [Review the 3D and technical art work](technical-art.md).
+Prepare a modular model, integrate a rig or PBR materials, or make a tool, weapon grip or character pose line up during an interaction. I confirm the asset list, engine requirements and in-game acceptance criteria with the client before implementation. [Review the 3D and technical art work](technical-art.md).
 
 **Specialist work, scoped first:** Native Windows C++ modernization, legacy game infrastructure, performance investigation and work in other engines start with a review of the baseline and tooling.
 
@@ -64,7 +64,9 @@ Prepare a modular model, integrate a rig or PBR materials, or make a tool, weapo
 
 For an agreed implementation: editable code and original assets included in scope, subject to agreed rights; setup and configuration guidance; the agreed verification or regression checks; and delivery notes covering dependencies, known limits and any support. On an existing project I provide a scoped patch or changed files, identify the compatible baseline and document recovery when appropriate. For investigation-only work, the deliverable can instead be evidence, a diagnosis and recommended next steps. Revisions, support, ownership and third-party rights are agreed before work starts.
 
-## How we work together
+<a name="how-we-work-together"></a>
+
+## How I work with clients
 
 1. **Describe the problem.** A short written message with the engine and desired result is enough.
 2. **Scope the work.** Review the baseline, access requirements, dependencies and what counts as done.
@@ -91,7 +93,7 @@ Target date and any hard deadline:
 Public reference, clip or screenshot (optional):
 ~~~
 
-Please don’t send credentials or private source in your first message. We can agree what access is needed during scoping.
+Please don’t send credentials or private source in your first message. I’ll confirm what access I need during scoping.
 
 [Portfolio](../README.md) · [Recruitment and public code](../recruitment/game-development.md)
 
