@@ -10,7 +10,7 @@
 
 Poland · Programming since 2020 · Paid international remote work · [chmielowskikamil7@gmail.com](mailto:chmielowskikamil7@gmail.com)
 
-At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. At Imperial Roleplay, I define FiveM gameplay architecture, decide what to build next, implement and integrate Lua systems, diagnose regressions, and prepare releases. Imperial Roleplay is a project role, not an employment claim. I can take on a scoped paid feature or debugging assignment and explain what I tested before handing it back.
+At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lua, and Luau on combat, vehicle systems, game UI, and native client integration. At Imperial Roleplay, I define FiveM gameplay architecture, decide what to build next, implement and integrate Lua systems, diagnose regressions, and prepare releases. I'm available for scoped, paid gameplay features and debugging work, with a reproducible handoff.
 
 **Evidence in 60 seconds**
 
@@ -50,7 +50,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 [FORSAKEN combat and abilities](../projects/forsaken/gameplay-systems.md) · [C# combat state](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [33-case Windows/Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485). Inspect what happens to buffered input while an attack is committed.
 
-**Watch:** [Full Frost Warden encounter](https://youtu.be/r5luXX3pOuk) · [Ashenhold and the weapon shop](../projects/forsaken/visual-showcase.md#gameplay-videos). The boss recording shows three phases and a 20 HP victory; the city clips show exploration, dialogue and browsing, not purchase or persistence verification.
+**Watch:** [Full Frost Warden encounter](https://youtu.be/r5luXX3pOuk) · [Ashenhold and the weapon shop](../projects/forsaken/visual-showcase.md#gameplay-videos). The boss recording shows all three phases and a win with 20 HP left. The city clips show exploration, dialogue and item browsing.
 
 **Paid pilot:** One ability or NPC interaction with agreed input, outcomes and failure states. [Email about this work](mailto:chmielowskikamil7@gmail.com).
 
@@ -112,7 +112,7 @@ For small teams that need one person across gameplay, animation, UI and integrat
 
 ## Evidence you can inspect
 
-- **[Native C++/DX12 engineering](../projects/wizzard4s/dx12-local-world.md):** Offline MMORPG world entry, GPU upload lifetime and renderer diagnostics. No completed migration claim.
+- **[Native C++/DX12 engineering](../projects/wizzard4s/dx12-local-world.md):** Playable offline Iberia, GPU upload lifetime and renderer diagnostics.
 - **[Luau automotive gameplay and 3D environments](../projects/warsaw-racing/automotive-world.md):** Workshop, inspection UI, dealership architecture, and server-validated valet logic in development.
 - **[C# gameplay, technical art and delivery](../projects/forsaken/equipment-and-world-evolution.md):** Inventory, merchant, skeletal integration, Forward+/Vulkan material and lighting work, and recoverable patch delivery.
 
