@@ -80,7 +80,7 @@ These are selected parts of a developing city, not a fully populated Ashenhold. 
 
 ![The player faces a blue-green Waygate in Ashenhold, with a choose-destination prompt beneath the character](../../assets/evidence/forsaken/forsaken-ashenhold-waygate.png)
 
-A luminous gateway stands out from the surrounding timber buildings. The contextual prompt communicates how to begin choosing a destination; the capture does not show the menu opening or travel completing.
+A luminous gateway stands out from the surrounding timber buildings. The interaction hint shows how to start choosing a destination. This frame does not show the menu opening or the player reaching another area.
 
 ### Blackmere castle
 

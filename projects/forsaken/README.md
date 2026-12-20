@@ -2,7 +2,7 @@
 
 **Windows PC · Godot 4.7.2 .NET / C# / .NET 10 · Active development, pre-alpha · Steam is the distribution target, not a release.**
 
-**December 18 status:** BLACK WORLD HF2 (0.5.0C.1.7.1) is the verified restored local baseline: 4,421 managed files, asset import, and C# compilation passed in the owner-run Windows recovery. HUMAN REBORN still awaits acceptance; these checks do not establish gameplay or release readiness. [Current evidence and open checks](verification-and-roadmap.md#december-17-baseline-and-update-status).
+**December 19 status:** My installed baseline is C180 (0.5.0C.1.8.0), with 4,450 project entries checked. My C181 Warrior Rebirth notes record asset import, C# compilation, skeleton compatibility and installer regression checks. HF2 installation and in-game visual acceptance are still open. [Installation and recovery evidence](verification-and-roadmap.md#december-19-installed-baseline).
 
 [Citizens and navigation](npc-systems.md) · [Local item ownership and economy](rpg-item-systems.md) · [Rendering and B.6 benchmark](performance-engineering.md)
 
@@ -22,7 +22,7 @@ The full encounter shows three phases and a recorded victory. It does not identi
 | [Protect an expanding world from a bad update](development-infrastructure.md) | Conditional startup preparation, manifest-based updates, rollback, diagnostics and profiling |
 | [Separate demonstrated play from the next milestone](verification-and-roadmap.md) | Version-scoped gameplay, implemented systems and the outstanding RPG roadmap |
 
-The documented Windows PC baseline is v0.5.0B.2 ASTRA: Godot .NET / GL Compatibility, C# gameplay and scene coordination, editable JSON ability configurations, Python asset generation and validation, and PowerShell development tooling. Character and animation assets use glTF/GLB; modular geometry includes OBJ. Godot shaders support PBR materials and effects.
+I use Godot .NET and C# for gameplay and scenes, JSON for ability data, and PowerShell for versioned development updates. Character and animation assets use glTF/GLB; modular geometry includes OBJ. The earlier v0.5.0B.2 evidence used the Compatibility renderer; it does not describe the later Forward+ build.
 
 [Back to the FORSAKEN case study](../../case-studies/forsaken.md). The project is local single-player, unreleased and documented here without private source, assets, raw reports or owner recordings.
 

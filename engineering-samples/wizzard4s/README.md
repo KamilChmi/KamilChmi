@@ -32,7 +32,7 @@ See [build commands and boundaries for the additional C++ programs](cpp/README.m
 - The additional C++ programs passed **15 cache checks and 8 continuity checks** with GCC C++17 and also passed a UBSan run. They use no GPU, driver or Direct3D device.
 - The SQL comparison passed **5 SQLite fixtures** using normalized metadata. These tests are not SQL Server or ODBC acceptance.
 - The metadata policy passed **6 Python tests** using synthetic observations. It neither parses a PE/PDB nor certifies real binaries.
-- The PowerShell demo was reviewed as source; Windows PowerShell execution is not yet verified.
+- A byte-identical copy of the PowerShell demo passed on Windows PowerShell 5.1. It rejected a bad digest, restored the baseline after an injected failure, and installed a valid synthetic candidate. This was an isolated fixture, not a Windows game deployment.
 - These results are independent of the 28 portable fixtures from the historical HF11 preparation package. I do not count them as WIZZARD4S gameplay, engine runtime or infrastructure tests.
 
 The original game, assets, proprietary code and licensed dependencies are not included. No third-party SDK or game license is granted or implied here.

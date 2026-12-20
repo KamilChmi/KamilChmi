@@ -27,7 +27,7 @@ An earlier run exposed two separate blockers: the medic stayed seated in the amb
 | --- | --- |
 | **Implementation inventory** | 33 Lua files and 12,217 physical Lua text lines, including comments, blanks, localization and configuration. This is package scope, not an authorship count. |
 | **Static checks reproduced** | 57/57 SHA-256 manifest entries and 33/33 Lua syntax checks. The release report separately records 37/37 historical Lua scripts and 37/37 Chromium checks; their harness was not rerun in the portfolio audit. |
-| **Runtime boundary** | The showcase demonstrates the local rescue loop. Later solo completion and return to civilian duty were owner-reported, not an independent replay of the exact archive. One shift and one incident are global; independent multi-client, multi-crew and production acceptance are unverified. |
+| **Runtime boundary** | The showcase demonstrates the local rescue loop. I later reported completing a solo rescue and returning to civilian duty. That observation was not independently reproduced from the exact archive. One shift and one incident are global; independent multi-client, multi-crew and production acceptance are unverified. |
 
 [Gameplay architecture](../projects/imperial-fire-department/gameplay-architecture.md) · [Verification details](../projects/imperial-fire-department/verification.md) · [Independent public Lua sample](../engineering-samples/wizzard-physical-interaction-framework/README.md)
 

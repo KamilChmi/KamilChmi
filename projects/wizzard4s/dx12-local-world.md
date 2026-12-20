@@ -5,17 +5,17 @@
 
 ![Character moving toward a timber building in Iberia in the 00.9.6 HF2 client](../../assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp)
 
-*Cropped owner-recorded frame from the local offline HF2 run. The HUD is not final.*
+*A frame from my local offline HF2 recording. The HUD is not final.*
 
 ## Offline milestone
 
-On December 14, 2026, I entered Iberia and moved my character offline on the developing C++/DirectX 12 client, 00.9.6 HF2. The same build recorded WorldSmoke PASS (19.301 seconds), WorldStability PASS (621.307 seconds), and ASTRA_LOCAL_AUTOMATED PASS. The recorded owner session still had an incomplete sky and horizon, harsh terrain transitions, and empty HUD states. The 00.9.7 implementation candidate addresses those issues with restored sky and fog data, terrain material blending, and HUD initialization; it is pending owner runtime review. Complete visual parity, stable 60 FPS, online play, multiplayer, skills, quests, and production acceptance are not established.
+On December 14, 2026, I entered Iberia and moved my character offline on the developing C++/DirectX 12 client, 00.9.6 HF2. The same build recorded WorldSmoke PASS (19.301 seconds), and WorldStability PASS (621.307 seconds). My recorded session still had an incomplete sky and horizon, harsh terrain transitions, and empty HUD states. The 00.9.7 implementation candidate addresses those issues with restored sky and fog data, terrain material blending, and HUD initialization; it is pending owner runtime review. Complete visual parity, stable 60 FPS, online play, multiplayer, skills, quests, and production acceptance are not established.
 
 ## From login to what appears on screen
 
 The native renderer uses a Direct3D 12 device, DXGI, GPU command queues and fences, HLSL shaders, DDS textures and instanced geometry. Its implemented scope includes terrain, world objects, materials, player camera, basic game UI, and skeletal character and equipment rendering. Profiling and DRED diagnostics aid fault investigation. An earlier diagnostic sample recorded 4,564 successful Present operations and zero Direct3D 9 device creations; that is neither FPS nor proof that every legacy path was removed.
 
-The seven-service local stack supports authentication, server and channel lists, character selection, and a native DX12 login UI. Character preview and signed-registry FAST AUTH are implementation candidates, not a production security claim. Session checks cover order, identity, acknowledgments, and loading cancellation. Earlier reports record 20 session-related and 297 incomplete-packet checks passing. No protocol internals or keys are published.
+Earlier local client and service records describe the login and character-selection flow, including server and channel lists. I keep those observations separate from the native DX12 offline footage and from the seven later server builds. The earlier reports record 20 session-related and 297 incomplete-packet checks passing; they do not establish working online authentication or multiplayer in the current build. [Server build and inactive integration evidence](README.md#verification).
 
 The offline path activates map data, loads terrain sectors and streams cells and world objects before initializing the local character and camera. BSP ownership, world coverage and asset parity remain in development. One diagnostic trace recorded 361 map cells, 972 world objects, 13,019 instances, and 22 material operations. These are trace counters, not a complete census or engine limits.
 

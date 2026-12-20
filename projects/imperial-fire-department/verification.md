@@ -11,7 +11,7 @@
 | Offline Lua regression | Historical release report | 37/37 scripts (36 behavioral and one helper) reported against stand-ins for engine natives. The standalone package does not include that complete harness, so the results were not independently rerun. |
 | Chromium NUI | Historical release report | 37/37 reported browser checks, separate from Lua results. No test replay in Chromium or FiveM CEF in this audit. |
 | Installation and rollback | Historical release report | Linux update and rollback of a controlled fixture and preservation of local station files were reported. No new installation was made, and the report did not test Windows. |
-| Local gameplay | [Existing showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg); later solo completion reported by the owner | Demonstrates the broader rescue flow in local play. The recording is not pinned to the audited archive digest; the later owner report is not independent package-level acceptance. |
+| Local gameplay | [Existing showcase](https://www.youtube.com/watch?v=sCjpi1mm2Hg); later solo completion reported from my local run | Demonstrates the broader rescue flow in local play. The recording is not pinned to the audited archive digest; the later owner report is not independent package-level acceptance. |
 | Multiplayer, map and release acceptance | Unverified | No independent two-client replication, multi-crew support, target-host or external appearance adapter acceptance, or production deployment claim. |
 
 ## Inventory method
