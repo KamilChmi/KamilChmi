@@ -2,6 +2,22 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+## December 20, 2026
+
+**WIZZARD4S · Why I check database state from two connections.** I published an [illustrative SQL Server consistency guard](../../projects/wizzard4s/sql-server-consistency-guard.md) to explain why an open connection is not enough: I also need to know I reached the intended database and that both connections report the expected read-only state. I haven't run the example on my Windows environment or deployed it. It doesn't establish a completed database restore or an online login.
+
+### Week of December 14–20
+
+- **WIZZARD4S:** I moved from [playable offline Iberia](#december-14-2026) to a [longer offline retest](#wizzard4s-december-18-hf34-retest) and [strict server build checks](#december-19-2026). I keep offline gameplay, binary validation, and an online session as separate milestones.
+- **FORSAKEN:** I worked on the character update without treating a successful import and compile as final acceptance. The [rollback notes](#december-18-2026) and [latest installed checkpoint](#december-19-2026) mark what I can distinguish from the next candidate.
+- **WARSAW RACING:** I documented the [dealership purchase interface](#december-16-2026) and a [single MERIDIAN elevator trip](#december-17-2026). These show how two local interactions feel in play, not a check of every route or persistent purchase.
+
+## December 19, 2026
+
+**WIZZARD4S · Seven server builds, then the runtime work.** I used Visual Studio 2022 to build and validate Login, Map, Control, World, Patch, Log, and Relay. My [published build summary](https://www.linkedin.com/feed/update/urn:li:activity:7540130474757713920/) records **7/7 components** and **21/21 artifacts**: an executable, a debug symbol file, and a linker map per component. This is build and artifact validation. I haven't established that the services start together or that an online login works.
+
+**FORSAKEN · I kept the installed build separate from the character update.** My development checkpoint records C180 (0.5.0C.1.8.0) as the installed baseline with **4,450 verified project entries**. My C181 Warrior Rebirth notes report successful asset import, C# compilation, skeleton compatibility, and installer regression checks. At this checkpoint, I still had to finish the HF2 installation and accept the character in-game. [Earlier validation and recovery notes](../../projects/forsaken/verification-and-roadmap.md).
+
 ## December 18, 2026
 
 <a name="wizzard4s-december-18-hf34-retest"></a>
