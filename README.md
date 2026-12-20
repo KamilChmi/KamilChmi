@@ -48,12 +48,14 @@ I modernized parts of an inherited MMORPG client and entered Iberia in a native 
 <a name="wizzard-physical-interaction-framework"></a>
 <a name="wizzard-physical-interaction-framework-v100"></a>
 
-| Skill | Code and evidence |
-| --- | --- |
-| C# gameplay | [Fixed-step combat, buffered input and replay](engineering-samples/wizzard-combat-framework/README.md) · [33 core cases on Windows and Linux](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) |
-| Lua / FiveM systems | [Exclusive reservations, revisions and interrupted-transfer recovery](engineering-samples/wizzard-physical-interaction-framework/README.md) · [99 portable and mocked cases on Windows and Linux](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) |
-| C++ / graphics | [Fence-aware retirement, cache admission and frame-gap detection](engineering-samples/wizzard4s/cpp/README.md) · [DX12 engineering decisions](projects/wizzard4s/gpu-resource-management.md) |
-| SQL / build and deployment tools | [Contract checks, artifact staging and rollback](engineering-samples/wizzard4s/tools/README.md) · [Native build evidence](projects/wizzard4s/build-infrastructure.md) |
+| Repository | What the sample demonstrates | Verification scope |
+| --- | --- | --- |
+| [Combat Framework](https://github.com/KamilChmi/wizzard-combat-framework) | Fixed-step combat, buffered input and replay in C# | [33 core tests per OS (Windows and Linux)](https://github.com/KamilChmi/wizzard-combat-framework/actions/runs/50603436826) |
+| [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) | Fence retirement, cache admission and frame-gap detection in C++17 | [Three CTest targets per job; no GPU or driver tests](https://github.com/KamilChmi/wizzard-dx12-engineering/actions/runs/50604303464) |
+| [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) | Lua reservations, state revisions and recovery | [99 portable and mocked cases per OS; no live FiveM test](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363) |
+| [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 tests per OS; not a runnable Godot project](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
+| [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 fixtures per job; no live SQL Server or binary validation](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
+| [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus Windows PowerShell 5.1; no production deployment](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
 
 The standalone examples are separate from private game source. The C++ demos are not GPU tests; SQL fixtures do not establish deployment to SQL Server. [Evidence and limitations](recruitment/technical-skills.md) · [Annotated code walkthroughs](recruitment/engineering-walkthroughs.md)
 

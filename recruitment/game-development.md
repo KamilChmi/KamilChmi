@@ -24,7 +24,9 @@ At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lu
 
 [Read two annotated code paths and the checks behind them](engineering-walkthroughs.md).
 
-[Direct links to my engineering source and test suites](../README.md#engineering-samples) · [Technical evidence matrix](technical-skills.md) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/).
+**Standalone source and tests:** [Combat Framework](https://github.com/KamilChmi/wizzard-combat-framework) · [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) · [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) · [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) · [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) · [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools).
+
+[Technical evidence matrix](technical-skills.md) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/).
 
 **Review by role:**
 
