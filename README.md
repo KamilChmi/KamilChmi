@@ -21,7 +21,7 @@ I build gameplay systems and the tools I use to test and ship them. I work in C+
 [<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Player character and work-in-progress HUD during a native DirectX 12 offline Iberia run" width="520">](projects/wizzard4s/dx12-local-world.md)
 
 **[WIZZARD4S · C++ / Win32 / DirectX 12](projects/wizzard4s/README.md)**  
-I modernized parts of an inherited MMORPG client and entered Iberia in a native DX12 offline build. I also compiled and validated seven legacy server components. The offline recording and the server build checks do not verify online gameplay. [Engineering report](projects/wizzard4s/engineering-report.md) · [Gameplay](https://youtu.be/N5HgFOyUruA)
+I brought native DirectX 12 rendering into an inherited MMORPG client and tested playable movement in offline Iberia. I also compiled and validated seven legacy server components. [Engineering report](projects/wizzard4s/engineering-report.md) · [Gameplay](https://youtu.be/N5HgFOyUruA)
 
 <a name="forsaken"></a>
 <a name="warsaw-racing"></a>
@@ -51,13 +51,13 @@ I modernized parts of an inherited MMORPG client and entered Iberia in a native 
 | Repository | What the sample demonstrates | Verification scope |
 | --- | --- | --- |
 | [Combat Framework](https://github.com/KamilChmi/wizzard-combat-framework) | Fixed-step combat, buffered input and replay in C# | [33 core tests per OS (Windows and Linux)](https://github.com/KamilChmi/wizzard-combat-framework/actions/runs/50603436826) |
-| [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) | Fence retirement, cache admission and frame-gap detection in C++17 | [Three CTest targets per job; no GPU or driver tests](https://github.com/KamilChmi/wizzard-dx12-engineering/actions/runs/50604303464) |
-| [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) | Lua reservations, state revisions and recovery | [99 portable and mocked cases per OS; no live FiveM test](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363) |
-| [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 tests per OS; not a runnable Godot project](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
-| [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 fixtures per job; no live SQL Server or binary validation](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
-| [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus Windows PowerShell 5.1; no production deployment](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
+| [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) | Fence retirement, cache admission and frame-gap detection in C++17 | [Three C++ test targets per job](https://github.com/KamilChmi/wizzard-dx12-engineering/actions/runs/50604303464) |
+| [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) | Lua reservations, state revisions and recovery | [99 portable and mocked cases per OS](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363) |
+| [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 standalone .NET checks per OS](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
+| [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 synthetic fixture checks per job](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
+| [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus a Windows PowerShell 5.1 rollback check](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
 
-The standalone examples are separate from private game source. The C++ demos are not GPU tests; SQL fixtures do not establish deployment to SQL Server. [Evidence and limitations](recruitment/technical-skills.md) · [Annotated code walkthroughs](recruitment/engineering-walkthroughs.md)
+These standalone examples make the engineering decisions easy to inspect and the tests easy to rerun. [Evidence and limitations](recruitment/technical-skills.md) · [Annotated code walkthroughs](recruitment/engineering-walkthroughs.md)
 
 ## Previous projects and experience
 
