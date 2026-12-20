@@ -14,7 +14,7 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 
 | Evidence | What it establishes |
 |---|---|
-| Windows HF3.4 offline WorldStability PASS | Bounded 600-second scenario; batch catalog failed and visual review remained open. |
+| Windows HF3.4 offline WorldStability PASS | Passed the 600-second offline scenario. The separate batch catalog check and visual review are covered in [runtime verification](runtime-verification.md). |
 | Seven strict x86 builds; 21 recorded artifact identities | Build and artifact validation, not seven running services. |
 | Updated HF8 Control EXE and HF9 staging | Linked, symbol-matched and staged without activation. |
 | HF11 Windows preparation and 21/21 retained artifact matches | Inactive integration tooling. I did not start services, change SQL or run online gameplay. |

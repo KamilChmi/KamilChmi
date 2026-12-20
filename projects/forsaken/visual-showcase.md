@@ -2,7 +2,7 @@
 
 **Original third-person dark fantasy action RPG · Godot .NET / C# · In development**
 
-These eight screenshots are from my development captures. Their original filenames date them to December 12, 2026. The exact build is not confirmed. These are development captures, not release media or a fresh gameplay test.
+I captured these eight screenshots during development on December 12, 2026. They show the game at that point; the exact build is unknown.
 
 [Technical case study](../../case-studies/forsaken.md) · [Engineering notes](README.md) · [Recruitment portfolio](../../recruitment/game-development.md)
 

@@ -16,7 +16,7 @@ At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lu
 
 | Work | See it in play | Inspect the engineering |
 | --- | --- | --- |
-| FORSAKEN · C# and Godot | [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Equipment and merchant UI](../projects/forsaken/visual-showcase.md#gameplay-videos) | [Combat code sample](../engineering-samples/wizzard-combat-framework/README.md) |
+| FORSAKEN · C# and Godot | [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Equipment and merchant UI](../projects/forsaken/visual-showcase.md#gameplay-videos) | [Related standalone C# combat sample](https://github.com/KamilChmi/wizzard-combat-framework) |
 | WARSAW RACING · Luau and Roblox | [Motor Gallery price eligibility](https://youtu.be/tvYAvAOxSMk) · [MERIDIAN elevator sequence](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) | [Handling and workshop case study](../case-studies/warsaw-racing.md) |
 | WIZZARD4S · C++ and DirectX | [Offline DX12 Iberia](../projects/wizzard4s/dx12-local-world.md) · [Historical D3D9 video](https://youtu.be/N_75ZfVTP1o) | [Flagship engineering case study](../projects/wizzard4s/README.md) · [Standalone samples](../engineering-samples/wizzard4s/README.md) |
 
@@ -64,11 +64,11 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 <a name="native-c-and-game-engine-systems"></a>
 
-[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and an automated shutdown failure, without claiming release readiness.
+[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and recovery from an automated shutdown failure.
 
 For an interview walkthrough, I can explain how I separated GPU cache admission from resource lifetime, why a responsive process does not prove a rendered frame, and how I distinguish a validated server build from activation. [C++ graphics, PowerShell and SQL examples](../engineering-samples/wizzard4s/README.md) · [Recovery and validation report](../projects/wizzard4s/engineering-report.md).
 
-[Recalculated 00.8.8 render timings](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). CPU timing and scope limits remain visible. [Modernization journey and historical gameplay](../projects/wizzard4s/modernization-journey.md) separates the in-engine recording, the graphics measurements and the build evidence.
+[Historical rendering CPU measurements](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). [Modernization journey and historical gameplay](../projects/wizzard4s/modernization-journey.md) separates the in-engine recording, the graphics measurements and the build evidence.
 
 **Paid pilot:** Diagnose one reproducible legacy Windows crash or unblock one build step, with findings tied to the supplied version. [Email about this work](mailto:chmielowskikamil7@gmail.com).
 
@@ -116,9 +116,7 @@ For small teams that need one person across gameplay, animation, UI and integrat
 - **[Luau automotive gameplay and 3D environments](../projects/warsaw-racing/automotive-world.md):** Workshop, inspection UI, dealership architecture, and server-validated valet logic in development.
 - **[C# gameplay, technical art and delivery](../projects/forsaken/equipment-and-world-evolution.md):** Inventory, merchant, skeletal integration, Forward+/Vulkan material and lighting work, and recoverable patch delivery.
 
-**142 distinct cases across three samples:** 132 across the two game frameworks, plus 10 TypeScript business-rule cases. Windows and Linux runs do not double the case count.
-
-- **Public source and hosted tests:** [C# · 33 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522485) and [Lua · 99 tests](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) passed on each of Windows and Linux. The Lua run uses portable code and mocked FiveM adapters. The separate [TypeScript business-rules sample](../engineering-samples/hotel-booking-core/src/booking-core.ts) and [10-case CI run](https://github.com/KamilChmi/KamilChmi/actions/runs/48791154956) cover booking rules, not gameplay.
+- **Selected gameplay suites:** [33 C# core cases](https://github.com/KamilChmi/wizzard-combat-framework/actions/runs/50603436826) and [99 portable and mocked Lua cases](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363) passed on each of Windows and Linux. The [web portfolio](web-and-business-software.md) covers the separate TypeScript business-rules sample.
 - **Recorded gameplay:** [Imperial Fire Department](https://www.youtube.com/watch?v=sCjpi1mm2Hg) is a local solo scenario. Its [source audit](../projects/imperial-fire-department/verification.md) is supported by a separate private package. The [Combat Framework Windows clip](../engineering-samples/wizzard-combat-framework/README.md#windows-gameplay) shows a different project: combat, defeat, restart and victory.
 - **Project milestones:** [FORSAKEN](../projects/forsaken/verification-and-roadmap.md), [WARSAW RACING](../projects/warsaw-racing/verification.md) and [WIZZARD4S](../projects/wizzard4s/README.md) each identify the version and verification behind their claims.
 

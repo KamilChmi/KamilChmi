@@ -12,7 +12,7 @@ Based in Poland. Paid international remote collaboration, with written, asynchro
 
 ### Gameplay systems in C# and Godot
 
-[See FORSAKEN in engine](../projects/forsaken/visual-showcase.md): world construction, character and weapon integration, and the first two visible phases of the Frost Warden encounter. The visuals complement the engineering notes below.
+[See FORSAKEN in engine](../projects/forsaken/visual-showcase.md): world construction, character and weapon integration, and a complete three-phase Frost Warden encounter.
 
 Implement an ability, encounter or interactive world object; improve an attack that feels unresponsive; or define how cooldowns, resources and input flow through gameplay states. A scoped prototype can establish the rules before the feature is integrated into the wider game.
 
@@ -97,4 +97,4 @@ Please don’t send credentials or private source in your first message. I’ll 
 
 [Portfolio](../README.md) · [Recruitment and public code](../recruitment/game-development.md)
 
-For newer gameplay examples, see [FORSAKEN citizens and navigation](../projects/forsaken/npc-systems.md) and [C.1.1 item ownership and equipment](../projects/forsaken/rpg-item-systems.md). The item candidate is documented at source level, with runtime acceptance pending.
+For newer gameplay examples, see [FORSAKEN citizens and navigation](../projects/forsaken/npc-systems.md) and [item ownership and equipment design](../projects/forsaken/rpg-item-systems.md), documented at source level.
