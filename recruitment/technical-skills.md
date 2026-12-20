@@ -70,7 +70,7 @@ The hosted evidence covers **33 C# + 99 Lua game-framework cases on each of Wind
 
 ## Reading the evidence
 
-Public code can be inspected and rerun. A private audit establishes what is in the implementation, while a recording establishes what happened in that recorded run. Project reports and owner-reported milestones are labeled where they are the source. The public samples were commissioned as standalone demonstrations. The project records describe my technical direction, integration, engineering decisions and testing. The Imperial title is a current project role; it does not claim paid employment, ownership or authorship of the entire project.
+I publish standalone samples so readers can inspect the code and rerun the tests. The project reports describe my technical direction, integration and testing; they distinguish source review, recorded gameplay and reported milestones. The sample repositories document provenance and contributions. I lead Imperial Roleplay as an independent project.
 
 [Recruitment tracks](game-development.md) · [Portfolio](../README.md) · [Email me](mailto:chmielowskikamil7@gmail.com) · [Website contact](https://chm-interactive-showcase-kamil-cde9.vercel.app/contact)
 
