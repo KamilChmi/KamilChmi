@@ -34,6 +34,7 @@ Each competency points to public code, a recorded scenario or a documented engin
 | [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 tests per OS; not a runnable Godot project](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
 | [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 fixtures per job; no live SQL Server or binary validation](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
 | [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus Windows PowerShell 5.1; no production deployment](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
+| [Roblox Engineering](https://github.com/KamilChmi/wizzard-roblox-engineering) | Luau elevator scheduling with FIFO priority lanes, stale-arrival protection and recovery | [21 native Linux cases; test scope](https://github.com/KamilChmi/wizzard-roblox-engineering/blob/main/docs/verification.md) · [Windows/Linux CI](https://github.com/KamilChmi/wizzard-roblox-engineering/actions/runs/50610409267) |
 
 ## Detailed evidence matrix
 

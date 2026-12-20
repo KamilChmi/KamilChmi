@@ -56,6 +56,7 @@ I brought native DirectX 12 rendering into an inherited MMORPG client and tested
 | [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 standalone .NET checks per OS](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
 | [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 synthetic fixture checks per job](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
 | [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus a Windows PowerShell 5.1 rollback check](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
+| [Roblox Engineering](https://github.com/KamilChmi/wizzard-roblox-engineering) | Luau elevator scheduling with FIFO priority lanes, stale-arrival protection and recovery | [21 native Linux cases; test scope](https://github.com/KamilChmi/wizzard-roblox-engineering/blob/main/docs/verification.md) · [Windows/Linux CI](https://github.com/KamilChmi/wizzard-roblox-engineering/actions/runs/50610409267) |
 
 These standalone examples make the engineering decisions easy to inspect and the tests easy to rerun. [Evidence and limitations](recruitment/technical-skills.md) · [Annotated code walkthroughs](recruitment/engineering-walkthroughs.md)
 
