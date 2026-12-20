@@ -24,6 +24,8 @@ At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lu
 
 [Read two annotated code paths and the checks behind them](engineering-walkthroughs.md).
 
+[Direct links to my engineering source and test suites](../README.md#engineering-samples) · [Technical evidence matrix](technical-skills.md) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/).
+
 **Review by role:**
 
 - **Gameplay / systems programmer:** [FORSAKEN RPG case study](../case-studies/forsaken.md) · [C# combat state machine](../engineering-samples/wizzard-combat-framework/src/Wizzard.Combat.Core/Combatant.cs) · [Lua interaction state](../engineering-samples/wizzard-physical-interaction-framework/resources/wizzard_interaction/core/interaction.lua).
