@@ -4,6 +4,8 @@
 
 ## December 20, 2026
 
+**WIZZARD4S · I prepared runtime integration without starting the services.** Windows confirms HF11 inactive preparation, its transaction fixtures and 21/21 matches against the accepted HF9 artifacts. The separate package receipt records 28/28 portable fixtures. I did not activate services or change SQL during that preparation. [Engineering report](../../projects/wizzard4s/engineering-report.md) · [History and limitations](../../projects/wizzard4s/engineering-history.md).
+
 **WIZZARD4S · Why I check database state from two connections.** I published an [illustrative SQL Server consistency guard](../../projects/wizzard4s/sql-server-consistency-guard.md) to explain why an open connection is not enough: I also need to know I reached the intended database and that both connections report the expected read-only state. I haven't run the example on my Windows environment or deployed it. It doesn't establish a completed database restore or an online login.
 
 ### Week of December 14–20

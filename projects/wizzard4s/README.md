@@ -1,31 +1,31 @@
-# WIZZARD4S engineering notes
+# WIZZARD4S | Legacy MMORPG engineering
 
-**00.9.6 HF2 — First playable DirectX 12 world.** I entered Iberia and moved my character offline on the developing native C++ client. WorldSmoke and WorldStability passed in this build. The later 00.9.7 visual changes have a separate verification record; full rendering parity, online play and production validation are not established. [DX12 local world](dx12-local-world.md).
+**Kamil Chmielowski · C++ · Direct3D 12 · Win32 · SQL Server · PowerShell**
 
-**00.8.8 evidence:** Local integration and recorded world entry are distinct from the rendering outcome. Independently recalculated owner-run results show **3.35 → 4.70 CPU-side Present FPS**; this is still far below 60 FPS. Compare the [render timings](performance-engineering.md#recalculated-world-benchmark) and [incremental build evidence](build-infrastructure.md#recorded-incremental-builds).
+I brought an inherited MMORPG client back to playable offline Iberia on a native Direct3D 12 path. I also recovered seven legacy server builds and validated an inactive integration package without switching on services or treating a local diagnostic result as online readiness.
 
-[Return to case study](../../case-studies/wizzard4s.md) · [Modernization journey and historical gameplay](modernization-journey.md)
+[Concise case study](../../case-studies/wizzard4s.md) · [Full engineering report](engineering-report.md) · [30 chapters and 270 technical areas](engineering-history.md) · [Engineering diagrams](engineering-diagrams.md) · [Run the public examples](../../engineering-samples/wizzard4s/README.md)
 
-I work on WIZZARD4S as a local R&D project: recover the legacy C++ build and services, bring up the native DX12 renderer, then test what the player can actually do offline. I keep building, launching, local login, world activation, and interactive play as separate checkpoints.
+[![Player-controlled offline Iberia on the native DX12 client](../../assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp)](dx12-local-world.md)
 
-| Engineering thread | What it shows |
-| --- | --- |
-| [Crash investigation](crash-diagnostics.md) | Used the matching PDB to turn an access violation into a concrete lifecycle fix. |
-| [Native client and renderer](native-modernization.md) | Rebuilt and launched the native client with MSVC v143; worked on the existing Direct3D 9 renderer. |
-| [Server and database recovery](server-architecture.md) | Restored the seven-service local environment and isolated a SQL logging failure. |
-| [GPU resource management](gpu-resource-management.md) | Upload pages, fences, cache pressure, index packing, and measurable next checks. |
-| [Automated runtime verification](runtime-verification.md) | Separates manual play, health monitoring, test completion, and next acceptance gates. |
-| [Build and launch engineering](build-infrastructure.md) | Separated dependency restoration, builds, isolated deployment, and normal startup. |
+[Watch Return to Iberia](https://youtu.be/N5HgFOyUruA) · [Earlier Direct3D 9 gameplay](https://youtu.be/N_75ZfVTP1o). These come from different sessions. They do not establish matched visual parity or a frame-rate comparison.
 
 ## Verification
 
-The December 17 health record reports 899.67 seconds of responsiveness with zero unsafe samples. It is not a pass for the automated stability run. [Compare the evidence](runtime-verification.md#december-17-health-observation).
+| Evidence | What it establishes |
+|---|---|
+| Windows HF3.4 offline WorldStability PASS | Bounded 600-second scenario; batch catalog failed and visual review remained open. |
+| Seven strict x86 builds; 21 recorded artifact identities | Build and artifact validation, not seven running services. |
+| Updated HF8 Control EXE and HF9 staging | Linked, symbol-matched and staged without activation. |
+| HF11 Windows preparation and 21/21 retained artifact matches | Inactive integration tooling. I did not start services, change SQL or run online gameplay. |
+| HF11 portable fixtures: 28/28 | Configuration, COFF and SQL package tests separate from Windows preparation. |
+| 206 SQL dependency assessment records | Inventory, not 206 proven runtime dependencies or successful calls. |
 
-| Milestone | What is documented |
-| --- | --- |
-| Native build and launch | Stage 00.8.5 report: rebuilt executable launched on Windows 11; matching PDB generated. |
-| Login to world | Earlier client first; then owner-recorded local Iberia entry on the rebuilt client after 00.8.5.1. No final 00.8.6 world-entry or multi-client acceptance. |
-| Crash correction | Root cause, reported guard, and affected variants. Independent regression replay is outstanding. |
-| [Performance investigation](performance-engineering.md) | Source-inspected timing instruments and error handling; owner build log verified. No measured gain was established for 00.8.6. Separate 00.8.7/00.8.8 owner runs show a scoped increase in CPU-side Present rate, not controlled workload equivalence or a stability certification. |
+## Follow the work
 
-No new runtime or performance tests were run for this portfolio revision. The underlying third-party game and code are not distributed. These pages are original summaries of my project direction, integration, and local R&D.
+- **Graphics and engine systems:** [GPU cache and fence lifetime](gpu-resource-management.md), [offline rendering and world interaction](dx12-local-world.md), [render timing](performance-engineering.md).
+- **Native debugging and testing:** [Matching PDBs to crash evidence](crash-diagnostics.md), [runtime acceptance](runtime-verification.md), [legacy C++ modernization](native-modernization.md).
+- **Build and infrastructure:** [Incremental MSBuild and startup](build-infrastructure.md), [historical server architecture](server-architecture.md), [illustrative SQL Server guard](sql-server-consistency-guard.md).
+- **What remains:** Strict client dependency compatibility, approved service and database configuration, validation of login and persistence contracts, explicit runtime authorization, and a verified online session.
+
+I document my modernization and integration work. The original game, proprietary source and assets are not distributed. [Recruitment portfolio](../../recruitment/game-development.md).

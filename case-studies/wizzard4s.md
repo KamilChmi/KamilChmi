@@ -45,6 +45,10 @@ I matched the failing executable with its PDB and traced a native crash to a clo
 
 I direct the work, review implementation changes, and handle integration, debugging, and hands-on local validation. I don't claim sole authorship or ownership of inherited 4Story technology. This portfolio includes approved gameplay imagery and documentation, not the original code, binaries, assets, raw logs, or infrastructure.
 
-A later Windows smoke check passed, but the longer run stopped presenting frames around a window-state change. The trigger isn't verified, and the prepared HF3.3 correction still needs a Windows retest. [Later runtime evidence](../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest). Full DX12 migration, original NPC dialogs and combat systems, stable 60 FPS, visual parity, production readiness, and multiplayer are not verified.
+A longer Windows run earlier stopped presenting frames around a window-state change; the original trigger is not verified. A later HF3.4 offline retest passed WorldSmoke, WorldWindow and WorldStability. The batch catalog still failed and visual review remained open. [Later runtime evidence](../projects/wizzard4s/runtime-verification.md#december-17-window-state-retest). Full DX12 migration, original NPC dialogs and combat systems, stable 60 FPS, visual parity, production readiness, and multiplayer are not verified.
 
-[Engineering index](../projects/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)
+## Server Reborn and current status
+
+I reached **seven strict server builds** and verified the **21 EXE/PDB/MAP artifact identities**. Later Windows receipts show an updated Control Server candidate, HF9 staging and HF11 inactive preparation. The 28/28 portable HF11 fixtures are separate from that Windows receipt. The SQL assessments help me see what still needs resolving; they are not an online session or evidence of service activation.
+
+[Engineering landing](../projects/wizzard4s/README.md) · [Full report](../projects/wizzard4s/engineering-report.md) · [Development history](../projects/wizzard4s/engineering-history.md) · [Standalone samples](../engineering-samples/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)

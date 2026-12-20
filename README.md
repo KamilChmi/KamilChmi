@@ -40,7 +40,7 @@ I built combat around committed attacks and responsive inputs. This run shows th
 
 [<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="WIZZARD4S: player character and work-in-progress HUD during the offline native DX12 Iberia session" width="640">](projects/wizzard4s/dx12-local-world.md)
 
-I entered Iberia and moved my character in the offline native DX12 build. The migration and multiplayer aren't verified as complete. [Native engine case study](case-studies/wizzard4s.md) · [Historical Direct3D 9 footage](https://youtu.be/N_75ZfVTP1o)
+I entered Iberia and moved my character in the offline native DX12 build. The migration and multiplayer aren't verified as complete. [Flagship engineering case study](projects/wizzard4s/README.md) · [C++, SQL and deployment samples](engineering-samples/wizzard4s/README.md) · [Historical Direct3D 9 footage](https://youtu.be/N_75ZfVTP1o)
 
 ### WARSAW RACING
 

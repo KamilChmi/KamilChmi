@@ -18,7 +18,7 @@ At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lu
 | --- | --- | --- |
 | FORSAKEN · C# and Godot | [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Equipment and merchant UI](../projects/forsaken/visual-showcase.md#gameplay-videos) | [Combat code sample](../engineering-samples/wizzard-combat-framework/README.md) |
 | WARSAW RACING · Luau and Roblox | [Motor Gallery price eligibility](https://youtu.be/tvYAvAOxSMk) · [MERIDIAN elevator sequence](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) | [Handling and workshop case study](../case-studies/warsaw-racing.md) |
-| WIZZARD4S · C++ and DirectX | [Offline DX12 Iberia](../projects/wizzard4s/dx12-local-world.md) · [Historical D3D9 video](https://youtu.be/N_75ZfVTP1o) | [GPU resources and runtime limits](../case-studies/wizzard4s.md) |
+| WIZZARD4S · C++ and DirectX | [Offline DX12 Iberia](../projects/wizzard4s/dx12-local-world.md) · [Historical D3D9 video](https://youtu.be/N_75ZfVTP1o) | [Flagship engineering case study](../projects/wizzard4s/README.md) · [Standalone samples](../engineering-samples/wizzard4s/README.md) |
 
 [Imperial rescue: recorded solo run](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Lua interaction sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) · [Contact me](#contact)
 
@@ -61,6 +61,8 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 <a name="native-c-and-game-engine-systems"></a>
 
 [WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and an automated shutdown failure, without claiming release readiness.
+
+For an interview walkthrough, I can explain how I separated GPU cache admission from resource lifetime, why a responsive process does not prove a rendered frame, and how I distinguish a validated server build from activation. [C++ graphics, PowerShell and SQL examples](../engineering-samples/wizzard4s/README.md) · [Recovery and validation report](../projects/wizzard4s/engineering-report.md).
 
 [Recalculated 00.8.8 render timings](../projects/wizzard4s/performance-engineering.md#recalculated-world-benchmark) · [Incremental MSBuild evidence](../projects/wizzard4s/build-infrastructure.md#recorded-incremental-builds). CPU timing and scope limits remain visible. [Modernization journey and historical gameplay](../projects/wizzard4s/modernization-journey.md) separates the in-engine recording, the graphics measurements and the build evidence.
 
