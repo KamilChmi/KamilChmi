@@ -29,3 +29,5 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 - **What remains:** Strict client dependency compatibility, approved service and database configuration, validation of login and persistence contracts, explicit runtime authorization, and a verified online session.
 
 I document my modernization and integration work. The original game, proprietary source and assets are not distributed. [Recruitment portfolio](../../recruitment/game-development.md).
+
+I share offline Iberia walkthroughs and explain what changes in the renderer. [Subscribe on YouTube for the next update](https://www.youtube.com/@wizzardinteractive).
