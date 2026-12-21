@@ -28,3 +28,7 @@ See the [local workshop UI and development-credit feedback](https://youtu.be/z03
 The server profile is the source of truth for currency, the garage, vehicle selection and configuration, and supported race records. The displayed wallet mirrors profile state. The wired service handles catalog-priced purchases, eligible driving rewards, and career-event results, with server-side validation and transaction receipts for relevant writes. The presence of older courier, neighborhood, and career UI modules is not evidence that those loops boot in CP10.
 
 Local Studio and developer test profiles are in memory. In an eligible hosted environment the source implements protected DataStore calls, profile validation and migration, lease checks, revisioned writes, receipt-based retry handling, and bounded autosave and shutdown handling. Uncertain writes block further mutations rather than replacing unknown state with defaults. The shutdown lease-release path, successful saves through rejoin, and concurrent operation across servers still need runtime verification. These are wired CP10 code paths, not successful hosted-session or backend-write evidence. No private records, credentials or account configuration are included. [Verification](verification.md) records the audit boundary.
+
+### Join the conversation
+
+See new WARSAW RACING gameplay and discuss driving, tuning or MERIDIAN in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

@@ -15,3 +15,7 @@ A driver’s steering, braking and throttle become wheel forces. The simulated m
 | [Separate CP10 inspection from earlier gameplay](verification.md) | Reproduced inventory, active-versus-legacy distinction, prior footage and unresolved checks |
 
 [Project case study](../../case-studies/warsaw-racing.md). The place, scripts and assets remain private. The work demonstrates a custom handling layer on Roblox physics, not a standalone rigid-body engine or implementation in another engine.
+
+### Join the conversation
+
+See new WARSAW RACING gameplay and discuss driving, tuning or MERIDIAN in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

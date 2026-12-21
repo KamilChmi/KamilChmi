@@ -36,3 +36,7 @@ See [build commands and boundaries for the additional C++ programs](cpp/README.m
 - These results are independent of the 28 portable fixtures from the historical HF11 preparation package. I do not count them as WIZZARD4S gameplay, engine runtime or infrastructure tests.
 
 The original game, assets, proprietary code and licensed dependencies are not included. No third-party SDK or game license is granted or implied here.
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

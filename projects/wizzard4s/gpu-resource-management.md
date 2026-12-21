@@ -15,3 +15,7 @@ I started looking at residency and upload lifetime separately after a frame coul
 The useful next test is a repeated route with the same build, graphics settings, camera, traversal, and hardware, comparing first-frame cost and steady-state admission, upload failures, cache behavior, frame completeness, and frame-time distributions. That is a validation plan, not a completed benchmark.
 
 [Legacy Direct3D 9 measurements](performance-engineering.md#recalculated-world-benchmark) are separate from these native DX12 resource changes.
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

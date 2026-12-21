@@ -29,3 +29,7 @@ The tooling provides a five-second quick check and a 60-second benchmark with wa
 I use MultiMesh for repeated vegetation, shared materials, visibility ranges, bounded shadow casters, shorter shadow ranges, and lower shader sample counts. Texture/material lookup and runtime asset caches aim to reduce repeated CPU-side work. Forward+ adds lighting features but does not make them free: TAA, SSAO, SSIL, probes, weather and VoxelGI need separate review on representative scenes. Selective GI generation primarily reduces developer update time, not measured in-game frame time. [Graphics and regional lighting](dynamic-world-systems.md) · [Bake reuse](pipeline-4.md).
 
 The December history includes FPS and low-percentile readings from different recordings and conditions. I don't average them together or claim a build-to-build speedup. Stable 60 FPS at 1080p on the RTX 4050 Laptop GPU remains a target, not achieved evidence.
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

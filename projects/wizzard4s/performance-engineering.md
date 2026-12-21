@@ -46,3 +46,7 @@ Average Present FPS increased 40.3% across these captures; the mean billboard ph
 ## DirectX 12 evidence is a separate track
 
 I don't use the legacy Direct3D 9 comparison to claim a DX12 speedup. The later GPU work was about seeing and reducing allocation, upload and lifetime problems, not claiming a single frame-rate number. Read the [GPU resource notes](gpu-resource-management.md) for admission pressure and page reuse. The [December 17 health observation](runtime-verification.md#december-17-health-observation) logged 12,439 successful Present returns during about 15 minutes; this is an event count from a monitored run, not GPU timing or stable FPS.
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

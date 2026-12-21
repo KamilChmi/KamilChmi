@@ -461,3 +461,7 @@ I report what the evidence can prove, preserve the last accepted artifact, and k
 I document my integration work on inherited technology; I do not claim authorship or redistribution rights over the original game, code, assets or licensed dependencies.
 
 For my complete status and source boundaries, see the [engineering report](engineering-report.md). The portfolio contains no private diagnostic archives or source from the original game.
+
+### Join the conversation
+
+I share WIZZARD4S gameplay footage and technical updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); join to discuss the work in progress.

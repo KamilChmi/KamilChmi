@@ -107,3 +107,7 @@ WHERE database_id = DB_ID()
 I would have agreement in two sampled reads, not an atomic snapshot or a guarantee about future state. Permissions and concurrent changes can affect what the reads return. Before using this pattern as a runtime gate, I would test the wrong target, a missing catalog row, either context reporting read-write, and a connection failure. I would also verify both connections’ instance and database contexts and move command allocation into protected cleanup scopes so a failure creating the second command cannot leave the first undisposed. The example performs metadata reads only; it doesn’t change any database setting.
 
 [Back to WIZZARD4S engineering notes](README.md)
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

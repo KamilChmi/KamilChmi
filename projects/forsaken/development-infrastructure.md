@@ -41,3 +41,7 @@ The reported PowerShell 5.1 workflow separates version validation, patch staging
 ## Pipeline 4.0: persistent and transactional
 
 [The dedicated PIPELINE 4.0 case study](pipeline-4.md) explains how I partition patch generation, fail-fast SHA-256 and path validation, persistent import/build/GI caches, FAST DEV, transactional backup and rollback. The historical restoration of C.1.4 and the current HF2 preflight recovery are separate events; the latter still requires a genuine installation run.
+
+### Join the conversation
+
+See where I take FORSAKEN next, and discuss what you’d like to see in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

@@ -38,3 +38,7 @@ I selected Sport & Technology from the Fashion Avenue landing and walked into th
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)
 
 I share driving tests, workshop builds, and interactive spaces like MERIDIAN. [Subscribe on YouTube for the next update](https://www.youtube.com/@wizzardinteractive).
+
+### Join the conversation
+
+See new WARSAW RACING gameplay and discuss driving, tuning or MERIDIAN in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

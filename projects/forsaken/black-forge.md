@@ -20,3 +20,7 @@ I wanted armor and jewelry designed for the character and the game, rather than 
 - **The Final Forge:** combine merchant browsing with actual 3D item inspection, orbit and zoom, stat comparison, try-on against a copy of the player profile, and physical display models. Trying on is not purchasing. The item-resource cache reduces repeated loading by design; there is no controlled saving claimed here.
 
 [Approved Equipment V4 clip](https://www.youtube.com/shorts/wIWVmmwS5jA) and the [weapon merchant recording](https://youtu.be/6Cz6QfX5p_A) show gameplay UI and equipment interactions in earlier local captures. They do not prove every later armor identity, full stat correctness, ownership transfer, or persistence. I keep model acceptance and transaction acceptance separate.
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

@@ -39,3 +39,7 @@ The supplied owner records show a successful controlled authorization deployment
 ## Authentication and the offline world are separate evidence
 
 I treat successful local service startup, login, map activation, and offline character control as different acceptance gates. Earlier reports document a functioning seven-service local setup and login procedure compatibility. Later local DX12 entry demonstrates the offline path, not internet-facing authentication, production database readiness or a multiplayer session. [Local world evidence](dx12-local-world.md) · [Runtime checks](runtime-verification.md).
+
+### Join the conversation
+
+Follow WIZZARD4S’s offline Iberia progress and engineering notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

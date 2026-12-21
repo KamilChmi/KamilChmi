@@ -6,6 +6,8 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 
 ## Recent milestones
 
+- **[The official WIZZARD Interactive Discord is open](2026/discord-community.md).** Follow my three games, share feedback and find support on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).
+
 - **[December 18: FORSAKEN recovery and WIZZARD4S retest](2026/december.md#december-18-2026).** I verified the restored BLACK WORLD baseline in my Windows recovery log and isolated when the later Iberia test stopped presenting frames.
 - **[December 17: FORSAKEN BLACK WORLD and PIPELINE 4.0](2026/december.md#december-17-2026).** I documented the last working baseline, the update candidate and where its preflight stopped.
 - **[December 17: WIZZARD4S runtime and shutdown diagnosis](2026/december.md#december-17-2026).** I documented why a responsive local client didn't prove that the automated stability run could finish.

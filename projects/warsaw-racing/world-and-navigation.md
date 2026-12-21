@@ -23,3 +23,7 @@ The older grid contains 32,376 passable cells; an independent static graph check
 The place contains 54 configured residential door models with distinct entrance keys. The enabled server controller binds native interaction prompts to a hinge, door leaf, and entrance offset. For each angular step, it checks a padded volume for obstacles and characters. It can try the opposite opening direction, hold an obstructed door, or defer auto-close. A bounded update loop handles moving, open, and paused doors rather than scanning the whole district every frame.
 
 The residential inventory records 18 buildings and 54 lobbies, with detailed stairs in seven. The audit inspected the CP10 scene and controller; full traversal of entrances, stairs, recovery paths and streamed districts remains open. See [CP10 evidence and runtime gaps](verification.md).
+
+### Join the conversation
+
+Share feedback on WARSAW RACING and follow its next development update in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

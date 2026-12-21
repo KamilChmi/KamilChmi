@@ -2,6 +2,8 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+Follow the month’s development updates and discuss the three games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK). [Community announcement](discord-community.md).
+
 ## December 21, 2026
 
 **WIZZARD4S · I staged the seven Windows services without starting them.** My HF9.1 Windows deployment log records **21/21 server artifacts**, **7/7 service registrations in the expected disabled state**, **7/7 deployed executable identity matches**, and **14/14 quarantine firewall rules**. The deployment stage completed, but the SQL provisioning stage stopped before launching setup: the script treated a missing registry entry for the requested instance as an error instead of the expected first-install state.

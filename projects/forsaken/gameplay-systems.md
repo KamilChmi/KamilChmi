@@ -57,3 +57,7 @@ The design includes Guardian, Frozen Wrath and Eternal Winter, five special boss
 ## Movement, camera, and gear integration
 
 I added third-person zoom and obstacle handling to keep the character readable in narrow spaces. The reported fixes use a spherecast and authored camera-collision proxies, revised walk/run/sprint transitions and foot locking. Equipment attachment and adjusted weights keep armor and cloak meshes following the rig. These are implementation decisions, not a claim that every scene is free of occlusion, foot sliding, or clipping. [Rig and asset fitting](black-forge.md) · [Earlier local footage](visual-showcase.md).
+
+### Join the conversation
+
+See where I take FORSAKEN next, and discuss what you’d like to see in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

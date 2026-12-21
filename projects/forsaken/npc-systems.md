@@ -23,3 +23,7 @@ The custom geometry-derived navigation grid uses 0.25 m cells on a 561 × 745 gr
 ## Dialogue and services
 
 A shared dialogue architecture handles branches, validated sessions and contextual service actions. Representative roles include blacksmith, merchant, innkeeper, guard, Waygate keeper and transport worker. The general catalog is for inspection; the C.1.1 weapon merchant adds a distinct purchase path in [the item architecture](rpg-item-systems.md), pending runtime verification.
+
+### Join the conversation
+
+I share FORSAKEN gameplay and development notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); you’re welcome to ask questions or give feedback.

@@ -52,3 +52,7 @@ The NPC library uses documented 26-bone rigs with 24 clips each, separate from t
 ## BLACK FORGE asset accounting
 
 I use a 26-bone rig as a fitting contract. A mesh identity, variant, item entry, icon, UV/material variant, and generated Godot import are different things. The reported **60 mesh identities** cover a library and do not imply sole manual authorship. The **24 armor elements, 15 jewelry elements and 39 icons** describe separate asset types. For shoulders and cloaks I iterate on geometry, attachment offsets and weights rather than masking clipping in a showcase. [BLACK FORGE scope and footage](black-forge.md).
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

@@ -31,3 +31,7 @@ Earlier Stage 02.1.1 recording reviews describe a partial race with three comput
 The [December 12 post-workshop segment](https://youtu.be/z03YUEdWXWU?t=158) shows local slides, a separate visual example from the [showcase](gameplay-showcase.md). It does not verify competitive scoring or a completed race against computer-controlled opponents.
 
 [Project overview](README.md) · [Vehicle physics](vehicle-physics.md) · [Verification](verification.md)
+
+### Join the conversation
+
+Share feedback on WARSAW RACING and follow its next development update in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

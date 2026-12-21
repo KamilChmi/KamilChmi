@@ -40,3 +40,7 @@ On the later local HF3.2 build with the corrected health monitor, my Windows tes
 The two events line up in the log, but I have not established what initiated minimization. This is not a new stability pass, a confirmed GPU failure, or a performance benchmark. I prepared HF3.3 to improve window-state handling and diagnostics; deployment and a fresh Windows runtime pass are still pending.
 
 No raw telemetry, proprietary code, private builds, or infrastructure are published here.
+
+### Join the conversation
+
+I share WIZZARD4S gameplay footage and technical updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); join to discuss the work in progress.

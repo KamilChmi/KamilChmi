@@ -151,3 +151,7 @@ The HF11 package records **28/28 portable development fixtures**: configuration 
 | E10 | HF5 HF1 evidence result and HF11 package verification receipt and Windows preparation console | 206 dependency records and 60 procedure shape records in HF5; 28 portable fixtures and a separate inactive Windows preparation in HF11. No authorization or activation. |
 
 **Publication boundary.** I document my modernization and integration work, not authorship of the original game, engine, third-party code or game assets. The accompanying samples are standalone demonstrations inspired by the engineering problems. They are not extracted game code and should not be cited as tests of the game. This publication draft contains no private archives, configuration values, database contents, proprietary source or binaries.
+
+### Join the conversation
+
+Follow WIZZARD4S’s offline Iberia progress and engineering notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

@@ -45,3 +45,7 @@ I use these measurements to see how expensive an iteration actually was, not to 
 **FAST START and rollback.** Ordinary WorldPlay starts the previously built client without compiling, rehashing the full source tree, or waiting for test-only clicks. Resumable stages keep build/verification separate from launch. The developer updater validates the baseline and payload against a manifest before writing, records the installed state atomically, and preserves a rollback path. The December history includes PowerShell 5.1 acceptance-write recovery and JSON index validation fixes. These are local workflow mechanisms, not a released player updater or blanket package acceptance.
 
 [Automated shutdown validation](runtime-verification.md#shutdown-recovery-and-remaining-validation) remains separate from build and deployment verification.
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

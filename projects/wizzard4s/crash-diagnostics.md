@@ -24,3 +24,7 @@ In one 00.8.8 sample (56 rows over about 117 seconds), observed peak private byt
 I use a separate heartbeat and health recorder so a runner that fails to finish doesn't automatically get labeled a renderer hang. On December 17, the CSV recorded **426** samples: **420** ordinary observations, **6** slow-rendering observations without a hang, and **0** unsafe states. The renderer kept returning from Present and the diagnostics recorded a successful final result code. The run nevertheless failed the later stability acceptance because the process did not exit as expected and the diagnostic log stayed locked.
 
 [The full evidence breakdown](runtime-verification.md#december-17-health-observation) separates the measurement window, runtime response, and test termination. The later HF3.1 header change still needs Windows build and lifecycle verification.
+
+### Join the conversation
+
+I share WIZZARD4S gameplay footage and technical updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); join to discuss the work in progress.

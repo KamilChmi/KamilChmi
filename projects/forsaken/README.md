@@ -32,3 +32,7 @@ I use Godot .NET and C# for gameplay and scenes, JSON for ability data, and Powe
 - [Dynamic world and lighting](dynamic-world-systems.md): Waygates, weather, time of day, Forward+ and VoxelGI.
 - [PIPELINE 4.0](pipeline-4.md): manifest-checked deltas, cache reuse, failing safely, and recorded rollback.
 - [Development chronology](equipment-and-world-evolution.md#development-chronology): how the RPG grew from the encounter to the current world baseline.
+
+### Join the conversation
+
+I share FORSAKEN gameplay and development notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); you’re welcome to ask questions or give feedback.

@@ -40,3 +40,7 @@ After the first offline run, I focused on the parts that made Iberia look unfini
 The HUD work includes a reported **22 gauge bindings** in an earlier diagnostic pass. NPC population and names were shown in a later local review; targeting, target portraits and click feedback were implementation work, not confirmation of a complete selection-to-dialog flow. The owner review did not establish working original dialog. Audio restoration needs separate tests. World streaming has scoped sector-transition evidence, not coverage of every zone or asset.
 
 [GPU resource decisions](gpu-resource-management.md) · [Runtime evidence by build](runtime-verification.md)
+
+### Join the conversation
+
+Follow WIZZARD4S’s offline Iberia progress and engineering notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

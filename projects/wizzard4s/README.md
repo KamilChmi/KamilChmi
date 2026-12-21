@@ -31,3 +31,7 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 I document my modernization and integration work. The original game, proprietary source and assets are not distributed. [Recruitment portfolio](../../recruitment/game-development.md).
 
 I share offline Iberia walkthroughs and explain what changes in the renderer. [Subscribe on YouTube for the next update](https://www.youtube.com/@wizzardinteractive).
+
+### Join the conversation
+
+Follow WIZZARD4S’s offline Iberia progress and engineering notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

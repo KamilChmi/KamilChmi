@@ -25,3 +25,7 @@ The JSON profile is designed to keep identifiers, equipped instance, currency, m
 I separated the **15 equipment slots** from bags, ownership, stat presentation, and the 3D preview. The reported bag architecture supports **8, 16, 24, and 32-slot** sizes; drag-and-drop, sorting, item comparisons and configurable bag limits belong to the inventory layer. A merchant can show the actual model, rotate it, and try it on an isolated profile copy without changing the saved player loadout. Cached inspection resources and physical stall displays are separate from transaction validation. [Asset pipeline and merchant integration](black-forge.md).
 
 The recorded shop and equipment clips show parts of this flow. Purchase, exchange, save migration and persistence after a restart still need end-to-end testing on the relevant build.
+
+### Join the conversation
+
+I share FORSAKEN gameplay and development notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); you’re welcome to ask questions or give feedback.

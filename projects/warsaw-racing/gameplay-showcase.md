@@ -69,3 +69,7 @@ No new evidence is claimed for completed races against computer-controlled oppon
 ## Further public gameplay
 
 [Car Physics Short](https://www.youtube.com/shorts/alv5yXP1n0g) · [Car Tuning Short](https://www.youtube.com/shorts/_uK5S2a5PwM) · [Motor Gallery and MERIDIAN development notes](automotive-world.md). The clips show separate local sessions, not full native acceptance of the later urban systems.
+
+### Join the conversation
+
+Follow WARSAW RACING’s vehicles, workshop and MERIDIAN updates on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

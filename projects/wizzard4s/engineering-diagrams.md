@@ -37,3 +37,7 @@ flowchart LR
 ```
 
 The Windows receipts establish staging and preparation, not a configured or started seven-service environment.
+
+### Join the conversation
+
+Discuss WIZZARD4S’s native DirectX 12 and development milestones in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

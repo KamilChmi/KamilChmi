@@ -47,3 +47,7 @@ The reported MultiMesh pass reduced rendering objects from 206 to 125 in its aff
 | WORLD SOUL through C.1.6.3 | Add the world clock, region-aware weather, wet surfaces, lightning, capital architecture, and persistent update tooling. | [Time and weather](dynamic-world-systems.md) · [Build engineering](pipeline-4.md) |
 | C.1.7 ETERNAL DARKNESS | Integrate the world and atmosphere pass. I reviewed an actual local night-city recording; it isn't a complete acceptance test. | [Evidence ledger](verification-and-roadmap.md#december-17-baseline-and-update-status) |
 | C.1.7.1 BLACK WORLD HF2 | Prepare the next architectural update and installer recovery. Original package inspection found 71 new OBJ meshes and the target manifest reports 4,421 managed files. | [Preflight and recovery](pipeline-4.md#where-recovery-mattered). A subsequent Windows recovery verified this restored baseline. |
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

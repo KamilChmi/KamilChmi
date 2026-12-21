@@ -43,3 +43,7 @@ The December 12 showcase provides separate visual references for [urban driving 
 The [fleet and profile notes](multiplayer-and-persistence.md) describe the persistent record and transaction boundaries. The [verification ledger](verification.md) separates the inspected installation path from live purchases, DataStore writes and hardware-dependent behavior.
 
 [Project overview](README.md) · [Racing and drift](racing-systems.md) · [Verification](verification.md)
+
+### Join the conversation
+
+Follow WARSAW RACING’s vehicles, workshop and MERIDIAN updates on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

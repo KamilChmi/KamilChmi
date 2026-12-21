@@ -79,3 +79,7 @@ I recorded C180 (0.5.0C.1.8.0) as my installed baseline, with 4,450 project entr
 | BLACK WORLD preflight stops before writes | Identical replacement, then noncanonical ZIP path handling on Windows. | Remove the no-op and prepare HF2 path normalization. BLACK WORLD HF2 is now verified as the restored Windows baseline; see the recovery above. |
 
 [Pipeline and rollback details](pipeline-4.md) · [Current world and graphics implementation](dynamic-world-systems.md)
+
+### Join the conversation
+
+See where I take FORSAKEN next, and discuss what you’d like to see in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

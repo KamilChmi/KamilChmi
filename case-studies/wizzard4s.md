@@ -52,3 +52,7 @@ A longer Windows run earlier stopped presenting frames around a window-state cha
 I reached **seven strict server builds** and verified the **21 EXE/PDB/MAP artifact identities**. Later Windows receipts show an updated Control Server candidate, HF9 staging and HF11 inactive preparation. The 28/28 portable HF11 fixtures are separate from that Windows receipt. The SQL assessments help me see what still needs resolving; they are not an online session or evidence of service activation.
 
 [Engineering landing](../projects/wizzard4s/README.md) · [Full report](../projects/wizzard4s/engineering-report.md) · [Development history](../projects/wizzard4s/engineering-history.md) · [Standalone samples](../engineering-samples/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)
+
+### Join the conversation
+
+I share WIZZARD4S gameplay footage and technical updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); join to discuss the work in progress.

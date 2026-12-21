@@ -49,3 +49,7 @@ Ashenhold, Ashenwild Outskirts and Blackmere Frozen Citadel remain distinct. Sto
 ## Atmosphere and environment passes
 
 I built the Waygate around validated arrivals so the lighting and geometry of a new region don't decide gameplay state. An earlier local route completed the three-region loop and restored movement; a portal clip by itself doesn't prove successful travel. Separately, BLACK WORLD's prepared geometry pass adds architecture, fortifications and world detail. Its **71 new meshes** are a package inventory, not evidence that the C.1.7.1 world is installed. [World clock, weather and GI](dynamic-world-systems.md) · [Current acceptance](verification-and-roadmap.md#december-17-baseline-and-update-status).
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

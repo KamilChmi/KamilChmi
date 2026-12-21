@@ -39,3 +39,7 @@ The valet prototype assigns a customer vehicle and temporary permission, reserve
 ## WR-DIFF-1
 
 Incremental PowerShell updates check baseline and target SHA-256, reject mismatched patches, back up the editable baseline, and support transactional installation and rollback. The owner reported about 1–2 seconds for patch application in the tested setup, excluding Roblox Studio import and a full build. Serialized instance counts rose from 80,498 at the earlier CP10 checkpoint to 93,789 at 04.2; scripts rose from 153 to 169. These figures describe project scale, not unique assets or quality.
+
+### Join the conversation
+
+Share feedback on WARSAW RACING and follow its next development update in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

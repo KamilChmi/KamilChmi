@@ -6,7 +6,7 @@ Gameplay · Systems · Engine · Tools Programming
 
 I build gameplay systems and the tools I use to test and ship them. I work in C++, C#, Lua and Luau across DirectX 12, Godot .NET, FiveM and Roblox Studio. At Imperial Roleplay, I set technical priorities, define gameplay architecture, debug integrations and prepare releases.
 
-[Public code and tests](#engineering-samples) · [Recruitment portfolio](recruitment/game-development.md) · [Email](mailto:chmielowskikamil7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/) · [YouTube](https://www.youtube.com/@wizzardinteractive)
+[Public code and tests](#engineering-samples) · [Recruitment portfolio](recruitment/game-development.md) · [Email](mailto:chmielowskikamil7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kamil-chmielowski-11a095406/) · [YouTube](https://www.youtube.com/@wizzardinteractive) · [Discord](https://discord.gg/K6xVHGqWfK)
 
 <a name="about-me"></a>
 <a name="explore-my-work-in-60-seconds"></a>
@@ -74,6 +74,8 @@ These standalone examples make the engineering decisions easy to inspect and the
 - <a name="wizzard-drive"></a>**[WIZZARD Drive](case-studies/wizzard-drive.md).** I built a browser driving simulation with camera-space clipping, traffic and live instruments. [Try the portfolio demos](https://chm-interactive-showcase-kamil-cde9.vercel.app/)
 
 ## Latest development updates
+
+**[The official WIZZARD Interactive Discord is open](development-log/2026/discord-community.md).** Follow the three games, share feedback, or ask a question in the community.
 
 [December engineering log](development-log/2026/december.md) · [All development updates](development-log/README.md). My December notes include WIZZARD4S offline runtime checks and server staging, FORSAKEN patch recovery, and WARSAW RACING dealership and MERIDIAN footage.
 

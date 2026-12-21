@@ -111,3 +111,7 @@ The third-person approach shows player vitality and endurance, the boss’s heal
 The preparation label and blue ground ring telegraph an attack. Player and boss bars, ability cooldown numbers and contextual combat controls stay visible during the exchange.
 
 [Combat architecture and encounter phases](gameplay-systems.md#frost-warden) explains the underlying systems. The stills remain limited to the first two phases; [the complete recording](#frost-warden--complete-three-phase-fight) separately shows Phase 3. Neither the stills nor the video are a test of hit detection, response times, animation responsiveness, balance or performance. The source project and unapproved assets and recordings remain private.
+
+### Join the conversation
+
+I share FORSAKEN gameplay and development notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); you’re welcome to ask questions or give feedback.

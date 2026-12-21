@@ -28,3 +28,7 @@ The parser counted XML instance records and decoded script source before countin
 The supplied private source and historical footage are summarized, not distributed. The owner-shared December 12 video is the only recording linked from this project’s pages. This repository’s [public C#](../../engineering-samples/wizzard-combat-framework/README.md) and [public Lua](../../engineering-samples/wizzard-physical-interaction-framework/README.md) samples have separate CI results; those results do not exercise WARSAW RACING.
 
 [Project overview](README.md) · [Project case study](../../case-studies/warsaw-racing.md)
+
+### Join the conversation
+
+See new WARSAW RACING gameplay and discuss driving, tuning or MERIDIAN in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

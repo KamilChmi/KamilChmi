@@ -61,3 +61,7 @@ I grouped the December work log here rather than presenting it as a bug-closure 
 | Verification and diagnostics | Build reports and IDs, matching EXE/PDB, symbolized access violation, bounded memory profiling, heartbeat and health monitor, streaming counters, WorldSmoke, WorldStability, WorldLifecycle, separate shutdown events, a 64-bit test clock and locked-log/cleanup recovery. The last three mechanisms are candidates until actual Windows execution confirms them. [Runtime verification](runtime-verification.md) · [Crash diagnosis](crash-diagnostics.md) |
 
 Remaining work includes end-to-end NPC targeting and dialogs, quests, combat and inventory progression, persistence, original asset compatibility, visual parity, stable runtime acceptance, and multiplayer. The intended player-facing updater is planned; it is not the local developer patch tool already documented.
+
+### Join the conversation
+
+I share WIZZARD4S gameplay footage and technical updates in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); join to discuss the work in progress.

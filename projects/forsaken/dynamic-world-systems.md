@@ -20,3 +20,7 @@ Ashenhold is the built-up hub, Ashenwild the forest route, and Blackmere the col
 *Actual earlier development capture. It doesn't establish the new weather system, four completed GI bakes, or the BLACK WORLD update's appearance.*
 
 The prepared BLACK WORLD work reports **71 new architectural/environment meshes** and a **4,421-file** managed target. Those are reported package and manifest counts. A later recovery verified the restored 4,421-file baseline, not how the meshes look in play, performance, or a finished capital.
+
+### Join the conversation
+
+I share FORSAKEN gameplay and development notes in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK); you’re welcome to ask questions or give feedback.

@@ -32,3 +32,7 @@ Using decimal units, that's about **99.4% less data to transfer** for those two 
 In a later HUMAN REBORN install on Windows, asset import and C# compilation passed, but Godot rewrote generated import metadata and final validation did not pass. Initial recovery stopped because the bytes on disk did not match the recorded state. My recovery run then restored BLACK WORLD HF2, verified **4,421/4,421** managed files and completed asset import and C# compilation. That is a verified rollback in the owner-run log, not an accepted HUMAN REBORN install or a gameplay pass.
 
 The follow-up installer correction is intended to validate the engine-generated metadata without loosening hash checks for authored source. Its Windows installation and runtime checks remain pending. No installer, project files, or private logs are distributed here.
+
+### Join the conversation
+
+See where I take FORSAKEN next, and discuss what you’d like to see in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

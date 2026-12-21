@@ -49,3 +49,7 @@ I direct the game, set gameplay and acceptance criteria, integrate changes, and 
 **December 18 recovery:** My Windows recovery run restored BLACK WORLD HF2 (0.5.0C.1.7.1), verified all 4,421 managed files, and completed asset import and C# compilation. The HUMAN REBORN candidate failed final validation when Godot rewrote generated import metadata. I prepared a focused installer fix; the corrected install and character gameplay still need testing. Stable 60 FPS, production readiness, and a Steam release are not established. [Current evidence](../projects/forsaken/verification-and-roadmap.md#december-17-baseline-and-update-status).
 
 I share boss fights and world-building playtests as I develop FORSAKEN. [Subscribe on YouTube for the next update](https://www.youtube.com/@wizzardinteractive).
+
+### Join the conversation
+
+Follow FORSAKEN’s combat, equipment and world updates, or share feedback on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).

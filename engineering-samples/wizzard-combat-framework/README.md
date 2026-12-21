@@ -73,3 +73,7 @@ Install [Godot 4.7.2 **.NET**](https://godotengine.org/download/archive/4.7.2-st
 [Architecture and timing](docs/ARCHITECTURE.md) · [Diagnostics](docs/DEBUGGING.md) · [Verification of this package](docs/VERIFICATION.md) · [Provenance](docs/PROVENANCE.md)
 
 No network replication, rollback, animation authoring, navigation, full game or anti-cheat. The deterministic contract applies to the integral combat inputs, not rendering or Godot's floating-point movement. The opponent is a distance/cooldown heuristic.
+
+### Join the conversation
+
+I share related engineering updates and gameplay from my projects in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK). Join if you’d like to discuss the work.
