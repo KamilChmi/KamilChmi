@@ -2,6 +2,12 @@
 
 [All months and evidence guide](../README.md) · [Portfolio](../../README.md)
 
+## December 21, 2026
+
+**WIZZARD4S · I staged the seven Windows services without starting them.** My HF9.1 Windows deployment log records **21/21 server artifacts**, **7/7 service registrations in the expected disabled state**, **7/7 deployed executable identity matches**, and **14/14 quarantine firewall rules**. The deployment stage completed, but the SQL provisioning stage stopped before launching setup: the script treated a missing registry entry for the requested instance as an error instead of the expected first-install state.
+
+I prepared a follow-up that distinguishes a missing instance from an incomplete or conflicting one. The package passed 15 portable checks, but I have not verified the follow-up on Windows. Database restore, service startup and online gameplay remain unverified. [Server architecture](../../projects/wizzard4s/server-architecture.md) · [Engineering history](../../projects/wizzard4s/engineering-history.md).
+
 ## December 20, 2026
 
 **WIZZARD4S · I prepared runtime integration without starting the services.** Windows confirms HF11 inactive preparation, its transaction fixtures and 21/21 matches against the accepted HF9 artifacts. The separate package receipt records 28/28 portable fixtures. I did not activate services or change SQL during that preparation. [Engineering report](../../projects/wizzard4s/engineering-report.md) · [History and limitations](../../projects/wizzard4s/engineering-history.md).
