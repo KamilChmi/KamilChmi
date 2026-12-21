@@ -15,6 +15,8 @@ I build gameplay systems and the tools I use to test and ship them. I work in C+
 
 ## Currently developing
 
+I share new gameplay, world updates, and engineering milestones from all three projects. [Subscribe to WIZZARD Interactive on YouTube](https://www.youtube.com/@wizzardinteractive) to see what I build and test next.
+
 <a name="wizzard4s"></a>
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
