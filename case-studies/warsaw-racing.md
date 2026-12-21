@@ -36,3 +36,5 @@ Earlier Stage 02.1.1 recording reviews show part of a race against three compute
 I selected Sport & Technology from the Fashion Avenue landing and walked into the destination atrium. [See the paired frames and separate commercial walkthrough](../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors). This is one local route, not a test of every floor or a hosted multiplayer session.
 
 [Explore the WARSAW RACING engineering notes](../projects/warsaw-racing/README.md)
+
+I share driving tests, workshop builds, and interactive spaces like MERIDIAN. [Subscribe on YouTube for the next update](https://www.youtube.com/@wizzardinteractive).
