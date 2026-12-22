@@ -6,6 +6,14 @@ Follow the month’s development updates and discuss the three games in the [off
 
 ## December 22, 2026
 
+### WIZZARD4S HF28 — Server Engineering Breakthrough
+
+I spent three days rebuilding and validating the WIZZARD4S server infrastructure. In HF28, I raised verified SQL bindings from **8/181 (HF19)** to **58/181 (HF27)** to **76/181 (HF28)**: **18 more** than HF27, **9.5×** the HF19 count, and **41.99%** coverage of the SQL binding matrix.
+
+I compiled and linked the modified native C++ Map Server on Windows. The build passed independent strict validation, including **512 verified SafeSEH handlers** and checks of the **EXE, PDB and MAP** artifacts. TLS, network routing and isolation checks across all seven server components also passed.
+
+[WIZZARD4S engineering history](../../projects/wizzard4s/engineering-history.md) · [WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK)
+
 **WARSAW RACING · A closer look at the rebuilt MERIDIAN elevator.** I rebuilt the cabin and its floor controls so the ride feels like part of the building, not a jump between levels. In my [first-person showcase](https://www.youtube.com/shorts/Bx4EBM1EKXA), I walk up to the elevator, step inside, and show the updated controls during a local run. The clip shows that ride from the player's perspective; it doesn't test every floor, queueing under load, or multiplayer. [Earlier route and interior evidence](../../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors).
 
 ## December 21, 2026
