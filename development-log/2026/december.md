@@ -4,6 +4,10 @@
 
 Follow the month’s development updates and discuss the three games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK). [Community announcement](discord-community.md).
 
+## December 22, 2026
+
+**WARSAW RACING · A closer look at the rebuilt MERIDIAN elevator.** I rebuilt the cabin and its floor controls so the ride feels like part of the building, not a jump between levels. In my [first-person showcase](https://www.youtube.com/shorts/Bx4EBM1EKXA), I walk up to the elevator, step inside, and show the updated controls during a local run. The clip shows that ride from the player's perspective; it doesn't test every floor, queueing under load, or multiplayer. [Earlier route and interior evidence](../../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors).
+
 ## December 21, 2026
 
 **WIZZARD4S · I staged the seven Windows services without starting them.** My HF9.1 Windows deployment log records **21/21 server artifacts**, **7/7 service registrations in the expected disabled state**, **7/7 deployed executable identity matches**, and **14/14 quarantine firewall rules**. The deployment stage completed, but the SQL provisioning stage stopped before launching setup: the script treated a missing registry entry for the requested instance as an error instead of the expected first-install state.
