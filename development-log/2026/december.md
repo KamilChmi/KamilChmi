@@ -4,6 +4,18 @@
 
 Follow the month’s development updates and discuss the three games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK). [Community announcement](discord-community.md).
 
+## December 23, 2026
+
+### WARSAW RACING — MERIDIAN Grand Lobby & Entrance Reborn (Stage 05.0)
+
+I rebuilt the ground-floor arrival experience at MERIDIAN, from the entrance canopy and branded stone portal to the glazed lobby and reception. Inside, I reworked the flooring, circulation and lounge areas so the building feels like a coherent contemporary commercial space rather than a collection of separate rooms.
+
+My local Roblox Studio walkthrough shows the new entrance, the open reception area, landscaped seating and the route through the lobby. I kept the previously accepted 04.9.3 elevator system as the protected baseline while developing this architectural update.
+
+This is the foundation for my next architectural pass. I want to make the materials, lighting, furniture and indoor planting feel as convincing as the larger spatial composition.
+
+[MERIDIAN interior and gameplay showcase](../../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) · [Join the WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK)
+
 ## December 22, 2026
 
 ### WIZZARD4S HF28 — Server Engineering Breakthrough
