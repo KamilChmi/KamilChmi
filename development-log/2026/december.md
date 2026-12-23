@@ -18,7 +18,7 @@ This is the foundation for my next architectural pass. I want to make the materi
 
 This walkthrough shows the arrival route, reception, lounge areas and architectural details in my local development environment. The goal is a believable commercial space that preserves the interactive gameplay systems behind it.
 
-[MERIDIAN — official gameplay showcase](https://youtube.com/shorts/dpqh_Nhmx78) (published December 23, 2026).
+[MERIDIAN — official gameplay showcase](https://youtube.com/shorts/lNAaVBy8Z2U) (published December 23, 2026).
 
 [MERIDIAN interior and gameplay showcase](../../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) · [Join the WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK)
 
