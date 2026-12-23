@@ -14,6 +14,12 @@ My local Roblox Studio walkthrough shows the new entrance, the open reception ar
 
 This is the foundation for my next architectural pass. I want to make the materials, lighting, furniture and indoor planting feel as convincing as the larger spatial composition.
 
+**Stage 05.1 — Architectural mastercraft.** I refined the entrance portal with modeled stone joints, glazing guides and threshold details, then developed the column and ceiling treatment. In the Gallery and Reading lounges I used segmented curved sofas with shaped cushions and custom armrests. I rebuilt 14 plantings with three distinct silhouettes, branching geometry and layered leaf meshes. I reduced the diffuser light brightness and widened its cone angles for softer coverage. The updated geometry preserves all 171 existing scripts, including the accepted 04.9.3 elevator controller.
+
+This walkthrough shows the arrival route, reception, lounge areas and architectural details in my local development environment. The goal is a believable commercial space that preserves the interactive gameplay systems behind it.
+
+[MERIDIAN — official gameplay showcase](https://youtube.com/shorts/uqVFjsOAm7M) (scheduled for December 23, 23:00 CET).
+
 [MERIDIAN interior and gameplay showcase](../../projects/warsaw-racing/gameplay-showcase.md#meridian-elevator-and-commercial-interiors) · [Join the WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK)
 
 ## December 22, 2026
