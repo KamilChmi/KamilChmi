@@ -20,6 +20,8 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 | HF11 Windows preparation and 21/21 retained artifact matches | Inactive integration tooling. I did not start services, change SQL or run online gameplay. |
 | HF11 portable fixtures: 28/28 | Configuration, COFF and SQL package tests separate from Windows preparation. |
 | 206 SQL dependency assessment records | Inventory, not 206 proven runtime dependencies or successful calls. |
+| HF28 Windows run: 76/181 SQL bindings; modified Map Server strict build and artifact checks passed | SQL binding matrix coverage (41.99%), not overall game completion or online readiness. |
+| HF29 Windows run: physical Recall tables, 5/5 controlled disconnect checkpoints, isolated character save/read round-trip completed | Owner-run local test log; production save boundary and login-startup SQL call still require validation. No new accepted bindings or activated services. [Development log](../../development-log/2026/december.md#wizzard4s-hf29--character-persistence-and-recovery). |
 
 ## Follow the work
 

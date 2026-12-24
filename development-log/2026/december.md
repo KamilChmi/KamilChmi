@@ -6,6 +6,14 @@ Follow the month’s development updates and discuss the three games in the [off
 
 ## December 23, 2026
 
+### WIZZARD4S HF29 — Character Persistence and Recovery
+
+I focused on the database work that follows a successful server build: preserving character data when a connection is interrupted. In my Windows HF29 run, I corrected a SQL compatibility issue that had blocked the Recall tests. The run log reports completion of the physical-table checks, all **5/5** controlled Recall disconnect checkpoints, and the isolated character save/read round-trip. I also retained the seven-server build baseline and **76/181** verified SQL bindings from HF28.
+
+These are scoped local database test results from my development run, not an independently repeated end-to-end online session. The production save boundary and a login-startup SQL call still need validation; the seven services remain disabled. My next goal is to connect those validated pieces into an authorized online gameplay session.
+
+[WIZZARD4S engineering evidence](../../projects/wizzard4s/README.md#verification) · Follow the work in the [WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK).
+
 ### WARSAW RACING — MERIDIAN Grand Lobby & Entrance Reborn (Stage 05.0)
 
 I rebuilt the ground-floor arrival experience at MERIDIAN, from the entrance canopy and branded stone portal to the glazed lobby and reception. Inside, I reworked the flooring, circulation and lounge areas so the building feels like a coherent contemporary commercial space rather than a collection of separate rooms.

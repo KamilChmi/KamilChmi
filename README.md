@@ -30,8 +30,8 @@ I brought native DirectX 12 rendering into an inherited MMORPG client and tested
 
 | Project | What I built and where to see it |
 | --- | --- |
-| **[FORSAKEN](case-studies/forsaken.md)** · C# / Godot .NET | I built combat, equipment and world systems for a dark-fantasy RPG. [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Inventory, merchant and world evidence](projects/forsaken/visual-showcase.md) |
-| **[WARSAW RACING](case-studies/warsaw-racing.md)** · Luau / Roblox | I built vehicle handling, workshop tuning and a dealership UI that checks purchase eligibility. [Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Driving, tuning and MERIDIAN showcase](projects/warsaw-racing/gameplay-showcase.md) |
+| **[FORSAKEN](case-studies/forsaken.md)** · C# / Godot .NET | I built combat, equipment and world systems for a dark-fantasy RPG. [Frost Warden fight](https://youtu.be/r5luXX3pOuk) · [Inventory, merchant and world evidence](projects/forsaken/visual-showcase.md) · [itch.io devlog](https://unclewizzard.itch.io/forsaken) |
+| **[WARSAW RACING](case-studies/warsaw-racing.md)** · Luau / Roblox | I built vehicle handling, workshop tuning and a dealership UI that checks purchase eligibility. [Motor Gallery](https://youtu.be/tvYAvAOxSMk) · [Driving, tuning and MERIDIAN showcase](projects/warsaw-racing/gameplay-showcase.md) · [itch.io devlog](https://unclewizzard.itch.io/warsaw-racing) |
 
 <a name="technical-expertise"></a>
 <a name="technical-skills-and-public-code-samples"></a>
