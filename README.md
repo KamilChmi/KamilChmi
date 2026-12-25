@@ -23,7 +23,7 @@ I share new gameplay, world updates, and engineering milestones from all three p
 [<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Player character and work-in-progress HUD during a native DirectX 12 offline Iberia run" width="520">](projects/wizzard4s/dx12-local-world.md)
 
 **[WIZZARD4S · C++ / Win32 / DirectX 12](projects/wizzard4s/README.md)**  
-I brought native DirectX 12 rendering into an inherited MMORPG client and tested playable movement in offline Iberia. I also compiled and validated seven legacy server components. [Engineering report](projects/wizzard4s/engineering-report.md) · [Gameplay](https://youtu.be/N5HgFOyUruA)
+I brought native DirectX 12 rendering into an inherited MMORPG client and tested playable movement in offline Iberia. I also restored seven legacy server components to a reported 7/7 running services in my private Windows environment (HF35). HF36 client integration passed 17/17 scoped world-entry checks; full client linking and online gameplay remain pending. [Engineering report](projects/wizzard4s/engineering-report.md) · [Gameplay](https://youtu.be/N5HgFOyUruA)
 
 <a name="forsaken"></a>
 <a name="warsaw-racing"></a>
@@ -77,7 +77,7 @@ These standalone examples make the engineering decisions easy to inspect and the
 
 **[The official WIZZARD Interactive Discord is open](development-log/2026/discord-community.md).** Follow the three games, share feedback, or ask a question in the community.
 
-[December engineering log](development-log/2026/december.md) · [All development updates](development-log/README.md). My December notes include WIZZARD4S offline runtime checks and server staging, FORSAKEN patch recovery, and WARSAW RACING dealership and MERIDIAN footage.
+[December engineering log](development-log/2026/december.md) · [All development updates](development-log/README.md). My December notes include WIZZARD4S offline runtime checks, seven-service activation and native DX12 online integration, FORSAKEN patch recovery, and WARSAW RACING dealership and MERIDIAN footage.
 
 ## Contact and professional opportunities
 
