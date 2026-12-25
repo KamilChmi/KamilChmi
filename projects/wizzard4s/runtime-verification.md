@@ -2,6 +2,23 @@
 
 [Engineering index](README.md) · [Crash diagnostics](crash-diagnostics.md) · [Build and launch](build-infrastructure.md)
 
+## December 25 runtime and candidate evidence
+
+| Verification layer | Reported outcome | What it establishes |
+| --- | --- | --- |
+| HF30–HF31 persistence and SQL | Scoped transaction checks; 167/181 SQL requirements satisfied | Isolated data and contract coverage, not production persistence. |
+| HF31 and HF35 local service deployment | 7/7 services RUNNING after HF35 | Local service readiness at the reported check, not player login. |
+| HF32 infrastructure | Six TCP endpoints and actual patch negotiation/address handoff | Local connectivity; neither online login nor world entry. |
+| HF33–HF35 source and tests | 873/873 protocol checks, 83/83 HF35 integration checks | Scoped checks, not gameplay or universal network security. |
+| HF36 source candidate | 17/17 scoped entry checks; previously 9/15 (different suites); three C++ files compiled | One entry-order fix tested, three other fixes compile-only; no full online client. |
+| HF36 strict full linking | Blocked by 23 reported SafeSEH errors in external libraries | No new client EXE; no online gameplay. |
+| Actual offline gameplay | Existing accepted offline EXE preserved | Earlier recording and runtime receipts remain valid for their versions; no fresh offline rerun after HF36. |
+| Actual online gameplay, private multiplayer | Not yet available | Authorized test access, approved MapServer gameplay activation, client linking and real player/session tests are still required. |
+
+[Full current evidence](engineering-report.md#december-25-milestones-and-evidence) · [Current architecture](engineering-diagrams.md#december-25-current-integration) · [Watch the earlier offline Return to Iberia](https://youtu.be/N5HgFOyUruA). The table summarizes local development reports and owner deployment receipts, not an independent rerun or public standalone CI.
+
+## Historical offline verification through December 18
+
 I separated three questions that were easy to confuse: could I control the character, did the client stay responsive, and did the automated run close and write its result? Each needs its own evidence.
 
 | Check | What I use it for | Scope |
@@ -31,13 +48,13 @@ In the later HF1 sequence, **WorldSmoke passed**, while **Batch and WorldStabili
 
 Hotfix 3 introduced termination handling and a short lifecycle check. Its Windows MSVC build then failed because a lifecycle call was not declared at the point of use. Hotfix 3.1 corrects the header dependency without replacing the real function or changing the intent of manual WorldPlay. This is a delivered source correction, **not a confirmed Windows build or runtime pass**.
 
-My next check is to rebuild both client variants, confirm the short test emits its expected terminal result and closes cleanly, then rerun the longer suite. Ordinary WorldPlay needs an independent check that it does not exit on the test clock.
+At that December 17 checkpoint my next check was to rebuild both client variants, confirm the short test emitted its expected terminal result and closed cleanly, then rerun the longer suite. Ordinary WorldPlay needs an independent check that it does not exit on the test clock.
 
 ## December 17 window-state retest
 
 On the later local HF3.2 build with the corrected health monitor, my Windows test log reports **WorldSmoke PASS (23.323 s)**. The longer automated run still did not pass. In the reported sample, the client's window became minimized and lost foreground status near 180 s. Successful Present returns stopped at **2,385**, while the heartbeat continued and the recorded API status remained successful.
 
-The two events line up in the log, but I have not established what initiated minimization. This is not a new stability pass, a confirmed GPU failure, or a performance benchmark. I prepared HF3.3 to improve window-state handling and diagnostics; deployment and a fresh Windows runtime pass are still pending.
+The two events line up in the log, but I have not established what initiated minimization. This is not a new stability pass, a confirmed GPU failure, or a performance benchmark. I prepared HF3.3 to improve window-state handling and diagnostics; deployment and a fresh Windows runtime pass were pending at that checkpoint. The later HF3.4 offline retest passed WorldSmoke, WorldWindow and WorldStability; the separate batch catalog and visual acceptance remained open.
 
 No raw telemetry, proprietary code, private builds, or infrastructure are published here.
 

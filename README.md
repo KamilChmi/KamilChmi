@@ -20,10 +20,21 @@ I share new gameplay, world updates, and engineering milestones from all three p
 <a name="wizzard4s"></a>
 <a name="native-engine-and-multiplayer-infrastructure"></a>
 
-[<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Player character and work-in-progress HUD during a native DirectX 12 offline Iberia run" width="520">](projects/wizzard4s/dx12-local-world.md)
+### [WIZZARD4S · C++ / Win32 / DirectX 12](projects/wizzard4s/README.md)
 
-**[WIZZARD4S · C++ / Win32 / DirectX 12](projects/wizzard4s/README.md)**  
-I brought native DirectX 12 rendering into an inherited MMORPG client and tested playable movement in offline Iberia. I also restored seven legacy server components to a reported 7/7 running services in my private Windows environment (HF35). HF36 client integration passed 17/17 scoped world-entry checks; full client linking and online gameplay remain pending. [Engineering report](projects/wizzard4s/engineering-report.md) · [Gameplay](https://youtu.be/N5HgFOyUruA)
+**SERVER REBORN — December 25, 2026**
+
+| **7/7** | **167/181** | **25** | **17/17** |
+| :---: | :---: | :---: | :---: |
+| Local services running | SQL requirements covered (92.3%) | Gameplay handlers restored in prepared code | Scoped HF36 world-entry checks passed |
+
+My native DX12 modernization brought Iberia back to playable offline movement. HF35 is locally deployed; HF36 is an unlinked client candidate. Online gameplay and private multiplayer remain pending. Results are reported from private development records, not public CI.
+
+[Case study](case-studies/wizzard4s.md) · [Engineering report](projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence) · [History](projects/wizzard4s/engineering-history.md) · [Architecture](projects/wizzard4s/engineering-diagrams.md#december-25-current-integration) · [Watch original offline gameplay](https://youtu.be/N5HgFOyUruA)
+
+[<img src="assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Player character and work-in-progress HUD during a native DirectX 12 offline Iberia run (earlier HF2)" width="520">](projects/wizzard4s/dx12-local-world.md)
+
+*Earlier HF2 offline gameplay frame; not HF36 online evidence.*
 
 <a name="forsaken"></a>
 <a name="warsaw-racing"></a>
@@ -53,10 +64,10 @@ I brought native DirectX 12 rendering into an inherited MMORPG client and tested
 | Repository | What the sample demonstrates | Verification scope |
 | --- | --- | --- |
 | [Combat Framework](https://github.com/KamilChmi/wizzard-combat-framework) | Fixed-step combat, buffered input and replay in C# | [33 core tests per OS (Windows and Linux)](https://github.com/KamilChmi/wizzard-combat-framework/actions/runs/50603436826) |
-| [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) | Fence retirement, cache admission and frame-gap detection in C++17 | [Three C++ test targets per job](https://github.com/KamilChmi/wizzard-dx12-engineering/actions/runs/50604303464) |
+| [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) | Fence retirement, cache admission and frame-gap detection in C++17 | [Three C++ test targets per job](https://github.com/KamilChmi/wizzard-dx12-engineering/actions/runs/51857306996) |
 | [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) | Lua reservations, state revisions and recovery | [99 portable and mocked cases per OS](https://github.com/KamilChmi/wizzard-physical-interaction/actions/runs/50603582363) |
 | [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) | C# inventory and equipment rules | [11 standalone .NET checks per OS](https://github.com/KamilChmi/wizzard-gameplay-systems/actions/runs/50603648526) |
-| [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 synthetic fixture checks per job](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) |
+| [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) | Offline SQL contract and executable-metadata fixtures | [16 synthetic fixture checks per job](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/51857302551) |
 | [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) | Incremental installation and rollback in PowerShell | [12 fixtures per OS plus a Windows PowerShell 5.1 rollback check](https://github.com/KamilChmi/wizzard-deployment-tools/actions/runs/50603673074) |
 | [Roblox Engineering](https://github.com/KamilChmi/wizzard-roblox-engineering) | Luau elevator scheduling with FIFO priority lanes, stale-arrival protection and recovery | [21 native Linux cases; test scope](https://github.com/KamilChmi/wizzard-roblox-engineering/blob/main/docs/verification.md) · [Windows/Linux CI](https://github.com/KamilChmi/wizzard-roblox-engineering/actions/runs/50610409267) |
 
@@ -77,7 +88,7 @@ These standalone examples make the engineering decisions easy to inspect and the
 
 **[The official WIZZARD Interactive Discord is open](development-log/2026/discord-community.md).** Follow the three games, share feedback, or ask a question in the community.
 
-[December engineering log](development-log/2026/december.md) · [All development updates](development-log/README.md). My December notes include WIZZARD4S offline runtime checks, seven-service activation and native DX12 online integration, FORSAKEN patch recovery, and WARSAW RACING dealership and MERIDIAN footage.
+[December engineering log](development-log/2026/december.md) · [All development updates](development-log/README.md). My December notes include WIZZARD4S offline runtime checks, seven-service activation and native DX12 client integration candidate, FORSAKEN patch recovery, and WARSAW RACING dealership and MERIDIAN footage.
 
 ## Contact and professional opportunities
 

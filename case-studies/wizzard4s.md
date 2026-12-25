@@ -4,7 +4,15 @@
 
 I started with a legacy Windows client that was difficult to build and even harder to diagnose. I wanted to get back into Iberia on a native DirectX 12 renderer without losing the character, camera, and world behavior that made the original game recognizable. On December 14 I entered Iberia and moved my character in the offline development build. That was the milestone. It wasn't the end of the migration.
 
-[Engineering timeline](../projects/wizzard4s/modernization-journey.md#december-917-engineering-timeline) · [Engineering notes](../projects/wizzard4s/README.md) · [What I tested](../projects/wizzard4s/runtime-verification.md)
+**Server Reborn · December 25, 2026**
+
+| **7/7** | **167/181** | **25** | **17/17** |
+| :---: | :---: | :---: | :---: |
+| Local services running | SQL requirements covered (92.3%) | Gameplay handlers restored in prepared code | Scoped HF36 world-entry checks passed |
+
+**December 25, 2026 · HF35 deployed locally · HF36 client integration candidate.** The offline DX12 client is preserved; the new client has not linked (23 reported SafeSEH errors). Online Iberia and private multiplayer are not yet available.
+
+[Full current evidence](../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence) · [Architecture](../projects/wizzard4s/engineering-diagrams.md#december-25-current-integration) · [Engineering timeline](../projects/wizzard4s/engineering-history.md) · [What I tested](../projects/wizzard4s/runtime-verification.md)
 
 [<img src="../assets/evidence/wizzard4s/wizzard4s-iberia-hf2.webp" alt="Offline native DX12 gameplay in Iberia, with the player character and work-in-progress HUD" width="640">](../projects/wizzard4s/dx12-local-world.md)
 
@@ -17,7 +25,7 @@ I started with a legacy Windows client that was difficult to build and even hard
 | Make a legacy client buildable and diagnosable | Modernize the Win32/MSVC toolchain, restore SDK dependencies and local services, and keep each executable paired with its symbols. | Earlier Windows build and launch, scoped local service recovery, and a symbolized message-dialog crash diagnosis. Not production deployment. |
 | Bring up a native renderer without losing the world | Connect map activation and streaming to terrain, world objects, characters, equipment, and basic HUD; separate draw data from upload lifetime. | Manually controlled offline Iberia on HF2, with scoped smoke and stability passes on that build. Later visual changes carry their own validation status. |
 | Make memory failures visible | Add admission and lifetime counters, track fence-completed uploads, separate soft cache pressure from the hard cap, and reduce index storage where eligible. | One trace reported **1,406 pinned resources and 422 allocation rejections** as the effective target went from **384 to 112 MiB**. The design response is reported; the numbers do not prove a before/after improvement. |
-| Make local iteration and failures easier to reproduce | Reuse valid build objects, start the existing binary through FAST START, validate patch manifests and retain rollback, and distinguish a responsive client from a test that can close itself. | Separate build, launcher, health, and automated-suite records. The latest health sample stayed responsive; automated completion was not confirmed. |
+| Make local iteration and failures easier to reproduce | Reuse valid build objects, start the existing binary through FAST START, validate patch manifests and retain rollback, and distinguish a responsive client from a test that can close itself. | Separate build, launcher, health, and automated-suite records. The December 17 health sample stayed responsive; automated completion was not confirmed for that run. |
 
 [Build and launch](../projects/wizzard4s/build-infrastructure.md) · [GPU resources](../projects/wizzard4s/gpu-resource-management.md) · [Offline rendering and gameplay](../projects/wizzard4s/dx12-local-world.md) · [Crash diagnosis](../projects/wizzard4s/crash-diagnostics.md)
 
@@ -49,7 +57,11 @@ A longer Windows run earlier stopped presenting frames around a window-state cha
 
 ## Server Reborn and current status
 
-I reached **seven strict server builds** and verified the **21 EXE/PDB/MAP artifact identities**. Later Windows receipts show an updated Control Server candidate, HF9 staging and HF11 inactive preparation. The 28/28 portable HF11 fixtures are separate from that Windows receipt. The SQL assessments help me see what still needs resolving; they are not an online session or evidence of service activation.
+I moved beyond build-only preparation: the December 25 local deployment records report all seven HF35 Windows services running. I increased coverage of the scoped SQL requirements from 76/181 to 167/181 (+91), restored 25 gameplay handlers in prepared source, and compiled three modified C++ files in the HF36 native DX12 client candidate.
+
+The 873/873 protocol checks and HF35's 83/83 integration checks are reported scoped development checks, not evidence that a player authenticated. HF36's 17/17 world-entry checks did not produce a fully linked client or a real online session. **Current boundary:** HF35 is the locally deployed server baseline, with MapServer still in server-only mode. HF36 changes are a separate client candidate. Authorized client dependencies and test access, strict full-client linking, approved gameplay activation, authenticated entry into Iberia and real gameplay/persistence tests remain open. Private multiplayer requires a separate multi-client test. The existing offline executable was preserved but not rerun after HF36. Public standalone CI tests do not exercise the private game.
+
+**Historical foundation (December 19–20):** seven strict server builds, 21 EXE/PDB/MAP artifact identities, HF8 Control Server binary validation, HF9 staging and HF11 inactive preparation; 28/28 portable HF11 fixtures were separate from the Windows receipt. Those milestones remain valid within their original scope.
 
 [Engineering landing](../projects/wizzard4s/README.md) · [Full report](../projects/wizzard4s/engineering-report.md) · [Development history](../projects/wizzard4s/engineering-history.md) · [Standalone samples](../engineering-samples/wizzard4s/README.md) · [Recruitment portfolio](../recruitment/game-development.md)
 

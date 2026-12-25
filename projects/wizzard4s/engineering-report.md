@@ -2,13 +2,36 @@
 
 **Kamil Chmielowski · WIZZARD Interactive · Independent R&D**
 
-**Evidence cutoff: December 20, 2026 · HF11 Windows preparation**
+**Current evidence: December 25, 2026 · HF35 local deployment / HF36 client candidate. Historical foundation: December 20, 2026 (HF11).**
 
 [Project landing](README.md) · [30 chapters and 270 technical areas](engineering-history.md) · [Engineering diagrams](engineering-diagrams.md) · [Public samples](../../engineering-samples/wizzard4s/README.md)
 
 I modernized parts of an inherited Windows MMORPG codebase and brought its Iberia world up on a native Direct3D 12 path in an isolated offline development build. I also recovered the build pipeline for seven legacy server components, restored two databases in a private diagnostic environment, and built verification into the handoff between those layers. My focus was making each result reproducible and keeping a failed check from silently becoming a deployment.
 
-**My strongest verified milestones:** I entered and navigated Iberia offline; a later Windows run passed the 210-second window scenario and 600-second stability scenario. All seven server components passed their strict **build-only** gate. The updated Control Server linked and passed binary and symbol checks; its artifacts were staged with the other server outputs, not activated. I have not verified online login, character persistence, or multiplayer for this baseline.
+**Historical foundation, December 20:** I entered and navigated Iberia offline; a later Windows run passed the 210-second window scenario and 600-second stability scenario. All seven server components passed their strict **build-only** gate. The updated Control Server linked and passed binary and symbol checks; its artifacts were staged with the other server outputs, not activated. Online login, in-game character persistence and multiplayer were not verified for that historical baseline.
+
+## December 25 milestones and evidence
+
+| **7/7** | **167/181** | **25** | **17/17** |
+| :---: | :---: | :---: | :---: |
+| Local services running | SQL requirements covered (92.3%) | Gameplay handlers restored in prepared code | Scoped HF36 world-entry checks passed |
+
+| Stage | Engineering achievement | Evidence and scope |
+| --- | --- | --- |
+| HF30 · Persistence Revolution | Transactional inventory and character saves; rollback on interrupted or incomplete SQL operations; corrected false success acknowledgments. | Reported implementation and MapServer compilation; not a production end-to-end persistence test. |
+| HF31 · Database & Server Activation | SQL contracts, scoped permissions and cross-database integration; 76 → 167 of 181 SQL requirements (+91; 92.3%). Tested login, character creation, entry and save/logout contracts in isolated transactions. | Local development matrix and isolated tests; 14 requirements remain, not a game-completion percentage. |
+| HF31 HF1–HF2 · Seven Servers Reborn | Seven Windows services running: Log, Control, Login, Patch, World, Map and Relay. | Reported controlled local deployment, exit 0. Service startup is not player authentication or gameplay. |
+| HF32 · Online Infrastructure Verification | Six TCP endpoints available; real PatchServer negotiation and LoginServer address handoff. | Reported local infrastructure checks, not a successful player login. Remaining client authorization and interface gates identified. |
+| HF33 · Gameplay Reborn | 25 original gameplay protocol handlers restored in prepared MapServer source; 873/873 protocol-compliance checks. | Source implementation and scoped checks, not live handler integration or multiplayer. |
+| HF34 · Network & Gameplay Security | Defensive packet parsing, ownership and server-side movement/combat validation. | Reported 6/6 server builds, 46/46 gameplay checks, 16/16 malformed-packet checks; not a complete security audit. |
+| HF35 · Gameplay Security & DX12 Foundations | Server-side position reconciliation, gameplay validation and transactional deployment; world-state module and diagnostic HUD prepared. | Reported 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 rollback simulations; HF35 locally deployed with 7/7 services RUNNING. |
+| HF36 · Native DX12 Client Integration | Connected world-state module to the real client packet path; corrected session initiation, entry ordering, relay handling and own-character position correction in candidate source. | 17/17 scoped entry checks; previously 9/15 (different suites). Three changed C++ files compiled; three of four fixes are compile-only evidence. Full link failed with 23 reported SafeSEH errors; no new client EXE or online session. |
+
+**Current boundary:** HF35 is the locally deployed server baseline, with MapServer still in server-only mode. HF36 changes are a separate client candidate. Authorized client dependencies and test access, strict full-client linking, approved gameplay activation, authenticated entry into Iberia and real gameplay/persistence tests remain open. Private multiplayer requires a separate multi-client test. The existing offline executable was preserved but not rerun after HF36. Public standalone CI tests do not exercise the private game.
+
+Evidence basis: December 25 development reports and owner Windows deployment receipts as summarized in project records. No independent rerun of the private game or full source audit was performed for this portfolio; raw logs, source, credentials and private configuration remain private.
+
+[Architecture diagram](engineering-diagrams.md#december-25-current-integration) · [Runtime evidence](runtime-verification.md#december-25-runtime-and-candidate-evidence) · [Development chronology](../../development-log/2026/december.md#december-25-2026)
 
 [Offline gameplay: Return to Iberia](https://youtu.be/N5HgFOyUruA) · [Existing case study](https://github.com/KamilChmi/KamilChmi/blob/main/case-studies/wizzard4s.md) · [SQL metadata article](https://github.com/KamilChmi/KamilChmi/blob/main/projects/wizzard4s/sql-server-consistency-guard.md)
 
@@ -68,7 +91,7 @@ I modernized parts of an inherited Windows MMORPG codebase and brought its Iberi
 | Relay | Included in the final seven-component pass after the compatibility recovery. |
 | Logging | Included in the seven-component strict build-only pass. |
 
-**Result and limits.** Final Rebirth HF6 reports seven strict **build-only** passes. The associated **21 artifact identities** cover seven sets of EXE, PDB and MAP; that number is not a test count or service count. The later HF9 checks of **24/24 input identities** and **9/9 HF8 evidence files** are different denominators. No current service startup or multiplayer readiness follows from these results. **Skills:** multi-target build orchestration, native compatibility, dependency integration, release traceability. **Evidence:** E5, E7, E8.
+**Result and limits.** Final Rebirth HF6 reports seven strict **build-only** passes. The associated **21 artifact identities** cover seven sets of EXE, PDB and MAP; that number is not a test count or service count. The later HF9 checks of **24/24 input identities** and **9/9 HF8 evidence files** are different denominators. No service startup or multiplayer readiness followed from these December 19–20 build and staging results alone. **Skills:** multi-target build orchestration, native compatibility, dependency integration, release traceability. **Evidence:** E5, E7, E8.
 
 ## 7. SQL Server backup recovery, metadata and runtime configuration
 
@@ -117,7 +140,11 @@ I targeted billboard scheduling, render-state churn, shadow batching and working
 
 ## 12. Current state and what blocks online gameplay
 
-| Layer | State at cutoff |
+**Current as of December 25:** 7/7 local services RUNNING after HF35; 167/181 SQL requirements; HF36 compiled candidate only. No fully linked HF36 client, online gameplay or private multiplayer. See the [current evidence table](#december-25-milestones-and-evidence) above for remaining gates.
+
+**Historical baseline as of December 20 (HF11):**
+
+| Layer | State at December 20 cutoff |
 |---|---|
 | Native DX12 client | Implemented and tested offline. Production client and full visual acceptance remain open. |
 | Seven server components | Strict compiled/linked baseline. |
@@ -125,7 +152,7 @@ I targeted billboard scheduling, render-state churn, shadow batching and working
 | Database diagnostics | Backups checked; private restore and administrative diagnostics completed in their documented scopes. No current online runtime configuration. |
 | Runtime | Not authorized or activated. No verified current end-to-end session. |
 
-Before I can claim online entry, I need a compatible, authorized legacy client SDK/dependency that meets the strict client-security policy; verified regional login and character-persistence contracts; approved service and database configuration; and explicit runtime authorization. Only then can I verify ordered service startup, login, character selection, world entry and persistence with structured receipts. Multiplayer requires a separate multi-client test. The HF10 review identified unresolved prerequisites. The HF11 Windows execution confirmed **INACTIVE_TOOLING_PREPARED**, **21/21 HF9 artifacts matched**, and its transaction fixtures passed; runtime authorization was not granted, no services started, SQL was unchanged, and gameplay did not run. I did not perform a full private source audit or re-execute the game for this documentation.
+At the December 20 checkpoint, compatible authorized client dependencies, login and persistence contracts, service/database configuration, and runtime authorization were listed as prerequisites. The HF10 review identified unresolved prerequisites. The HF11 Windows execution confirmed **INACTIVE_TOOLING_PREPARED**, **21/21 HF9 artifacts matched**, and its transaction fixtures passed; runtime authorization was not granted, no services started, SQL was unchanged, and gameplay did not run. I did not perform a full private source audit or re-execute the game for this documentation.
 
 The HF11 package records **28/28 portable development fixtures**: configuration 11/11, COFF 10/10 and SQL contracts 7/7. This is separate from the Windows preparation receipt and from the public sample tests. The HF5 evidence records **206 SQL dependency assessment records** alongside **338 references and 60 procedure shapes**; those are counts of analyzed evidence, not 206 verified runtime dependencies.
 
@@ -133,7 +160,7 @@ The HF11 package records **28/28 portable development fixtures**: configuration 
 
 1. **Why an adaptive cache starved a frame** for rendering and engine roles. Start with the 384→112 MiB incident, show the competing invariants, then pair the public C++ sample with the offline gameplay and the stated evidence limit.
 2. **How I proved a world test had really passed** for gameplay, systems and tools roles. Contrast Present and heartbeat with accepted world frames and termination; show the later PASS alongside the batch and visual gates that remained open.
-3. **How I recovered seven builds without turning staging into deployment** for native tools and infrastructure roles. Trace the initial PE false negative, the HF8 binary/symbol receipt and HF9 staging, and show how the separate SQL gates prevented a false online-ready claim.
+3. **How I recovered seven builds and moved from staging to controlled local deployment** for native tools and infrastructure roles. Trace the HF8 binary/symbol receipt, HF9 staging and HF11 preparation, then the December 25 SQL recovery and HF35 deployment while preserving the distinction between service readiness and gameplay.
 
 ### Evidence notes
 
@@ -149,8 +176,11 @@ The HF11 package records **28/28 portable development fixtures**: configuration 
 | E8 | December 20 HF9 Windows staging console and HF10 blocker review | Staging executed; HF10 review is not an execution receipt. |
 | E9 | Windows HF4.9 HF1 administrative evidence archive | Sampled continuity and schema review; ODBC explicitly not rerun, no service starts. |
 | E10 | HF5 HF1 evidence result and HF11 package verification receipt and Windows preparation console | 206 dependency records and 60 procedure shape records in HF5; 28 portable fixtures and a separate inactive Windows preparation in HF11. No authorization or activation. |
+| E11 | December 25 owner and engineering reports: HF30–HF32 | Transactional-save implementation, SQL matrix, reported 7/7 local startup, six TCP endpoints and patch negotiation; no end-to-end gameplay. |
+| E12 | December 25 reports: HF33–HF35 | Prepared handlers, scoped protocol and gameplay checks, build receipts, reported local HF35 deployment; not independent production security or persistence validation. |
+| E13 | December 25 HF36 candidate report | Scoped entry suite, three compile receipts and failed strict full link; no new executable or online session. |
 
-**Publication boundary.** I document my modernization and integration work, not authorship of the original game, engine, third-party code or game assets. The accompanying samples are standalone demonstrations inspired by the engineering problems. They are not extracted game code and should not be cited as tests of the game. This publication draft contains no private archives, configuration values, database contents, proprietary source or binaries.
+**Publication boundary.** I document my modernization and integration work, not authorship of the original game, engine, third-party code or game assets. The accompanying samples are standalone demonstrations inspired by the engineering problems. They are not extracted game code and should not be cited as tests of the game. This public report contains no private archives, configuration values, database contents, proprietary source or binaries.
 
 ### Join the conversation
 

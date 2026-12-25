@@ -22,7 +22,7 @@ At WIZZARD Interactive, I set the direction for my games and work in C++, C#, Lu
 
 [Imperial rescue: recorded solo run](https://www.youtube.com/watch?v=sCjpi1mm2Hg) · [Lua interaction sample](../engineering-samples/wizzard-physical-interaction-framework/README.md) · [Contact me](#contact)
 
-[Read two annotated code paths and the checks behind them](engineering-walkthroughs.md).
+[Read two annotated public code paths and the WIZZARD4S deployment walkthrough](engineering-walkthroughs.md).
 
 **Standalone source and tests:** [Combat Framework](https://github.com/KamilChmi/wizzard-combat-framework) · [DX12 Engineering](https://github.com/KamilChmi/wizzard-dx12-engineering) · [Physical Interaction](https://github.com/KamilChmi/wizzard-physical-interaction) · [Gameplay Systems](https://github.com/KamilChmi/wizzard-gameplay-systems) · [Server Infrastructure](https://github.com/KamilChmi/wizzard-server-infrastructure) · [Deployment Tools](https://github.com/KamilChmi/wizzard-deployment-tools) · [Roblox Engineering](https://github.com/KamilChmi/wizzard-roblox-engineering).
 
@@ -64,7 +64,7 @@ Hiring for one feature, integration or bug fix? [Start with a paid pilot](../ser
 
 <a name="native-c-and-game-engine-systems"></a>
 
-[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and recovery from an automated shutdown failure.
+[WIZZARD4S case study](../case-studies/wizzard4s.md) · [PDB-based crash diagnosis](../projects/wizzard4s/crash-diagnostics.md). I took an inherited C++/Win32 client from toolchain and symbol recovery to manually controlled offline gameplay on native DX12. The case study shows how I approached cache pressure, incremental builds and recovery from an automated shutdown failure. On December 25 I moved from a validated build baseline to local HF35 deployment, and integrated the native DX12 client world-state candidate. [Current evidence](../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence).
 
 For an interview walkthrough, I can explain how I separated GPU cache admission from resource lifetime, why a responsive process does not prove a rendered frame, and how I distinguish a validated server build from activation. [C++ graphics, PowerShell and SQL examples](../engineering-samples/wizzard4s/README.md) · [Recovery and validation report](../projects/wizzard4s/engineering-report.md).
 
@@ -94,13 +94,13 @@ For an interview walkthrough, I can explain how I separated GPU cache admission 
 
 <a name="fivem-and-multiplayer-gameplay"></a>
 
-[Public Lua state and adapters](../engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [99-case Windows/Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) · [Persistent ownership and recovery](../projects/sosnowiec-rpg/database-architecture.md). Portable and mocked tests do not establish live multiplayer acceptance.
+[Public Lua state and adapters](../engineering-samples/wizzard-physical-interaction-framework/docs/ARCHITECTURE.md) · [99-case Windows/Linux CI](https://github.com/KamilChmi/KamilChmi/actions/runs/48817522527) · [Persistent ownership and recovery](../projects/sosnowiec-rpg/database-architecture.md). Portable and mocked tests do not establish live multiplayer acceptance. My WIZZARD4S backend work covers transactional character persistence, SQL contracts (167/181), scoped defensive protocol checks (873/873), and the reported seven-service local HF35 deployment. HF36 is an unlinked candidate; no online WIZZARD4S gameplay or private multiplayer is claimed. [Backend engineering case study](../case-studies/wizzard4s.md#server-reborn-and-current-status).
 
 ### Game Tools & Development Infrastructure
 
 <a name="game-tools-and-development-infrastructure"></a>
 
-[DevStudio world editor](../projects/sosnowiec-rpg/devstudio-world-editor.md) · [FORSAKEN PIPELINE 4.0](../projects/forsaken/pipeline-4.md) · [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md). Compare scene revisions, validated incremental delivery and native build diagnostics.
+[DevStudio world editor](../projects/sosnowiec-rpg/devstudio-world-editor.md) · [FORSAKEN PIPELINE 4.0](../projects/forsaken/pipeline-4.md) · [WIZZARD4S build tooling](../projects/wizzard4s/build-infrastructure.md). Compare scene revisions, validated incremental delivery and native build diagnostics. In HF35, my local deployment records report seven services running after a verified delivery path, with five separate deployment/rollback simulations. [Infrastructure and evidence boundaries](../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence).
 
 **More direct evidence:** [FORSAKEN](../case-studies/forsaken.md) · [Vehicle physics](../projects/warsaw-racing/vehicle-physics.md) · [Asset pipeline](../projects/sosnowiec-rpg/technical-art.md) · [Persistent vehicles](../projects/sosnowiec-rpg/vehicle-systems.md)
 
@@ -111,6 +111,8 @@ For small teams that need one person across gameplay, animation, UI and integrat
 **Paid pilot:** Integrate one item interaction end to end, including UI feedback, recoverable failure cases and handoff notes. [Email about this work](mailto:chmielowskikamil7@gmail.com).
 
 ## Evidence you can inspect
+
+- **[WIZZARD4S — December 25 engineering milestone](../projects/wizzard4s/README.md):** 7/7 local services, 167/181 SQL requirements, 25 prepared gameplay handlers, 17/17 scoped client entry checks. The [evidence table](../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence) separates implementation, builds, local deployment, tests and gameplay.
 
 - **[Native C++/DX12 engineering](../projects/wizzard4s/dx12-local-world.md):** Playable offline Iberia, GPU upload lifetime and renderer diagnostics.
 - **[Luau automotive gameplay and 3D environments](../projects/warsaw-racing/automotive-world.md):** Workshop, inspection UI, dealership architecture, and server-validated valet logic in development.

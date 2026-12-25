@@ -8,20 +8,26 @@ Follow the month’s development updates and discuss the three games in the [off
 
 ### WIZZARD4S — Server Reborn & Native DX12 Online Integration (HF30–HF36, December 25, 2026)
 
-I moved the private Windows development environment from zero running server services to **7/7 RUNNING** (Log, Control, Login, Patch, World, Map and Relay). HF35 was deployed locally; HF36 remains a client integration candidate.
+I moved the private Windows environment from zero running services to seven running services by recovering the database contracts, service integration, and gameplay protocol. I then began integrating the world-state module into the native DX12 client.
 
-| Milestone | Reported development result |
-|---|---|
-| SQL requirements | 76/181 → 167/181 (92.3% of the SQL matrix, not game completion) |
-| Gameplay protocol | 25 restored handlers in prepared MapServer code; 873/873 protocol checks |
-| HF34 | 6/6 builds, 46/46 gameplay checks, 16/16 malformed-packet checks |
-| HF35 | 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 deployment/rollback simulations; 7/7 services running |
-| HF36 | 17/17 world-entry checks, three modified C++ files compiled; full client link pending |
+| **7/7** | **167/181** | **25** | **17/17** |
+| :---: | :---: | :---: | :---: |
+| Local services running | SQL requirements covered (92.3%) | Gameplay handlers restored in prepared code | Scoped HF36 world-entry checks passed |
 
-I improved transactional character persistence, packet validation, server-side gameplay authority and position correction, and connected the online world-state module to the native DX12 client packet path. These results are from my development reports and local deployment records, not independent end-to-end verification.
+| Stage | Engineering achievement | Evidence and scope |
+| --- | --- | --- |
+| HF30 · Persistence Revolution | Transactional inventory and character saves; rollback on interrupted or incomplete SQL operations; corrected false success acknowledgments. | Reported implementation and MapServer compilation; not a production end-to-end persistence test. |
+| HF31 · Database & Server Activation | SQL contracts, scoped permissions and cross-database integration; 76 → 167 of 181 SQL requirements (+91; 92.3%). Tested login, character creation, entry and save/logout contracts in isolated transactions. | Local development matrix and isolated tests; 14 requirements remain, not a game-completion percentage. |
+| HF31 HF1–HF2 · Seven Servers Reborn | Seven Windows services running: Log, Control, Login, Patch, World, Map and Relay. | Reported controlled local deployment, exit 0. Service startup is not player authentication or gameplay. |
+| HF32 · Online Infrastructure Verification | Six TCP endpoints available; real PatchServer negotiation and LoginServer address handoff. | Reported local infrastructure checks, not a successful player login. Remaining client authorization and interface gates identified. |
+| HF33 · Gameplay Reborn | 25 original gameplay protocol handlers restored in prepared MapServer source; 873/873 protocol-compliance checks. | Source implementation and scoped checks, not live handler integration or multiplayer. |
+| HF34 · Network & Gameplay Security | Defensive packet parsing, ownership and server-side movement/combat validation. | Reported 6/6 server builds, 46/46 gameplay checks, 16/16 malformed-packet checks; not a complete security audit. |
+| HF35 · Gameplay Security & DX12 Foundations | Server-side position reconciliation, gameplay validation and transactional deployment; world-state module and diagnostic HUD prepared. | Reported 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 rollback simulations; HF35 locally deployed with 7/7 services RUNNING. |
+| HF36 · Native DX12 Client Integration | Connected world-state module to the real client packet path; corrected session initiation, entry ordering, relay handling and own-character position correction in candidate source. | 17/17 scoped entry checks; previously 9/15 (different suites). Three changed C++ files compiled; three of four fixes are compile-only evidence. Full link failed with 23 reported SafeSEH errors; no new client EXE or online session. |
 
-**Online gameplay is not yet available.** Remaining gates include 23 reported SafeSEH linker errors in external libraries, authorized test access, full client linking, MapServer gameplay activation and a real online Iberia session. The offline client remains preserved. No proprietary source, assets or private configuration are published.
+**Current boundary:** HF35 is the locally deployed server baseline, with MapServer still in server-only mode. HF36 changes are a separate client candidate. Authorized client dependencies and test access, strict full-client linking, approved gameplay activation, authenticated entry into Iberia and real gameplay/persistence tests remain open. Private multiplayer requires a separate multi-client test. The existing offline executable was preserved but not rerun after HF36. Public standalone CI tests do not exercise the private game.
 
+[Full engineering evidence](../../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence) · [Case study](../../case-studies/wizzard4s.md) · [Architecture](../../projects/wizzard4s/engineering-diagrams.md#december-25-current-integration) · [Original offline gameplay](https://youtu.be/N5HgFOyUruA). Evidence basis: December 25 development reports and owner Windows deployment receipts as summarized in project records. No independent rerun of the private game or full source audit was performed for this portfolio; raw logs, source, credentials and private configuration remain private.
 
 ## December 23, 2026
 
@@ -29,9 +35,9 @@ I improved transactional character persistence, packet validation, server-side g
 
 I focused on the database work that follows a successful server build: preserving character data when a connection is interrupted. In my Windows HF29 run, I corrected a SQL compatibility issue that had blocked the Recall tests. The run log reports completion of the physical-table checks, all **5/5** controlled Recall disconnect checkpoints, and the isolated character save/read round-trip. I also retained the seven-server build baseline and **76/181** verified SQL bindings from HF28.
 
-These are scoped local database test results from my development run, not an independently repeated end-to-end online session. The production save boundary and a login-startup SQL call still need validation; the seven services remain disabled. My next goal is to connect those validated pieces into an authorized online gameplay session.
+These are scoped local database test results from my development run, not an independently repeated end-to-end online session. The production save boundary and a login-startup SQL call still need validation; at this December 23 checkpoint, the seven services remained disabled. My next goal was to connect those validated pieces into an authorized online gameplay session; the December 25 entry above records the later local service activation.
 
-[WIZZARD4S engineering evidence](../../projects/wizzard4s/README.md#verification) · Follow the work in the [WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK).
+[WIZZARD4S engineering evidence](../../projects/wizzard4s/README.md#verification-historical-checkpoints) · Follow the work in the [WIZZARD Interactive community](https://discord.gg/K6xVHGqWfK).
 
 ### WARSAW RACING — MERIDIAN Grand Lobby & Entrance Reborn (Stage 05.0)
 
@@ -65,7 +71,7 @@ I compiled and linked the modified native C++ Map Server on Windows. The build p
 
 **WIZZARD4S · I staged the seven Windows services without starting them.** My HF9.1 Windows deployment log records **21/21 server artifacts**, **7/7 service registrations in the expected disabled state**, **7/7 deployed executable identity matches**, and **14/14 quarantine firewall rules**. The deployment stage completed, but the SQL provisioning stage stopped before launching setup: the script treated a missing registry entry for the requested instance as an error instead of the expected first-install state.
 
-I prepared a follow-up that distinguishes a missing instance from an incomplete or conflicting one. The package passed 15 portable checks, but I have not verified the follow-up on Windows. Database restore, service startup and online gameplay remain unverified. [Server architecture](../../projects/wizzard4s/server-architecture.md) · [Engineering history](../../projects/wizzard4s/engineering-history.md).
+I prepared a follow-up that distinguishes a missing instance from an incomplete or conflicting one. The package passed 15 portable checks, but I have not verified the follow-up on Windows. Database restore, service startup and online gameplay remained unverified at that dated checkpoint; see December 25 for later local service activation. [Server architecture](../../projects/wizzard4s/server-architecture.md) · [Engineering history](../../projects/wizzard4s/engineering-history.md).
 
 ## December 20, 2026
 

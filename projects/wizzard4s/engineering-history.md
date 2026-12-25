@@ -4,6 +4,27 @@
 
 I consolidated two overlapping audits into **30 chapters and 270 unique technical areas**. Both audits enumerate the same numbered areas. These are topics, symptoms, design changes, diagnostic checks and open questions, not 270 resolved bugs. The note before each section states the highest documented evidence for that group, not the status of each item.
 
+## December 25 — Server Reborn and native DX12 integration
+
+The numbered 30-chapter catalogue below preserves the earlier development history; the new milestone record adds December 25 without renumbering its 270 technical areas.
+
+| **7/7** | **167/181** | **25** | **17/17** |
+| :---: | :---: | :---: | :---: |
+| Local services running | SQL requirements covered (92.3%) | Gameplay handlers restored in prepared code | Scoped HF36 world-entry checks passed |
+
+| Stage | Engineering achievement | Evidence and scope |
+| --- | --- | --- |
+| HF30 · Persistence Revolution | Transactional inventory and character saves; rollback on interrupted or incomplete SQL operations; corrected false success acknowledgments. | Reported implementation and MapServer compilation; not a production end-to-end persistence test. |
+| HF31 · Database & Server Activation | SQL contracts, scoped permissions and cross-database integration; 76 → 167 of 181 SQL requirements (+91; 92.3%). Tested login, character creation, entry and save/logout contracts in isolated transactions. | Local development matrix and isolated tests; 14 requirements remain, not a game-completion percentage. |
+| HF31 HF1–HF2 · Seven Servers Reborn | Seven Windows services running: Log, Control, Login, Patch, World, Map and Relay. | Reported controlled local deployment, exit 0. Service startup is not player authentication or gameplay. |
+| HF32 · Online Infrastructure Verification | Six TCP endpoints available; real PatchServer negotiation and LoginServer address handoff. | Reported local infrastructure checks, not a successful player login. Remaining client authorization and interface gates identified. |
+| HF33 · Gameplay Reborn | 25 original gameplay protocol handlers restored in prepared MapServer source; 873/873 protocol-compliance checks. | Source implementation and scoped checks, not live handler integration or multiplayer. |
+| HF34 · Network & Gameplay Security | Defensive packet parsing, ownership and server-side movement/combat validation. | Reported 6/6 server builds, 46/46 gameplay checks, 16/16 malformed-packet checks; not a complete security audit. |
+| HF35 · Gameplay Security & DX12 Foundations | Server-side position reconciliation, gameplay validation and transactional deployment; world-state module and diagnostic HUD prepared. | Reported 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 rollback simulations; HF35 locally deployed with 7/7 services RUNNING. |
+| HF36 · Native DX12 Client Integration | Connected world-state module to the real client packet path; corrected session initiation, entry ordering, relay handling and own-character position correction in candidate source. | 17/17 scoped entry checks; previously 9/15 (different suites). Three changed C++ files compiled; three of four fixes are compile-only evidence. Full link failed with 23 reported SafeSEH errors; no new client EXE or online session. |
+
+[Full evidence and limits](engineering-report.md#december-25-milestones-and-evidence) · [December development log](../../development-log/2026/december.md#december-25-2026).
+
 ## 1. Project Overview
 
 I use this catalogue to track the scope of my work, including open questions and planned checks. The index is not a defect closeout or a claim that I independently verified every line.
@@ -442,11 +463,21 @@ I reviewed the package receipt for 11 configuration, 10 COFF and 7 SQL portable 
 
 ## 26. Verified and Reported Milestones
 
-I keep offline gameplay, binary validation, database diagnostics and runtime authorization on separate lines so a pass at one stage cannot imply a later pass.
+I keep offline gameplay, binary validation, database diagnostics and runtime authorization on separate lines so a pass at one stage cannot imply a later pass. As of December 25, HF35 local deployment and seven running services are reported; HF36 remains an unlinked client candidate. [Evidence register](engineering-report.md#december-25-milestones-and-evidence).
 
 ## 27. Remaining Engineering Objectives
 
-I still need a supported dependency, authorized configuration, verified login and persistence routes, approved service startup and an actual end-to-end session.
+| Roadmap stage · December 25 | Status |
+| --- | --- |
+| Native DX12 foundation, offline Iberia and bounded stability | Achieved in earlier offline versions; not retested after HF36. |
+| Server Reborn — local service activation | HF35 deployed; 7/7 RUNNING reported. |
+| SQL and persistence | In progress; 167/181 requirements, isolated transaction tests, real gameplay persistence pending. |
+| Protocol and gameplay security | In progress; prepared handlers and scoped checks, not a live multiplayer/security acceptance. |
+| Native DX12 online integration | HF36 candidate; three files compiled, full link blocked by 23 reported SafeSEH errors. |
+| Online Iberia | Planned; authorized access, approved MapServer activation and real world entry required. |
+| Private multiplayer and further visual modernization | Planned; separate acceptance, no release date. |
+
+[Runtime acceptance gates](runtime-verification.md#december-25-runtime-and-candidate-evidence).
 
 ## 28. Technical Scope
 

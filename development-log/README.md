@@ -6,6 +6,8 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 
 ## Recent milestones
 
+- **[December 25: WIZZARD4S Server Reborn & Native DX12 Integration](2026/december.md#december-25-2026).** HF35 locally deployed, 7/7 reported running services and 167/181 SQL requirements; HF36 client candidate passes 17/17 scoped entry checks, with full link and real online gameplay pending. [Engineering evidence](../projects/wizzard4s/engineering-report.md#december-25-milestones-and-evidence).
+
 - **[The official WIZZARD Interactive Discord is open](2026/discord-community.md).** Follow my three games, share feedback and find support on the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).
 
 - **[December 18: FORSAKEN recovery and WIZZARD4S retest](2026/december.md#december-18-2026).** I verified the restored BLACK WORLD baseline in my Windows recovery log and isolated when the later Iberia test stopped presenting frames.
@@ -23,7 +25,7 @@ I keep this log to show what changed in my game projects, what I tested, and wha
 ## Current development
 
 - **FORSAKEN:** I'm iterating on C# gameplay, armor and a dynamic Forward+ world. I restored BLACK WORLD HF2 on Windows and verified managed files, import, and compilation. HUMAN REBORN is still a candidate. [Case study](../case-studies/forsaken.md) · [Pipeline and rollback](../projects/forsaken/pipeline-4.md).
-- **WIZZARD4S:** I'm bringing a legacy C++ client onto native DirectX 12 while preserving the original gameplay feel. I've walked through Iberia offline; my current validation work is test teardown, world rendering, and interaction coverage. [Case study](../case-studies/wizzard4s.md) · [Runtime notes](../projects/wizzard4s/runtime-verification.md).
+- **WIZZARD4S:** I returned to offline Iberia through native DX12 and brought the private Windows server environment to seven running services (HF35). Current work is SQL/persistence coverage and native client integration (HF36 candidate); full client link and online gameplay remain open. [Case study](../case-studies/wizzard4s.md) · [Current runtime notes](../projects/wizzard4s/runtime-verification.md#december-25-runtime-and-candidate-evidence).
 - **WARSAW RACING:** I'm developing the driving loop, workshop, and Motor Gallery purchasing experience in Roblox Studio. [Gameplay and tuning showcase](../projects/warsaw-racing/gameplay-showcase.md) · [Automotive world work](../projects/warsaw-racing/automotive-world.md).
 
 ## Archives
