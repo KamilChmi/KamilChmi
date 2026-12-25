@@ -4,6 +4,25 @@
 
 Follow the month’s development updates and discuss the three games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK). [Community announcement](discord-community.md).
 
+## December 25, 2026
+
+### WIZZARD4S — Server Reborn & Native DX12 Online Integration (HF30–HF36, December 25, 2026)
+
+I moved the private Windows development environment from zero running server services to **7/7 RUNNING** (Log, Control, Login, Patch, World, Map and Relay). HF35 was deployed locally; HF36 remains a client integration candidate.
+
+| Milestone | Reported development result |
+|---|---|
+| SQL requirements | 76/181 → 167/181 (92.3% of the SQL matrix, not game completion) |
+| Gameplay protocol | 25 restored handlers in prepared MapServer code; 873/873 protocol checks |
+| HF34 | 6/6 builds, 46/46 gameplay checks, 16/16 malformed-packet checks |
+| HF35 | 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 deployment/rollback simulations; 7/7 services running |
+| HF36 | 17/17 world-entry checks, three modified C++ files compiled; full client link pending |
+
+I improved transactional character persistence, packet validation, server-side gameplay authority and position correction, and connected the online world-state module to the native DX12 client packet path. These results are from my development reports and local deployment records, not independent end-to-end verification.
+
+**Online gameplay is not yet available.** Remaining gates include 23 reported SafeSEH linker errors in external libraries, authorized test access, full client linking, MapServer gameplay activation and a real online Iberia session. The offline client remains preserved. No proprietary source, assets or private configuration are published.
+
+
 ## December 23, 2026
 
 ### WIZZARD4S HF29 — Character Persistence and Recovery
