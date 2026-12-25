@@ -2,7 +2,7 @@
 
 **Kamil Chmielowski · C++ · Direct3D 12 · Win32 · SQL Server · PowerShell**
 
-I brought an inherited MMORPG client back to playable offline Iberia on a native Direct3D 12 path. I also recovered seven legacy server builds and validated an inactive integration package without switching on services or treating a local diagnostic result as online readiness.
+I brought an inherited MMORPG client back to playable offline Iberia on a native Direct3D 12 path. I also recovered seven legacy server builds and subsequently brought all seven services up in my private Windows development environment. Online gameplay remains unverified.
 
 [Concise case study](../../case-studies/wizzard4s.md) · [Full engineering report](engineering-report.md) · [30 chapters and 270 technical areas](engineering-history.md) · [Engineering diagrams](engineering-diagrams.md) · [Run the public examples](../../engineering-samples/wizzard4s/README.md)
 
@@ -10,7 +10,23 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 
 [Watch Return to Iberia](https://youtu.be/N5HgFOyUruA) · [Earlier Direct3D 9 gameplay](https://youtu.be/N_75ZfVTP1o). These come from different sessions. They do not establish matched visual parity or a frame-rate comparison.
 
-## Verification
+### WIZZARD4S — Server Reborn & Native DX12 Online Integration (HF30–HF36, December 25, 2026)
+
+I moved the private Windows development environment from zero running server services to **7/7 RUNNING** (Log, Control, Login, Patch, World, Map and Relay). HF35 was deployed locally; HF36 remains a client integration candidate.
+
+| Milestone | Reported development result |
+|---|---|
+| SQL requirements | 76/181 → 167/181 (92.3% of the SQL matrix, not game completion) |
+| Gameplay protocol | 25 restored handlers in prepared MapServer code; 873/873 protocol checks |
+| HF34 | 6/6 builds, 46/46 gameplay checks, 16/16 malformed-packet checks |
+| HF35 | 6/6 builds, 83/83 integration checks, 15/15 malformed-packet checks, 7/7 HUD checks, 5/5 deployment/rollback simulations; 7/7 services running |
+| HF36 | 17/17 world-entry checks, three modified C++ files compiled; full client link pending |
+
+I improved transactional character persistence, packet validation, server-side gameplay authority and position correction, and connected the online world-state module to the native DX12 client packet path. These results are from my development reports and local deployment records, not independent end-to-end verification.
+
+**Online gameplay is not yet available.** Remaining gates include 23 reported SafeSEH linker errors in external libraries, authorized test access, full client linking, MapServer gameplay activation and a real online Iberia session. The offline client remains preserved. No proprietary source, assets or private configuration are published.
+
+## Verification (historical checkpoints)
 
 | Evidence | What it establishes |
 |---|---|
@@ -28,7 +44,7 @@ I brought an inherited MMORPG client back to playable offline Iberia on a native
 - **Graphics and engine systems:** [GPU cache and fence lifetime](gpu-resource-management.md), [offline rendering and world interaction](dx12-local-world.md), [render timing](performance-engineering.md).
 - **Native debugging and testing:** [Matching PDBs to crash evidence](crash-diagnostics.md), [runtime acceptance](runtime-verification.md), [legacy C++ modernization](native-modernization.md).
 - **Build and infrastructure:** [Incremental MSBuild and startup](build-infrastructure.md), [historical server architecture](server-architecture.md), [illustrative SQL Server guard](sql-server-consistency-guard.md).
-- **What remains:** Strict client dependency compatibility, approved service and database configuration, validation of login and persistence contracts, explicit runtime authorization, and a verified online session.
+- **What remains:** Full client linking, remaining SQL contracts, authorized test access, MapServer gameplay activation and a verified online session.
 
 I document my modernization and integration work. The original game, proprietary source and assets are not distributed. [Recruitment portfolio](../../recruitment/game-development.md).
 
